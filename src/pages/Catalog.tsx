@@ -15,31 +15,24 @@ import {
   skillProblem,
   type CatalogGame,
 } from '../catalog'
-import { MS, DEADLINE } from '../points'
 import { LAB_SOLUTIONS, SOLUTION_REPO } from '../../lib/labSolutions.js'
-import { projectMilestone } from '../../lib/projection.js'
-import { pickShortlist } from '../../lib/shortlist.js'
 import { useMyProfile } from '../profile'
 import { useWishlist } from '../wishlist'
-import { shortDate } from '../utils/time'
 import Tip from '../Tip'
-import Bar from '../components/Bar'
 import Collapse from '../components/Collapse'
 import ToggleButton from '../components/ToggleButton'
+import { BuildathonHighlight } from '../components/BuildathonHighlight'
 import {
   IconGrid,
   IconList,
   IconArrowRight,
   IconAward,
-  IconGamepad,
-  IconTarget,
   IconBookmark,
   IconZap,
   IconGithub,
   IconAlert,
   IconCheck,
 } from '../icons'
-import type { BadgeItem, ScoreData } from '../types/arcade'
 
 const fmtPts = (n: number): string => (Number.isInteger(n) ? String(n) : n.toFixed(1))
 
@@ -92,341 +85,7 @@ const LEVEL_LABEL: Record<string, string> = {
   intermediate: 'Menengah',
   advanced: 'Lanjutan',
 }
-const LEVEL_ORDER: Record<string, number> = { beginner: 0, intermediate: 1, advanced: 2 }
-const levelRank = (lv?: string | null): number => (lv && LEVEL_ORDER[lv] !== undefined ? LEVEL_ORDER[lv] : 3)
-const fmtRate = (n: number): string => (n >= 10 ? Math.round(n) : Math.round(n * 10) / 10).toLocaleString('id-ID')
-
 const TYPE_LABEL = { game: 'Game', skill: 'Skill' }
-
-interface MilestoneProjection {
-  done: boolean
-  daysLeft: number
-  needSkills: number
-  needGames: number
-  perWeekNeeded: number
-  perWeekActual: number
-  onTrack: boolean
-  etaDate?: Date | string | null
-  target?: { short: string; n: string } | null
-}
-
-// Proyeksi: bandingkan kecepatan sekarang dengan kecepatan yang dibutuhkan sampai penutupan.
-// Hanya tampil kalau profil sudah tersinkron (tanpa data, tidak ada yang bisa diproyeksikan).
-function PaceStrip({ p }: { p: MilestoneProjection }) {
-  if (p.done) {
-    return (
-      <div className="sh-pace ok">
-        <span className="sh-verdict ok">Semua milestone tercapai</span>
-        <span className="sh-pdesc">Sisa {p.daysLeft} hari. Badge tambahan tetap menambah poin dasar.</span>
-      </div>
-    )
-  }
-  if (p.daysLeft === 0) {
-    return (
-      <div className="sh-pace late">
-        <span className="sh-verdict late">Periode ditutup</span>
-        <span className="sh-pdesc">Batas milestone fasilitator sudah lewat.</span>
-      </div>
-    )
-  }
-  if (p.needSkills === 0) {
-    return (
-      <div className="sh-pace ok">
-        <span className="sh-verdict ok">Badge cukup</span>
-        <span className="sh-pdesc">
-          Sisa {p.daysLeft} hari. Badge skill untuk {p.target?.short} sudah terpenuhi, tinggal {p.needGames} game lagi.
-        </span>
-      </div>
-    )
-  }
-  const noHistory = p.perWeekActual === 0
-  return (
-    <div className={'sh-pace ' + (p.onTrack ? 'ok' : 'behind')}>
-      <span className={'sh-verdict ' + (p.onTrack ? 'ok' : 'behind')}>
-        {noHistory ? 'Belum mulai' : p.onTrack ? 'Sesuai target' : 'Perlu ngebut'}
-      </span>
-      <span className="sh-pdesc">
-        Sisa <b>{p.daysLeft} hari</b>, butuh <b>{p.needSkills} badge</b> lagi untuk {p.target?.short}: sekitar{' '}
-        <b>{fmtRate(p.perWeekNeeded)} badge/minggu</b>.
-        {noHistory
-          ? ' Kamu belum menyelesaikan badge di periode fasilitator, jadi belum ada kecepatan untuk diproyeksikan.'
-          : (
-            <>
-              {' '}
-              Kecepatanmu sekarang <b>{fmtRate(p.perWeekActual)} badge/minggu</b>
-              {p.onTrack && p.etaDate ? (
-                <>, perkiraan tercapai <b>{shortDate(p.etaDate)}</b>.</>
-              ) : (
-                '.'
-              )}
-            </>
-          )}
-      </span>
-    </div>
-  )
-}
-
-// Roadmap prioritas untuk pemula: urutan resmi silabus (Game dulu, lalu kejar milestone via badge).
-// Daftar target yang ditandai sendiri. Dipotong 6 supaya panduan tidak berubah jadi katalog
-// kedua; sisanya diarahkan ke filter Target di katalog.
-const TARGET_PREVIEW = 6
-
-function MyTargets({ items, onShowSaved }: { items: CatalogItem[]; onShowSaved: () => void }) {
-  const preview = items.slice(0, TARGET_PREVIEW)
-  return (
-    <div className="sh-mine">
-      <div className="sh-shead">
-        <span>
-          <IconBookmark width="14" height="14" /> Target kamu <b>{items.length}</b>
-        </span>
-        <button type="button" className="sh-swap" onClick={onShowSaved}>
-          Buka di katalog
-        </button>
-      </div>
-      <ul className="sh-slist">
-        {preview.map((it) => (
-          <li key={it.key}>
-            {it.url ? (
-              <a href={it.url} target="_blank" rel="noreferrer">
-                {it.title} <IconArrowRight width="13" height="13" />
-              </a>
-            ) : (
-              <span>{it.title}</span>
-            )}
-            <span className="sh-lvl">
-              {it.type === 'game' ? 'Game' : it.level ? LEVEL_LABEL[it.level] : 'Skill'}
-            </span>
-          </li>
-        ))}
-      </ul>
-      <p className="sh-snote">
-        Badge yang kamu tandai sendiri di katalog, belum selesai
-        {items.length > preview.length && (
-          <>, {items.length - preview.length} lagi tidak ditampilkan di sini</>
-        )}
-        . Tanda ini <b>catatan pribadi di perangkat ini</b>, tidak ikut ke leaderboard dan tidak menambah poin.
-      </p>
-    </div>
-  )
-}
-
-interface StartHereProps {
-  score?: (Partial<ScoreData> & { facilGames?: number; facilSkills?: number }) | null
-  gamesDone: number
-  gamesTotal: number
-  gamesOff: CatalogGame[]
-  skillTodo: CatalogItem[]
-  savedTodo: CatalogItem[]
-  onShowGames: () => void
-  onShowSkills: () => void
-  onShowSaved: () => void
-}
-
-const StartHere = memo(function StartHere({
-  score,
-  gamesDone,
-  gamesTotal,
-  gamesOff = [],
-  skillTodo,
-  savedTodo = [],
-  onShowGames,
-  onShowSkills,
-  onShowSaved,
-}: StartHereProps) {
-  const [open, setOpen] = useState(true)
-  const [shortOff, setShortOff] = useState(0)
-  const fg = score?.facilGames || 0
-  const fs = score?.facilSkills || 0
-  const target = MS.find((m) => !(fg >= m.g && fs >= m.s)) || MS[MS.length - 1]
-  const daysLeft = Math.max(0, Math.floor((DEADLINE.getTime() - Date.now()) / 864e5))
-  // `closed` sengaja dihitung dari timestamp, bukan dari `daysLeft === 0`: dibulatkan ke bawah,
-  // hari terakhir penutupan sudah terbaca 0 padahal periodenya masih berjalan sampai 23:59.
-  const closed = DEADLINE.getTime() <= Date.now()
-  const proj = useMemo<MilestoneProjection>(
-    () => projectMilestone({ facilGames: fg, facilSkills: fs }),
-    [fg, fs]
-  )
-  // Index milestone tertinggi yang sudah tercapai, -1 kalau belum ada. Cara hitungnya sengaja
-  // sama persis dengan scoreProfile() supaya tangga ini tidak pernah beda dari poin asli.
-  const topIdx = MS.reduce((acc, m, i) => (fg >= m.g && fs >= m.s ? i : acc), -1)
-  // Shortlist dibatasi 4 walau kebutuhannya lebih banyak: daftar panjang justru
-  // mengembalikan masalah "bingung memilih" yang mau dihilangkan.
-  const shortlist = pickShortlist(skillTodo, shortOff, Math.min(proj.needSkills, 4))
-
-  return (
-    <div className="card starthere">
-      <div className="card-h">
-        <span className="sh-badge">Panduan Pemula</span> Mulai dari Sini
-        <ToggleButton open={open} onToggle={() => setOpen((o) => !o)} />
-      </div>
-      <div className="card-note" style={{ marginTop: 0, marginBottom: open ? 14 : 0 }}>
-        {closed ? (
-          <>Program fasilitator sudah ditutup. Badge keahlian tetap menambah poin Season 2026.</>
-        ) : (
-          <>Bingung mulai dari mana? Ikuti urutan ini biar poinmu naik paling cepat.</>
-        )}
-      </div>
-      <Collapse open={open}>
-        {savedTodo.length > 0 && <MyTargets items={savedTodo} onShowSaved={onShowSaved} />}
-        <ol className="sh-steps">
-          {/* Tanpa game bulan berjalan (saat Google belum merilis bulan baru) langkah ini tidak
-              ditampilkan sama sekali, daripada menampilkan "Kerjakan Game dulu 0/0". */}
-          {gamesTotal > 0 && (
-            <li className="sh-step">
-              <span className="sh-num">1</span>
-              <div className="sh-main">
-                <div className="sh-title">
-                  <IconGamepad width="17" height="17" /> Kerjakan Game dulu{' '}
-                  <span className="sh-count">
-                    {gamesDone}/{gamesTotal}
-                  </span>
-                </div>
-                <p className="sh-desc">
-                  Prioritas #1. Game rilis tiap bulan dengan <b>kuota terbatas</b> dan game lama <b>kedaluwarsa</b>, jadi amankan dulu selagi ada. Sisa {daysLeft} hari menuju penutupan.
-                </p>
-                {gamesOff.length > 0 && (
-                  <p className="sh-desc sh-off">
-                    {gamesOff.map((g) => g.name).join(', ')} bulan ini <b>ditarik sementara</b> oleh Google, jadi belum bisa dikerjakan. <b>Poinnya tidak hangus</b>: Google menjanjikan sesi susulan, dan game itu tetap dihitung 1 poin, jadi targetmu tetap {gamesTotal} game. Kerjakan yang lain dulu.
-                  </p>
-                )}
-                <button type="button" className="sh-cta" onClick={onShowGames}>
-                  Lihat {gamesTotal} Game <IconArrowRight width="14" height="14" />
-                </button>
-              </div>
-            </li>
-          )}
-          <li className="sh-step">
-            <span className="sh-num">{gamesTotal > 0 ? 2 : 1}</span>
-            <div className="sh-main">
-              <div className="sh-title">
-                <IconTarget width="17" height="17" /> Kumpulkan badge keahlian{' '}
-                {!closed && <span className="sh-count">target {target.short}</span>}
-              </div>
-              {closed ? (
-                // Target milestone tidak lagi ditampilkan setelah program tutup: bonusnya sudah
-                // tidak bisa dikejar, jadi menyebut "kurang 6 game + 14 badge" cuma menyesatkan.
-                <p className="sh-desc">
-                  Setiap <b>2 badge skill = 1 poin</b> Season. Bonus milestone fasilitator sudah tidak
-                  bisa dikejar lagi, jadi badge di sini murni penambah poin dasar. Belum tahu badge
-                  mana? Buka daftar di bawah dan mulai dari topik yang paling kamu minati.
-                </p>
-              ) : (
-                <p className="sh-desc">
-                  Setiap <b>2 badge skill = 1 poin</b>. Kejar target terdekatmu: <b>{target.n}</b> ({target.g} game + {target.s} badge), bonusnya <b>+{target.bonus} poin</b> di luar poin game dan badge. Belum tahu badge mana? Buka daftar di bawah dan mulai dari topik yang paling kamu minati.
-                </p>
-              )}
-              {!closed && (
-                <div className="sh-bars">
-                  {/* Bar Game disembunyikan saat belum ada game bulan berjalan: angkanya tidak akan
-                      bergerak, dan itu terbaca seperti peserta yang tertinggal. */}
-                  {gamesTotal > 0 && <Bar label="Game" cur={fg} req={target.g} />}
-                  <Bar label="Badge" cur={fs} req={target.s} />
-                </div>
-              )}
-              {score && !closed && <PaceStrip p={proj} />}
-              {/* Tanpa profil tersinkron, badge "belum" tidak bisa dipercaya, jadi
-                  shortlist hanya muncul setelah poin dihitung. */}
-              {score && shortlist.length > 0 && (
-                <div className="sh-short">
-                  <div className="sh-shead">
-                    <span>Mulai dari {shortlist.length} badge ini</span>
-                    {skillTodo.length > shortlist.length && (
-                      <button
-                        type="button"
-                        className="sh-swap"
-                        onClick={() => setShortOff((o) => o + shortlist.length)}
-                      >
-                        Ganti saran
-                      </button>
-                    )}
-                  </div>
-                  <ul className="sh-slist">
-                    {shortlist.map((it: CatalogItem) => (
-                      <li key={it.key}>
-                        <a href={it.url || undefined} target="_blank" rel="noreferrer">
-                          {it.title} <IconArrowRight width="13" height="13" />
-                        </a>
-                        {it.level && <span className="sh-lvl">{LEVEL_LABEL[it.level]}</span>}
-                      </li>
-                    ))}
-                  </ul>
-                  <p className="sh-snote">
-                    Diurutkan dari level termudah menurut silabus resmi (Pemula, lalu Menengah, lalu Lanjutan). Poinnya sama semua (0,5 poin), jadi ini soal beban belajar, bukan nilai. Potongan pendek dari {skillTodo.length} badge yang belum kamu ambil.
-                  </p>
-                </div>
-              )}
-              <button type="button" className="sh-cta" onClick={onShowSkills}>
-                {score && !closed && proj.needSkills > 0
-                  ? `Lihat ${proj.needSkills} badge yang dibutuhkan`
-                  : 'Lihat badge yang belum'}{' '}
-                <IconArrowRight width="14" height="14" />
-              </button>
-            </div>
-          </li>
-        </ol>
-        {/* Tangga milestone disembunyikan setelah program fasilitator tutup: angkanya tidak bisa
-            dikejar lagi, jadi menampilkannya cuma menuntun ke target yang mustahil. */}
-        {!closed && (
-          <>
-            <div className="sh-ladder" role="list" aria-label="Tahap milestone">
-              {MS.map((m, i) => {
-                const done = fg >= m.g && fs >= m.s
-                const isTarget = m.short === target.short && !done
-                // Hanya milestone tertinggi yang bonusnya dibayar. Tanpa pembedaan ini, M1 yang
-                // sudah lewat ikut tampil hijau "+7 poin bonus" dan terbaca seolah ditumpuk
-                // dengan M2, padahal 7 poin itu tidak pernah masuk total.
-                const paid = done && i === topIdx
-                // Sisa kebutuhan hanya ditampilkan di rung yang sedang dikejar. Di rung yang lebih
-                // jauh angkanya cuma bikin panik, dan di rung yang sudah lewat tidak ada artinya.
-                const kurang = [
-                  fg < m.g ? `${m.g - fg} game` : null,
-                  fs < m.s ? `${m.s - fs} badge` : null,
-                ]
-                  .filter(Boolean)
-                  .join(' + ')
-                return (
-                  <div
-                    key={m.short}
-                    role="listitem"
-                    className={
-                      'sh-rung' +
-                      (done ? ' done' : '') +
-                      (isTarget ? ' now' : '') +
-                      (paid ? ' paid' : '')
-                    }
-                  >
-                    <div className="sh-rtop">
-                      <span className="sh-dot" aria-hidden>
-                        {done ? <IconCheck style={{ width: 12, height: 12 }} /> : m.short}
-                      </span>
-                      <span className="sh-rlabel">{m.n}</span>
-                    </div>
-                    <div className="sh-rreq">
-                      {m.g} game + {m.s} badge
-                    </div>
-                    {/* Angka yang paling sering ditanya: bonusnya berapa. Ini bonus MURNI, di luar
-                        poin dari game dan badge itu sendiri. Lihat scoreProfile di lib/points.js. */}
-                    <div className="sh-rbonus">+{m.bonus} poin bonus</div>
-                    {isTarget && kurang && <div className="sh-rgap">kurang {kurang}</div>}
-                    {paid && <div className="sh-rgap paid">bonus ini yang kamu dapat</div>}
-                    {done && !paid && (
-                      <div className="sh-rgap">tercapai, digantikan {MS[topIdx].short}</div>
-                    )}
-                  </div>
-                )
-              })}
-            </div>
-            <p className="sh-lnote">
-              Bonus dibayar dari <b>milestone tertinggi saja</b>, tidak ditumpuk. Kalau kamu sampai
-              Milestone 2, bonusmu {MS[1].bonus} poin, bukan {MS[0].bonus} + {MS[1].bonus}. Poin dari
-              game dan badge tetap dihitung terpisah dan tidak hangus.
-            </p>
-          </>
-        )}
-      </Collapse>
-    </div>
-  )
-})
 
 function useCopyCode(code?: string | null): [boolean, () => Promise<void>] {
   const [copied, setCopied] = useState(false)
@@ -792,48 +451,14 @@ export default function Catalog() {
     return [...games, ...skills]
   }, [gameBadges, earned])
 
-  const skillTodo = useMemo(
-    () =>
-      items
-        .filter((it) => it.type === 'skill' && !it.done && !it.problem)
-        .sort((a, b) => levelRank(a.level) - levelRank(b.level)),
-    [items]
-  )
-
   const gameCount = GAME_CATALOG.length
-  const gameOff = (GAME_CATALOG as CatalogGame[]).filter((g) => g.off)
   const skillCount = SKILL_CATALOG.length
   const doneCount = items.filter((it) => it.done).length
-  const gamesDone = items.filter((it) => it.type === 'game' && it.done).length
 
   const savedItems = useMemo(
     () => items.filter((it) => saved.has(it.key)),
     [items, saved]
   )
-  const savedTodo = savedItems.filter((it) => !it.done)
-
-  const scrollToCatalog = useCallback(
-    () => document.getElementById('katalog')?.scrollIntoView({ behavior: 'smooth', block: 'start' }),
-    []
-  )
-  const showGames = useCallback(() => {
-    setType('game')
-    setStatus('all')
-    setQ('')
-    scrollToCatalog()
-  }, [scrollToCatalog])
-  const showSkills = useCallback(() => {
-    setType('skill')
-    setStatus('todo')
-    setQ('')
-    scrollToCatalog()
-  }, [scrollToCatalog])
-  const showSaved = useCallback(() => {
-    setType('all')
-    setStatus('saved')
-    setQ('')
-    scrollToCatalog()
-  }, [scrollToCatalog])
 
   const shown = useMemo(() => {
     const query = deferredQ.trim().toLowerCase()
@@ -849,17 +474,7 @@ export default function Catalog() {
 
   return (
     <div>
-      <StartHere
-        score={score}
-        gamesDone={gamesDone}
-        gamesTotal={gameCount}
-        gamesOff={gameOff}
-        skillTodo={skillTodo}
-        savedTodo={savedTodo}
-        onShowGames={showGames}
-        onShowSkills={showSkills}
-        onShowSaved={showSaved}
-      />
+      <BuildathonHighlight score={score} />
 
       {!score && (
         <div className="lb-invite" style={{ marginTop: 16, marginBottom: 4 }}>
