@@ -14,6 +14,7 @@ import MyBadges from '../components/MyBadges'
 import Collapse from '../components/Collapse'
 import ArcadeHero from '../components/ArcadeHero'
 import BonusMilestone, { readBonusClaim } from '../components/BonusMilestone'
+import BuildathonCard, { readBuildathonPts } from '../components/BuildathonCard'
 import PointBreakdown from '../components/PointBreakdown'
 import { ago } from '../utils/time'
 import { guildKey, guildLabel } from '../../lib/guild.js'
@@ -91,9 +92,10 @@ function MyPoints() {
   const [guildInput, setGuildInput] = useState(guild || '')
   const [showBadges, setShowBadges] = useState(false)
   const [showShare, setShowShare] = useState(false)
-  // Klaim bonus AI Agent dipegang di sini supaya Rincian Poin ikut berubah saat checkbox
-  // di kartu Bonus Milestone dicentang. Sumber kebenarannya tetap localStorage di kartu itu.
+  // Klaim bonus AI Agent & Build-a-thon dipegang di sini supaya Rincian Poin ikut berubah saat
+  // checkbox dicentang. Sumber kebenarannya tetap localStorage di kartu masing-masing.
   const [bonusDone, setBonusDone] = useState<boolean>(readBonusClaim)
+  const [buildathonPts, setBuildathonPts] = useState<number>(readBuildathonPts)
   const submit = () => {
     if (input.trim()) fetchScore(input.trim(), guildInput).catch(() => {})
   }
@@ -177,7 +179,7 @@ function MyPoints() {
         </span>
       </div>
 
-      <PointBreakdown score={score} bonusDone={bonusDone} />
+      <PointBreakdown score={score} bonusDone={bonusDone} buildathonPts={buildathonPts} />
 
       <div className="grid2">
         <div className="icard">
@@ -266,6 +268,7 @@ function MyPoints() {
         </Suspense>
       )}
 
+      <BuildathonCard score={score} bonusDone={bonusDone} onPtsChange={setBuildathonPts} />
       <BonusMilestone score={score} onClaimChange={setBonusDone} />
 
       {score?.seasonBadges && score.seasonBadges.length > 0 ? (

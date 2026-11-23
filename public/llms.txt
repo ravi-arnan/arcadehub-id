@@ -26,12 +26,13 @@ Arcade Hub (https://arcadehub.web.id) membantu peserta komunitas memantau progre
   - Milestone 3: bonus +10 poin
   - Ultimate Milestone: bonus +15 poin
 - Bonus Milestone AI Agent: Tambahan +10 poin untuk proyek pembangunan AI Agent pertama (syarat: terdaftar di kohort, Milestone 1 terbuka, dan 4 badge GEAR selesai).
+- Arcade Build-a-thon: Deploy Your AI Agent: Tantangan mandiri di Google Skills untuk mendeploy public AI agent ke Cloud Run dengan potensi hingga +7 poin Arcade (+6 poin build, deploy & verifikasi + 1 poin bonus posting demo di media sosial).
 - Batas Lab Harian: Maksimum 15 lab dalam rentang 24 jam (kebijakan Google Cloud Skills Boost).
 - Masa Berlaku Badge: Hanya badge yang diselesaikan pada rentang periode Arcade Season 2026 (Januari sampai Desember 2026).
 
 ## Tautan Resmi Program
 
-- Halaman Arcade Resmi: https://go.cloudskillsboost.google/arcade
+- Halaman Arcade Resmi: https://go.skills.google/arcade
 - Katalog Cloud Skills Boost: https://www.cloudskillsboost.google/catalog
 - Pengaturan Profil Publik: https://www.cloudskillsboost.google/my_account/profile#public-visibility
 

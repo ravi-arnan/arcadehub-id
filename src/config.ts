@@ -25,18 +25,18 @@ export interface AnnouncementConfig {
 // `links` opsional: URL ditulis lengkap di sini (bukan ambil dari CONFIG) karena
 // tiap pengumuman bisa menunjuk dokumen yang berbeda.
 export const ANNOUNCEMENT: AnnouncementConfig = {
-  id: '2026-11-02-november-arcade',
-  date: '2 November 2026',
-  title: 'Game Arcade November 2026 sudah rilis',
+  id: '2026-11-23-buildathon',
+  date: '23 November 2026',
+  title: 'Arcade Build-a-thon: Deploy Your AI Agent (+7 poin)',
   body: [
-    'Enam game Arcade November 2026 sudah tayang di Google Skills Boost, termasuk Arcade Simulator: Cloud Infrastructure Engineer dan game perayaan Diwali in the Cloud.',
-    'Buka tab Katalog untuk access code tiap game. Klik kartu game untuk menyalin kode secara instan. Tiap game bernilai 1 poin dan mengisi syarat game milestone.',
-    'Periode tema Halloween telah selesai dan tampilan telah kembali ke tema default Arcade. Seluruh data progres poin dan status badge tersimpan tetap aman dan tersinkron otomatis.',
+    'Event baru Arcade Build-a-thon: Deploy Your AI Agent sudah live di Google Skills. Bangun dan deploy public AI agent (Evaluator, Navigator, atau Researcher) ke Cloud Run untuk meraih hingga 7 poin Arcade: 6 poin untuk build, deploy & verifikasi agent, ditambah 1 poin bonus jika memposting screen recording demo live agent di media sosial dengan hashtag #GoogleCloudArcade #GEAR #Arcadebuildathon.',
+    'Event ini terbuka untuk peserta baru maupun yang pernah mengerjakan Bonus Milestone AI Agent sebelumnya. Progresnya kini bisa dicatat di tab Poin Saya.',
+    'Pengingat penting: selesaikan 6 game Arcade November 2026 sebelum 24 November 2026, sebelum game Desember rilis bulan depan.',
   ],
   links: [
-    { label: 'Cek poin saya', href: '/' },
-    { label: 'Buka katalog game', href: '/catalog' },
-    { label: 'Halaman Arcade resmi', href: 'https://go.cloudskillsboost.google/arcade' },
+    { label: 'Mulai Arcade Build-a-thon', href: 'https://www.skills.google/course_templates/1968?utm_source=arcade-hub' },
+    { label: 'Catat poin di Poin Saya', href: '/' },
+    { label: 'Halaman Arcade resmi', href: 'https://go.skills.google/arcade' },
   ],
   signature: 'R',
 }
@@ -48,6 +48,7 @@ export interface AppConfig {
   regOpen: string
   regClose: string
   arcadeUrl: string
+  buildathonUrl: string
   wcPlayerUrl: string
   wcLeaderboardUrl: string
   catalogUrl: string
@@ -71,7 +72,8 @@ export const CONFIG: AppConfig = {
   whatsappUrl: 'https://chat.whatsapp.com/F2nCFAiffFgCjHAVvOXr0d',
   regOpen: '13 Juli 2026, 09.00 WIB',
   regClose: '29 September 2026, 23.59 WIB',
-  arcadeUrl: 'https://go.cloudskillsboost.google/arcade',
+  arcadeUrl: 'https://go.skills.google/arcade',
+  buildathonUrl: 'https://www.skills.google/course_templates/1968?utm_source=arcade-hub',
   // Weekly challenge peserta (Dicoding). Short link sengaja dipakai apa adanya:
   // tujuannya bisa berganti tanpa perlu ubah kode.
   wcPlayerUrl: 'https://dicoding.id/Arcade26-WCPlayer',

@@ -8,10 +8,11 @@ import { MS, pointBreakdown, type ScoreBreakdownInput } from '../points'
 export interface PointBreakdownProps {
   score?: ScoreBreakdownInput | null
   bonusDone?: boolean
+  buildathonPts?: number
 }
 
-export default function PointBreakdown({ score, bonusDone }: PointBreakdownProps) {
-  const b = pointBreakdown(score || {}, bonusDone)
+export default function PointBreakdown({ score, bonusDone, buildathonPts = 0 }: PointBreakdownProps) {
+  const b = pointBreakdown(score || {}, bonusDone, buildathonPts)
   const games = score?.games || 0
   const skills = score?.skills || 0
   const msIdx = score?.tierIdx ?? -1
@@ -55,9 +56,17 @@ export default function PointBreakdown({ score, bonusDone }: PointBreakdownProps
           <span className="pbd-lab">Total</span>
           <span className="pbd-pts">{b.total}</span>
         </li>
-        {/* Baris terakhir hanya muncul kalau bonus AI Agent diklaim. Sengaja DI BAWAH total dan
-            diberi label lokal: +10 itu klaim manual di perangkat ini, tidak ikut ke leaderboard,
+        {/* Baris ekstra hanya muncul kalau bonus AI Agent / Build-a-thon diklaim. Sengaja DI BAWAH
+            total dan diberi label lokal: klaim manual di perangkat ini, tidak ikut ke leaderboard,
             jadi tidak boleh diam-diam menggeser angka besar di atas. */}
+        {b.buildathon > 0 && (
+          <li className="pbd-row pbd-extra">
+            <span className="pbd-lab">
+              Arcade Build-a-thon<span className="pbd-sub">klaim lokal, tidak masuk leaderboard</span>
+            </span>
+            <span className="pbd-pts">+{b.buildathon}</span>
+          </li>
+        )}
         {b.task > 0 && (
           <li className="pbd-row pbd-extra">
             <span className="pbd-lab">
@@ -66,7 +75,7 @@ export default function PointBreakdown({ score, bonusDone }: PointBreakdownProps
             <span className="pbd-pts">+{b.task}</span>
           </li>
         )}
-        {b.task > 0 && (
+        {(b.task > 0 || b.buildathon > 0) && (
           <li className="pbd-row pbd-total">
             <span className="pbd-lab">Total dengan bonus</span>
             <span className="pbd-pts">{b.grandTotal}</span>

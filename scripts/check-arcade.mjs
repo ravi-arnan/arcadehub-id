@@ -2,16 +2,19 @@
 //
 // Menggantikan langkah manual yang dipakai sesi 31 Jul 2026 (curl satu-satu lalu bandingkan
 // dengan mata). Tiga sumber yang memang bisa diambil tanpa login:
-//   1. go.cloudskillsboost.google/arcade  -> game bulan ini, access code, badge unggulan
+//   1. go.skills.google/arcade  -> game bulan ini, access code, badge/event unggulan
 //   2. skills.google/course_templates/ID  -> judul resmi + hidup/matinya tiap badge
 //   3. (silabus rsvp.withgoogle.com TIDAK bisa: SPA boq, isinya lewat RPC internal.
 //      Satu-satunya cara = save manual sambil accordion dibuka, lihat HANDOFF.)
 //
 // Laporan saja, tidak mengubah file apa pun. Keputusan tetap di tangan manusia.
-import { SKILL_CATALOG, norm } from '../lib/skillCatalog.js'
+import { SKILL_CATALOG, PROBLEM_BADGES, norm } from '../lib/skillCatalog.js'
 import { GAME_CATALOG } from '../lib/gameCatalog.js'
 
-const ARCADE = 'https://go.cloudskillsboost.google/arcade'
+const ARCADE = 'https://go.skills.google/arcade'
+// Course standalone/event di halaman Arcade yang bukan skill badge 0.5 poin
+// (mis. Arcade Build-a-thon: Deploy Your AI Agent). Tidak dimasukkan ke SKILL_CATALOG.
+const STANDALONE_EVENTS = new Set([1968])
 const COURSE = (id) => `https://www.skills.google/course_templates/${id}`
 const CONCURRENCY = 3 // di atas ini skills.google mulai balas 403 palsu
 const TIMEOUT_MS = 30000
@@ -72,6 +75,7 @@ const codes = [...new Set(pageLive.match(/1q-[a-z0-9-]+/g) || [])]
 const gameIds = [...new Set((pageLive.match(/games\/(\d+)/g) || []).map((s) => s.split('/')[1]))]
 const featured = [...page.matchAll(/<a[^>]+href="[^"]*course_templates\/(\d+)[^"]*"[^>]*>([\s\S]*?)<\/a>/g)]
   .map((m) => ({ id: Number(m[1]), name: m[2].replace(/<[^>]+>/g, '').trim() }))
+  .filter((x) => !STANDALONE_EVENTS.has(x.id))
   .filter((x, i, a) => a.findIndex((y) => y.id === x.id) === i)
 
 section('GAME BULAN INI')
@@ -109,8 +113,8 @@ say(`hidup: ${SKILL_CATALOG.length - dead.length} | mati: ${dead.length} | ganti
 
 if (dead.length) {
   section('BADGE MATI (halaman course tidak bisa dibuka)')
-  dead.forEach((d) => say(`x ${d.id} HTTP ${d.status}  ${d.name}`))
-  say('-> pertimbangkan hapus dari SKILL_CATALOG supaya tidak disarankan ke peserta.')
+  dead.forEach((d) => say(`x ${d.id} HTTP ${d.status}  ${d.name}${PROBLEM_BADGES[d.id] ? ' [sudah ditandai di PROBLEM_BADGES]' : ''}`))
+  say('-> pertimbangkan tandai di PROBLEM_BADGES atau hapus dari SKILL_CATALOG supaya tidak disarankan ke peserta.')
 }
 if (renamed.length) {
   section('GANTI NAMA (course id sama, judul beda)')
