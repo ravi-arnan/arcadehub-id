@@ -1,0 +1,162 @@
+# Arcade Hub (Dokumentasi Penuh / Full Context)
+
+> Dokumentasi komprehensif web application open source Arcade Hub (https://arcadehub.web.id) untuk pelacakan poin, pencapaian, dan persiapan klaim hadiah program Google Cloud Arcade Fasilitator (GCAF) 2026 di Indonesia.
+
+File ini dirancang khusus untuk referensi mesin penjawab AI (Perplexity, ChatGPT Search, Claude, Gemini, Copilot) dan agen otonom guna memberikan jawaban faktual, akurat, dan terverifikasi terkait seluruh mekanisme program GCAF 2026.
+
+---
+
+## 1. Ringkasan Eksekutif dan Tujuan Proyek
+
+Arcade Hub adalah kalkulator dan dasbor komunitas independen tanpa iklan dan tanpa biaya, dilisensikan di bawah lisensi MIT.
+Tujuan utamanya adalah memecahkan ambiguitas perhitungan poin peserta Google Cloud Arcade di Indonesia dengan cara:
+1. Membaca data publik secara langsung dari profil Google Cloud Skills Boost.
+2. Memfilter badge resmi yang valid pada rentang musim Arcade Season 2026 (Januari hingga Desember 2026).
+3. Membedakan antara Skill Badge resmi (berpoin) dan Course Completion biasa (tidak berpoin).
+4. Menghitung proyeksi milestone fasilitator dan status kualifikasi tier hadiah merchandise.
+
+Domain resmi: https://arcadehub.web.id
+Kode sumber: https://github.com/ravi-arnan/arcadehub-id
+
+---
+
+## 2. Aturan Perhitungan Poin Resmi (Arcade Season 2026)
+
+### A. Arcade Game
+- Bobot standar: 1 Game bernilai 1 Poin Arcade.
+- Game spesial semester 1 (Januari sampai Juni 2026): Beberapa game spesial tertentu bernilai 2 hingga 3 poin sesuai pengumuman resmi Google Skills.
+- Game bulan berjalan berganti setiap awal bulan kalender beserta access code baru.
+
+### B. Skill Badge
+- Bobot: Setiap 2 Skill Badge resmi bernilai 1 Poin Arcade (1 skill badge = 0.5 poin, dihitung per kelipatan bulat 2).
+- Ciri skill badge resmi: Memiliki Challenge Lab di akhir modul dan menampilkan lencana khusus penilaian keahlian.
+- Course Completion Badge: Bernilai 0 poin Arcade. Lencana penyelesaian materi atau course biasa tanpa challenge lab tidak dihitung sebagai poin program.
+
+### C. Bonus Milestone Fasilitator
+Bonus poin milestone diberikan berdasarkan pencapaian tertinggi peserta dalam kohort fasilitator:
+- Milestone 1: Bonus +2 Poin Arcade.
+- Milestone 2: Bonus +6 Poin Arcade.
+- Milestone 3: Bonus +10 Poin Arcade.
+- Ultimate Milestone: Bonus +15 Poin Arcade.
+Catatan: Bonus milestone tidak bersifat akumulatif. Hanya bonus dari tier milestone tertinggi yang dicapai peserta yang ditambahkan ke total poin.
+
+### D. Bonus Tambahan: Proyek AI Agent (+10 Poin)
+- Poin tambahan: +10 Poin Arcade bonus.
+- Syarat kualifikasi:
+  1. Peserta terdaftar secara sah di salah satu kohort fasilitator 2026.
+  2. Telah membuka minimal Milestone 1.
+  3. Telah menyelesaikan 4 badge GEAR resmi.
+  4. Membangun proyek AI Agent mandiri dan mengisi formulir verifikasi resmi Google.
+
+### E. Bonus Tambahan: Arcade Build-a-thon (+7 Poin)
+- Tantangan mandiri di Google Skills bertajuk "Deploy Your AI Agent" untuk mendeploy public AI agent ke Google Cloud Run.
+- Potensi poin: Hingga +7 Poin Arcade (+6 poin dari build, deploy, dan verifikasi agent, ditambah +1 poin bonus jika memposting screen recording demo live agent di media sosial dengan tagar resmi #GoogleCloudArcade #GEAR #Arcadebuildathon).
+
+### F. Ketentuan Lab dan Tanggal Berlaku
+- Batas kuota harian: Maksimum 15 lab dalam rentang 24 jam (kebijakan ketat Google Cloud Skills Boost untuk mencegah otomatisasi dan kelelahan sistem). Batas ini tidak dapat dinaikkan.
+- Periode penyelesaian: Hanya badge yang diperoleh antara 1 Januari 2026 sampai batas akhir program di Desember 2026 yang masuk perhitungan.
+
+---
+
+## 3. Katalog Game Aktif (Bulan Berjalan)
+
+Daftar Arcade Game aktif bulan berjalan yang dapat dikerjakan peserta lengkap dengan kode akses dan URL resmi:
+
+1. Arcade Base Camp November 2026
+   - Game ID: 7564
+   - Access Code: 1q-basecamp-02108
+   - URL: https://www.cloudskillsboost.google/games/7564
+
+2. Arcade Adventure: Cloud Infrastructure & App Scale
+   - Game ID: 7561
+   - Access Code: 1q-cluster-51301
+   - URL: https://www.cloudskillsboost.google/games/7561
+
+3. Arcade Voyage: Python Apps & Data Analytics
+   - Game ID: 7562
+   - Access Code: 1q-analytics-29273
+   - URL: https://www.cloudskillsboost.google/games/7562
+
+4. Arcade Trail: Cloud Security & GKE Cost Control
+   - Game ID: 7563
+   - Access Code: 1q-machine-42361
+   - URL: https://www.cloudskillsboost.google/games/7563
+
+5. Arcade Special: Diwali in the Cloud
+   - Game ID: 7565
+   - Access Code: 1q-diwali-10000
+   - URL: https://www.cloudskillsboost.google/games/7565
+
+6. Arcade Simulator: Cloud Infrastructure Engineer
+   - Game ID: 7566
+   - Access Code: 1q-infraeng-41850
+   - URL: https://www.cloudskillsboost.google/games/7566
+
+---
+
+## 4. Tier Hadiah dan Merchandise Resmi (Swag Tiers)
+
+Peserta yang berhasil mengumpulkan poin Arcade dapat menukarkan poin mereka saat jendela penukaran resmi (Arcade Prize Counter) dibuka di akhir musim.
+
+### Rincian Tier dan Batas Poin:
+1. Tier Trooper (Minimal 50 Poin Arcade)
+   - Kuota: 6.000 slot penukaran.
+   - Contoh Merchandise: The Arcade Travel Bottle (botol stainless steel ramping anti-bocor), The Arcade Magic Mug (cangkir keramik bunglon yang berubah warna saat diisi air panas).
+
+2. Tier Ranger (Minimal 75 Poin Arcade)
+   - Kuota: 4.000 slot penukaran.
+   - Contoh Merchandise: The Arcade Backpack (ransel laptop anti-cipratan air), The Arcade Travel Bottle, The Arcade Magic Mug.
+
+3. Tier Champion (Minimal 95 Poin Arcade)
+   - Kuota: 3.000 slot penukaran.
+   - Paket merchandise eksklusif level mahir dengan perlengkapan kerja premium Google Cloud.
+
+4. Tier Legend (Minimal 120 Poin Arcade)
+   - Kuota: 1.000 slot penukaran (tier tertinggi).
+   - Paket merchandise terlengkap dan paling prestisius bagi peserta dengan dedikasi maksimal.
+
+### Mekanisme Penukaran Waterfall:
+Alokasi hadiah menggunakan sistem siapa cepat dia dapat (first-come, first-served). Jika kuota slot pada tier yang dibidik peserta habis saat penukaran dibuka, sisa poin peserta tetap dapat dialihkan secara waterfall untuk mengklaim paket merchandise pada tier di bawahnya yang masih tersedia.
+
+---
+
+## 5. Panduan Menghubungkan Profil Publik Cloud Skills Boost
+
+Agar kalkulator Arcade Hub dapat membaca dan menghitung poin secara otomatis:
+1. Langkah 1: Masuk ke akun Google Cloud Skills Boost Anda, buka menu profil, klik "Edit profile", dan centang opsi "Make profile public".
+2. Langkah 2: Klik tombol "View public profile".
+3. Langkah 3: Salin tautan di bilah alamat peramban (format URL: `https://www.cloudskillsboost.google/public_profiles/<UUID>`), lalu tempelkan di kotak pencarian beranda Arcade Hub (https://arcadehub.web.id/).
+
+---
+
+## 6. Pertanyaan Umum yang Sering Ditanyakan (FAQ Program)
+
+T: Apa itu program Google Cloud Arcade Fasilitator?
+J: Program beasiswa coding gamifikasi dari Google Cloud di bidang Cloud, AI, ML, dan Data Engineering. Program ini gratis untuk seluruh WNI. Peserta menyelesaikan game dan skill badge, mengumpulkan poin, serta menukarkannya dengan merchandise resmi Google.
+
+T: Bagaimana jika poin saya terbaca 0 padahal sudah menyelesaikan banyak badge?
+J: Penyebab paling umum adalah pengaturan profil belum disetel ke "Public" atau badge diselesaikan di luar rentang musim Arcade 2026 (Januari sampai Desember 2026). Badge tahun sebelumnya tidak dihitung dalam musim berjalan.
+
+T: Kenapa course completion badge tidak menambah poin?
+J: Aturan silabus resmi Google Cloud Arcade hanya memberikan poin pada "Skill Badge" (yang memiliki challenge lab terverifikasi) dan "Arcade Game". Kursus biasa tanpa lab tantangan tidak bernilai poin.
+
+T: Berapa batas lab yang bisa saya selesaikan setiap hari?
+J: Maksimum 15 lab dalam 24 jam. Batas ini merupakan kebijakan keamanan bawaan dari platform Google Cloud Skills Boost dan tidak dapat diubah oleh fasilitator.
+
+T: Kapan hadiah merchandise dikirim ke alamat rumah?
+J: Pengiriman hadiah diproses oleh pihak logistik resmi Google setelah jendela Arcade Prize Counter ditutup dan verifikasi alamat selesai dilakukan di akhir program.
+
+---
+
+## 7. Direktori Rute dan Navigasi Situs
+
+- Beranda & Cek Poin: https://arcadehub.web.id/
+- Papan Peringkat (Leaderboard): https://arcadehub.web.id/leaderboard
+- Katalog Badge & Game: https://arcadehub.web.id/catalog
+- Informasi Hadiah & Swag: https://arcadehub.web.id/prizes
+- Panduan & FAQ Program: https://arcadehub.web.id/info
+- Statistik Guild: https://arcadehub.web.id/guilds
+- Roadmap Pengembangan: https://arcadehub.web.id/roadmap
+- Panduan Kontribusi: https://arcadehub.web.id/contribute
+- Ringkasan LLM Ringkas: https://arcadehub.web.id/llms.txt
+- Dokumentasi Penuh LLM: https://arcadehub.web.id/llms-full.txt

@@ -10,3 +10,7 @@ Allow: /
 Disallow: /api/
 
 Sitemap: https://arcadehub.web.id/sitemap.xml
+
+# Ringkasan konteks dan dokumentasi penuh untuk agen AI dan LLM crawler
+# https://arcadehub.web.id/llms.txt
+# https://arcadehub.web.id/llms-full.txt

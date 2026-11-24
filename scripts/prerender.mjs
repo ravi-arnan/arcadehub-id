@@ -72,7 +72,8 @@ function halaman({ path, title, description, schema, breadcrumb }) {
     `<meta name="twitter:description" content="${attr(description)}" />`, 'twitter:description', path)
 
   const schemas = []
-  if (schema) schemas.push(schema)
+  if (Array.isArray(schema)) schemas.push(...schema)
+  else if (schema) schemas.push(schema)
   const bc = breadcrumbSchemaFor(path, breadcrumb)
   if (bc) schemas.push(bc)
 

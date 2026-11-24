@@ -14,6 +14,7 @@ Arcade Hub (https://arcadehub.web.id) membantu peserta komunitas memantau progre
 - Statistik Guild (https://arcadehub.web.id/guilds): Statistik performa dan rata-rata poin antar guild peserta.
 - Roadmap Pengembangan (https://arcadehub.web.id/roadmap): Rencana rilis dan status fitur Arcade Hub.
 - Panduan Kontribusi (https://arcadehub.web.id/contribute): Panduan bagi pengembang open source yang ingin berkontribusi.
+- Dokumentasi Penuh (https://arcadehub.web.id/llms-full.txt): Seluruh rincian Q&A, formula poin, access code game aktif, dan kuota tier hadiah untuk agen AI.
 
 ## Aturan Perhitungan Poin (Arcade Season 2026)
 

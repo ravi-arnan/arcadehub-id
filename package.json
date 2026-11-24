@@ -11,7 +11,8 @@
     "test": "node --test",
     "preview:csp": "node scripts/preview-headers.mjs",
     "check:arcade": "node scripts/check-arcade.mjs",
-    "gen:solutions": "node scripts/gen-lab-solutions.mjs"
+    "gen:solutions": "node scripts/gen-lab-solutions.mjs",
+    "ping:indexnow": "node scripts/indexnow.mjs"
   },
   "dependencies": {
     "@libsql/client": "^0.18.0",
