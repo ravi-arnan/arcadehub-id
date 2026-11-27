@@ -25,18 +25,18 @@ export interface AnnouncementConfig {
 // `links` opsional: URL ditulis lengkap di sini (bukan ambil dari CONFIG) karena
 // tiap pengumuman bisa menunjuk dokumen yang berbeda.
 export const ANNOUNCEMENT: AnnouncementConfig = {
-  id: '2026-11-23-buildathon',
-  date: '23 November 2026',
-  title: 'Arcade Build-a-thon: Deploy Your AI Agent (+7 poin)',
+  id: '2026-11-28-swag-polo',
+  date: '28 November 2026',
+  title: 'Swag Drop Terbaru: The Arcade Polo T-Shirt',
   body: [
-    'Event baru Arcade Build-a-thon: Deploy Your AI Agent sudah live di Google Skills. Bangun dan deploy public AI agent (Evaluator, Navigator, atau Researcher) ke Cloud Run untuk meraih hingga 7 poin Arcade: 6 poin untuk build, deploy & verifikasi agent, ditambah 1 poin bonus jika memposting screen recording demo live agent di media sosial dengan hashtag #GoogleCloudArcade #GEAR #Arcadebuildathon.',
-    'Event ini terbuka untuk peserta baru maupun yang pernah mengerjakan Bonus Milestone AI Agent sebelumnya. Progresnya kini bisa dicatat di tab Poin Saya.',
-    'Pengingat penting: selesaikan 6 game Arcade November 2026 sebelum 24 November 2026, sebelum game Desember rilis bulan depan.',
+    'Google Skills Arcade resmi merilis swag drop terbaru: The Arcade Polo T-Shirt. Kaos polo hitam klasik berlogo Google Cloud dengan aksen list putih di kerah dan lengan ini terbuka untuk peserta yang mencapai tier Arcade Trooper (50+ poin) maupun Arcade Ranger (75+ poin).',
+    'Daftar hadiah, rincian fitur, dan foto preview untuk tier Trooper serta Ranger sudah diperbarui di halaman Hadiah.',
+    'Terus kejar poin dari Skill Badge, Arcade Game, dan Arcade Build-a-thon: Deploy Your AI Agent (+7 poin) sebelum penukaran Prize Counter dibuka akhir tahun nanti.',
   ],
   links: [
-    { label: 'Mulai Arcade Build-a-thon', href: 'https://www.skills.google/course_templates/1968?utm_source=arcade-hub' },
-    { label: 'Catat poin di Poin Saya', href: '/' },
-    { label: 'Halaman Arcade resmi', href: 'https://go.skills.google/arcade' },
+    { label: 'Lihat di halaman Hadiah', href: '/prizes' },
+    { label: 'Pengumuman resmi di Forum', href: 'https://discuss.google.dev/t/swag-drop-the-arcade-polo-t-shirt/417386' },
+    { label: 'Cek poin saya', href: '/' },
   ],
   signature: 'R',
 }

@@ -17,8 +17,9 @@ const SWAG_TIERS: SwagTier[] = [
     spots: 6000,
     stars: 1,
     badgeSvg: '/img/arcade/arcade-trooper.svg',
-    image: '/img/swags/trooper.webp?v=nov3',
+    image: '/img/swags/trooper.webp?v=nov28',
     items: [
+      { name: 'The Arcade Polo T-Shirt', desc: 'Kaos polo hitam klasik berlogo Google Cloud dengan kerah berlist putih' },
       { name: 'The Arcade Travel Bottle', desc: 'Botol stainless steel 5.5 cm ramping, anti-bocor' },
       { name: 'The Arcade Magic Mug', desc: 'Cangkir keramik bunglon dengan desain arcade saat panas' },
     ],
@@ -31,8 +32,9 @@ const SWAG_TIERS: SwagTier[] = [
     spots: 4000,
     stars: 2,
     badgeSvg: '/img/arcade/arcade-ranger.svg',
-    image: '/img/swags/ranger.webp?v=nov3',
+    image: '/img/swags/ranger.webp?v=nov28',
     items: [
+      { name: 'The Arcade Polo T-Shirt', desc: 'Kaos polo hitam klasik berlogo Google Cloud dengan kerah berlist putih' },
       { name: 'The Arcade Backpack', desc: 'Ransel tahan cipratan air dengan slot laptop' },
       { name: 'The Arcade Travel Bottle', desc: 'Botol minum stainless steel ringkas' },
       { name: 'The Arcade Magic Mug', desc: 'Cangkir keramik bunglon bersuhu panas ramah lingkungan' },
@@ -166,6 +168,18 @@ const SPOTLIGHT_ITEMS: SpotlightItem[] = [
       'Advanced double-wall vacuum insulation tahan dingin hingga 24 jam',
       'Leak-resistant seal dengan straw lid praktis untuk mobilitas',
       'Protective rubber boot anti-slip yang dapat dilepas untuk cup holder mobil',
+    ],
+  },
+  {
+    name: 'The Arcade Polo T-Shirt',
+    tiers: 'Trooper & Ranger',
+    image: '/img/swags/item-polo.webp?v=nov28',
+    forumUrl: 'https://discuss.google.dev/t/swag-drop-the-arcade-polo-t-shirt/417386',
+    features: [
+      'Kaos polo hitam klasik berlogo Google Cloud di dada kiri dan lengan kanan',
+      'Bahan lembut dan breathable untuk kenyamanan sesi lab panjang maupun harian',
+      'Desain rapi serbaguna dengan aksen list putih di kerah dan ujung lengan',
+      'Potongan pas dan bersih untuk meetup teknologi, hackathon, atau kerja santai',
     ],
   },
 ]
