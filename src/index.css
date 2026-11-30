@@ -601,6 +601,8 @@ button.ri-head{display:flex;align-items:center;gap:10px;width:100%;padding:0;bac
 .bh-reward-line b{color:#ffd54f}
 .bh-reward-code{display:inline-block;margin-top:4px;font-size:11px;background:rgba(255,255,255,.08);border:1px solid var(--line);padding:3px 8px;border-radius:6px;color:#e2e8f0;font-family:monospace;word-break:normal}
 .bh-actions{display:flex;align-items:center;gap:10px;margin-top:6px;flex-wrap:wrap}
+.bh-deadline-text{margin:3px 0 2px;font-size:12.5px;color:#cbd5e1;line-height:1.5}
+.bh-deadline-text b{color:#ffd54f}
 .bh-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;font-family:'PS2P',monospace;font-size:10px;font-weight:700;height:34px;padding:0 15px;border-radius:8px;text-decoration:none;cursor:pointer;transition:.14s;box-sizing:border-box;line-height:1;white-space:nowrap}
 .bh-btn-primary{color:#1a1400;background:linear-gradient(180deg,#fcd452,#f0b429);border:1px solid rgba(255,255,255,.3);box-shadow:0 4px 14px rgba(var(--gold-rgb),.35)}
 .bh-btn-primary:hover{filter:brightness(1.08);transform:translateY(-1px)}

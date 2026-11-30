@@ -105,6 +105,9 @@ export default function BuildathonCard({ score, bonusDone = false, onPtsChange }
       </div>
       <div className="card-note" style={{ marginTop: 0 }}>
         Bangun dan deploy public AI agent (Evaluator, Navigator, atau Researcher) ke Cloud Run lewat Google Skills untuk meraih hingga <b>{maxPts} poin Arcade</b>. Terbuka untuk peserta baru maupun alumni Bonus Milestone.
+        <div style={{ marginTop: 4 }}>
+          Batas Submission Form: <b>25 Desember 2026, 23:59 IST (26 Des 2026, 01:29 WIB)</b>
+        </div>
       </div>
 
       <div className="bm-req">

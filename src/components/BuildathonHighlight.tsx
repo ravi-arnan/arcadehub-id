@@ -50,6 +50,10 @@ export const BuildathonHighlight = memo(function BuildathonHighlight({}: Buildat
             </p>
           </div>
 
+          <p className="bh-deadline-text">
+            Batas Submission Form: <b>25 Desember 2026, 23:59 IST (26 Des 2026, 01:29 WIB)</b>
+          </p>
+
           <div className="bh-actions">
             <a
               href={CONFIG.buildathonUrl}

@@ -51,6 +51,7 @@ Catatan: Bonus milestone tidak bersifat akumulatif. Hanya bonus dari tier milest
 ### E. Bonus Tambahan: Arcade Build-a-thon (+7 Poin)
 - Tantangan mandiri di Google Skills bertajuk "Deploy Your AI Agent" untuk mendeploy public AI agent ke Google Cloud Run.
 - Potensi poin: Hingga +7 Poin Arcade (+6 poin dari build, deploy, dan verifikasi agent, ditambah +1 poin bonus jika memposting screen recording demo live agent di media sosial dengan tagar resmi #GoogleCloudArcade #GEAR #Arcadebuildathon).
+- Batas akhir pengisian form verifikasi: 25 Desember 2026 pukul 23:59 IST (26 Desember 2026 pukul 01:29 WIB), bertepatan dengan penutupan Arcade Campaign 2026. Submit form segera setelah deploy selagi agent masih live dan kredit aktif karena verifikasi otomatis membutuhkan agent yang sedang aktif.
 
 ### F. Ketentuan Lab dan Tanggal Berlaku
 - Batas kuota harian: Maksimum 15 lab dalam rentang 24 jam (kebijakan ketat Google Cloud Skills Boost untuk mencegah otomatisasi dan kelelahan sistem). Batas ini tidak dapat dinaikkan.
