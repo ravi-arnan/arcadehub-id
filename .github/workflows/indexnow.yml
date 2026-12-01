@@ -1,0 +1,29 @@
+name: IndexNow
+
+# Kirim sinyal URL terbaru ke IndexNow (Bing dan mesin pencari mitra) setiap kali
+# perubahan masuk ke main atau saat dipicu manual sesudah deploy produksi.
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'index.html'
+      - 'lib/seoRoutes.js'
+      - 'lib/gameCatalog.js'
+      - 'public/**'
+      - 'src/**'
+      - '.github/workflows/indexnow.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Kirim URL ke IndexNow
+        run: npm run ping:indexnow
