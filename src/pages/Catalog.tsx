@@ -491,9 +491,9 @@ export default function Catalog() {
       )}
 
       <div className="card" id="katalog">
-        <div className="card-h">
+        <h1 className="card-h">
           Katalog Badge <span className="card-tag">{doneCount}/{items.length}</span>
-        </div>
+        </h1>
 
         <div className="catcontrols">
           <div className="cattabs">

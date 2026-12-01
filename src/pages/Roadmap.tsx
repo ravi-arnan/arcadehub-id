@@ -212,7 +212,7 @@ export default function Roadmap() {
   return (
     <div>
       <div className="card rm-intro">
-        <div className="card-h">Roadmap Arcade Hub</div>
+        <h1 className="card-h">Roadmap Arcade Hub</h1>
         <p className="rm-lead">
           Target dan arah pengembangan Arcade Hub. Tools ini open-source dan digerakkan komunitas fasilitator, jadi urutan bisa berubah sesuai kebutuhan dan masukan.
         </p>

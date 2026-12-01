@@ -251,7 +251,7 @@ export default function Prizes() {
 
       {/* Kartu Tier Hadiah */}
       <div className="card">
-        <h2 className="card-h arcade-tier-title">ARCADE PRIZE TIERS · MUSIM 2026</h2>
+        <h1 className="card-h arcade-tier-title">ARCADE PRIZE TIERS · MUSIM 2026</h1>
         <div className="card-note" style={{ marginTop: 0, marginBottom: 14 }}>
           Merchandise resmi Google Cloud Arcade musim 2026. Penukaran dibuka serentak pada Prize Counter akhir tahun melalui sistem waterfall.
         </div>

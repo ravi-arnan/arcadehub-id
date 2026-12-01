@@ -122,7 +122,7 @@ function MyPoints() {
     return (
       <div className="joincard">
         <ArcadeHero />
-        <div className="jt">Hitung poin otomatis</div>
+        <h1 className="jt">Hitung poin otomatis</h1>
         <p className="jp">
           Tempel link <b>public profile Google Cloud Skills Boost</b> kamu. Poin, milestone, dan tier dihitung otomatis dari badge-mu. Tidak ada input manual.
         </p>
@@ -160,6 +160,7 @@ function MyPoints() {
   const fs = score?.facilSkills || 0
   return (
     <div>
+      <h1 className="sr-only">Tracker Poin Google Cloud Arcade Fasilitator 2026</h1>
       <div className="total">
         <div>
           <div className="lab">

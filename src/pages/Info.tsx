@@ -42,6 +42,7 @@ const FAQ: [string, string][] = INFO_FAQ.map((item) => [item.q, item.a])
 export default function Info() {
   return (
     <div className="info">
+      <h1 className="sr-only">Panduan, Info Program, dan FAQ Google Cloud Arcade 2026</h1>
       {/* Pengumuman yang sedang aktif, sumbernya sama dengan modal (config.ts). */}
       {ANNOUNCEMENT?.id && (
         <div className="infocard ann">

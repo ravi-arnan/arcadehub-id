@@ -944,7 +944,6 @@ button.ri-head{display:flex;align-items:center;gap:10px;width:100%;padding:0;bac
 button{font-family:inherit;cursor:pointer}
 input{font-family:inherit}
 
-h1{font-family:'PS2P';color:var(--gold);font-size:25px;line-height:1.25;text-shadow:0 4px 0 rgba(0,0,0,.35)}
 .deadline{margin-bottom:18px;text-align:center}
 .dl{display:inline-block;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:14px;color:#e8eefb}
 .dl b{color:var(--gold);font-variant-numeric:tabular-nums}
@@ -1449,7 +1448,7 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-o
 .errbound{max-width:460px;margin:60px auto;text-align:center;padding:28px}
 .errbound .eb-emoji{margin-bottom:8px;color:var(--gold)}
 .errbound .eb-emoji svg{width:44px;height:44px}
-.errbound h1{font-size:16px;margin:0 0 10px}
+.errbound h1{font-family:'PS2P';color:var(--gold);font-size:16px;line-height:1.25;text-shadow:0 4px 0 rgba(0,0,0,.35);margin:0 0 10px}
 .errbound p{color:var(--muted);font-size:14px;line-height:1.6;margin:0 0 18px}
 
 /* halaman guild (/guilds) */

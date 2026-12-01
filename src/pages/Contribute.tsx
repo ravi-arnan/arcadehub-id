@@ -60,7 +60,7 @@ export default function Contribute() {
   return (
     <div className="contrib">
       <section className="ch-hero">
-        <h2 className="ch-title">Kontributor Komunitas</h2>
+        <h1 className="ch-title">Kontributor Komunitas</h1>
         <p className="ch-sub">
           Orang-orang yang bikin Arcade Hub makin oke. Proyek ini <b>open source (MIT)</b>, siapa pun boleh ikut ngoding, lapor bug, atau nambah ide.
         </p>

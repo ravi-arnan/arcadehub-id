@@ -353,6 +353,7 @@ export default function Leaderboard() {
 
   return (
     <div>
+      <h1 className="sr-only">Leaderboard Komunitas Google Cloud Arcade 2026</h1>
       <div className="lb-note" id="lb-top">
         <span>
           Poin otomatis tersinkron dari tab <b>Poin Saya</b>. Masukkan link profil di sana, kamu langsung muncul di sini.

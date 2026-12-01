@@ -50,7 +50,7 @@ export default function Guilds() {
   if (members === null) {
     return (
       <div className="card">
-        <div className="card-h">Guild</div>
+        <h1 className="card-h">Guild</h1>
         <div className="rskel">
           {[0, 1, 2].map((i) => (
             <div key={i} className="skel sk-block short" />
@@ -65,6 +65,7 @@ export default function Guilds() {
   if (guilds.length === 0) {
     return (
       <div className="empty">
+        <h1 className="sr-only">Perbandingan Guild</h1>
         Belum ada peserta sama sekali. <Link to="/">Hitung poinmu di Poin Saya</Link> untuk jadi yang pertama.
       </div>
     )
@@ -77,9 +78,9 @@ export default function Guilds() {
   return (
     <div>
       <div className="card">
-        <div className="card-h">
+        <h1 className="card-h">
           Perbandingan Guild <span className="card-tag">{guilds.length}</span>
-        </div>
+        </h1>
         <div className="card-note" style={{ marginTop: 0 }}>
           Guild diambil dari kode yang dipakai peserta saat menghitung poin. Peserta tanpa kode masuk
           ke <b>Umum</b>. Urutannya memakai total poin, jadi guild besar wajar unggul. Kolom rata-rata
