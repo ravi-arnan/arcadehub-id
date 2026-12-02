@@ -1,9 +1,12 @@
 // Tema Halloween (Oktober 2026): nonaktif setelah Oktober selesai.
 export const HALLOWEEN: boolean = false
 
-// Tema Diwali (November 2026): menghidupkan dekorasi Pixel Diya dan Sky Lantern
-// mengikuti halaman Arcade resmi Google yang bulan ini merayakan Diwali.
-export const DIWALI: boolean = true
+// Tema Diwali (November 2026): nonaktif setelah November selesai.
+export const DIWALI: boolean = false
+
+// Tema Winter / Holiday (Desember 2026): menghidupkan efek salju, Pixel Tree,
+// ornamen gantung 8-bit, serta palet musim dingin mengikuti halaman Arcade resmi Google.
+export const HOLIDAY: boolean = true
 
 export interface AnnouncementLink {
   label: string
@@ -25,18 +28,18 @@ export interface AnnouncementConfig {
 // `links` opsional: URL ditulis lengkap di sini (bukan ambil dari CONFIG) karena
 // tiap pengumuman bisa menunjuk dokumen yang berbeda.
 export const ANNOUNCEMENT: AnnouncementConfig = {
-  id: '2026-11-28-swag-polo',
-  date: '28 November 2026',
-  title: 'Swag Drop Terbaru: The Arcade Polo T-Shirt',
+  id: '2026-12-02-december-arcade',
+  date: '2 Desember 2026',
+  title: 'Game Arcade Desember 2026 sudah rilis',
   body: [
-    'Google Skills Arcade resmi merilis swag drop terbaru: The Arcade Polo T-Shirt. Kaos polo hitam klasik berlogo Google Cloud dengan aksen list putih di kerah dan lengan ini terbuka untuk peserta yang mencapai tier Arcade Trooper (50+ poin) maupun Arcade Ranger (75+ poin).',
-    'Daftar hadiah, rincian fitur, dan foto preview untuk tier Trooper serta Ranger sudah diperbarui di halaman Hadiah.',
-    'Terus kejar poin dari Skill Badge, Arcade Game, dan Arcade Build-a-thon: Deploy Your AI Agent (+7 poin) sebelum penukaran Prize Counter dibuka akhir tahun nanti.',
+    "Enam game Arcade Desember 2026 sudah tayang di Google Skills, termasuk Arcade Simulator: Cloud Network Engineer dan game spesial liburan 'Tis the Season.",
+    'Buka tab Katalog untuk access code tiap game. Klik kartu game untuk menyalin kode secara instan. Tiap game bernilai 1 poin dan mengisi syarat game milestone.',
+    'Tampilan juga diperbarui ke tema Winter / Holiday Desember mengikuti halaman Arcade resmi Google. Bulan ini adalah bulan terakhir Arcade Season 2026, pastikan poin dan verifikasi Build-a-thon selesai sebelum tenggat 25 Desember 2026.',
   ],
   links: [
-    { label: 'Lihat di halaman Hadiah', href: '/prizes' },
-    { label: 'Pengumuman resmi di Forum', href: 'https://discuss.google.dev/t/swag-drop-the-arcade-polo-t-shirt/417386' },
     { label: 'Cek poin saya', href: '/' },
+    { label: 'Buka katalog game', href: '/catalog' },
+    { label: 'Halaman Arcade resmi', href: 'https://go.skills.google/arcade' },
   ],
   signature: 'R',
 }

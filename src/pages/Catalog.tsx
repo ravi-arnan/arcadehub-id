@@ -357,7 +357,7 @@ const PastGames = memo(function PastGames({ gameBadges }: { gameBadges: { title?
         <ToggleButton open={open} onToggle={() => setOpen((o) => !o)} />
       </div>
       <div className="card-note" style={{ marginTop: 0, marginBottom: open ? 14 : 0 }}>
-        Game Arcade Januari–September 2026 yang sudah ditutup. Tidak bisa dikerjakan lagi, tapi kalau kamu
+        Game Arcade Januari sampai November 2026 yang sudah ditutup. Tidak bisa dikerjakan lagi, tapi kalau kamu
         sempat main, poinnya tetap dihitung di total Season 2026
         {mine.length > 0 && <> (punyamu <b>{mine.length} game = {minePts} poin</b>)</>}.
       </div>
@@ -392,7 +392,7 @@ const PastGames = memo(function PastGames({ gameBadges }: { gameBadges: { title?
           </div>
         ))}
         <div className="blnote">
-          Sumber: bagian “Game over!” di halaman resmi Google Skills Arcade (arsip 1 Okt 2026).
+          Sumber: bagian "Game over!" di halaman resmi Google Skills Arcade (arsip 2 Des 2026).
           Game spesial bernilai 2–3 poin, sisanya 1 poin. “Arcade Skill Up Summer” dan “Arcade
           Expressive Efficiency” berjalan dua bulan (Mei–Juni) jadi hanya dihitung sekali.
         </div>
@@ -426,7 +426,7 @@ export default function Catalog() {
       type: 'game',
       name: g.name,
       title: g.sub ? `${g.name}: ${g.sub}` : g.name,
-      img: g.img + '?v=7',
+      img: g.img + '?v=8',
       code: g.code || null,
       url: g.off || !g.game ? null : gameUrl(g.game),
       off: g.off || null,

@@ -1,9 +1,10 @@
-// Banner resmi Google Cloud Arcade global (go.cloudskillsboost.google/arcade)
-// Menggunakan banner resmi responsif November 2026: header-desktop.webp di desktop dan header-mobile.webp di mobile.
-// Dilengkapi dekorasi Pixel Diya resmi selama festival Diwali (DIWALI = true).
+// Banner resmi Google Cloud Arcade global (go.skills.google/arcade)
+// Menggunakan banner resmi responsif Desember 2026: header-desktop.webp di desktop dan header-mobile.webp di mobile.
+// Dilengkapi dekorasi Pixel Tree selama tema HOLIDAY = true (atau Pixel Diya saat DIWALI = true).
 import { memo } from 'react'
-import { DIWALI } from '../config'
+import { DIWALI, HOLIDAY } from '../config'
 import { PixelDiya } from '../diwali'
+import { PixelTree } from '../holiday'
 
 export default memo(function ArcadeHero() {
   return (
@@ -11,20 +12,30 @@ export default memo(function ArcadeHero() {
       <picture>
         <source
           media="(max-width: 640px)"
-          srcSet="/img/arcade/header-mobile.webp?v=nov2"
+          srcSet="/img/arcade/header-mobile.webp?v=dec1"
           width="1200"
-          height="832"
+          height="836"
         />
         <img
-          src="/img/arcade/header-desktop.webp?v=nov2"
+          src="/img/arcade/header-desktop.webp?v=dec1"
           alt="Google Cloud Arcade: The Arcade"
           className="ahero-img"
           width="2400"
-          height="544"
+          height="538"
           loading="eager"
           decoding="async"
         />
       </picture>
+      {HOLIDAY && (
+        <>
+          <div className="ah-tree ah-tree-left" aria-hidden="true">
+            <PixelTree />
+          </div>
+          <div className="ah-tree ah-tree-right" aria-hidden="true">
+            <PixelTree />
+          </div>
+        </>
+      )}
       {DIWALI && (
         <>
           <div className="ah-diya ah-diya-left" aria-hidden="true">

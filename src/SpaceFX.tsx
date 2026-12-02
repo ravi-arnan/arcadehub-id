@@ -1,11 +1,12 @@
 import React, { memo } from 'react'
 // Dekorasi background bertema arcade: starfield.
-// Selama DIWALI (November 2026), ditambah lampion langit (sky lantern) mengambang,
-// partikel cahaya melayang (floating magic lights), dan glow hangat,
-// mengikuti halaman Arcade resmi Google global.
-import { HALLOWEEN, DIWALI } from './config'
+// Selama DIWALI (November 2026), ditambah lampion langit dan partikel cahaya.
+// Selama HOLIDAY (Desember 2026), ditambah salju turun, ornamen piksel gantung,
+// dan glow musim dingin mengikuti halaman Arcade resmi Google global.
+import { HALLOWEEN, DIWALI, HOLIDAY } from './config'
 import { Ghost, Pumpkin } from './halloween'
 import { DiwaliSkyLanterns, DiwaliFloatingLights } from './diwali'
+import { HolidaySnow, HolidayOrnaments } from './holiday'
 
 export default memo(function SpaceFX(): React.JSX.Element {
   return (
@@ -13,9 +14,16 @@ export default memo(function SpaceFX(): React.JSX.Element {
       <div className="spacefx spacefx-bg" aria-hidden="true">
         {HALLOWEEN && <div className="hw-glow" />}
         {DIWALI && <div className="diwali-glow" />}
+        {HOLIDAY && <div className="holiday-glow" />}
         <div className="stars stars-a" />
         <div className="stars stars-b" />
       </div>
+      {HOLIDAY && (
+        <div className="holiday-fx" aria-hidden="true">
+          <HolidaySnow />
+          <HolidayOrnaments />
+        </div>
+      )}
       {DIWALI && (
         <div className="diwali-fx" aria-hidden="true">
           <DiwaliSkyLanterns />

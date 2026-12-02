@@ -63,35 +63,35 @@ Catatan: Bonus milestone tidak bersifat akumulatif. Hanya bonus dari tier milest
 
 Daftar Arcade Game aktif bulan berjalan yang dapat dikerjakan peserta lengkap dengan kode akses dan URL resmi:
 
-1. Arcade Base Camp November 2026
-   - Game ID: 7564
-   - Access Code: 1q-basecamp-02108
-   - URL: https://www.cloudskillsboost.google/games/7564
+1. Arcade Base Camp December 2026
+   - Game ID: 7612
+   - Access Code: 1q-basecamp-3470
+   - URL: https://www.cloudskillsboost.google/games/7612
 
-2. Arcade Adventure: Cloud Infrastructure & App Scale
-   - Game ID: 7561
-   - Access Code: 1q-cluster-51301
-   - URL: https://www.cloudskillsboost.google/games/7561
+2. Arcade Adventure: App Deployment
+   - Game ID: 7609
+   - Access Code: 1q-deployment-2547
+   - URL: https://www.cloudskillsboost.google/games/7609
 
-3. Arcade Voyage: Python Apps & Data Analytics
-   - Game ID: 7562
-   - Access Code: 1q-analytics-29273
-   - URL: https://www.cloudskillsboost.google/games/7562
+3. Arcade Voyage: Serverless Functions and Smart APIs
+   - Game ID: 7610
+   - Access Code: 1q-functions-2502
+   - URL: https://www.cloudskillsboost.google/games/7610
 
-4. Arcade Trail: Cloud Security & GKE Cost Control
-   - Game ID: 7563
-   - Access Code: 1q-machine-42361
-   - URL: https://www.cloudskillsboost.google/games/7563
+4. Arcade Trail: Speech AI and GKE Autopilot
+   - Game ID: 7611
+   - Access Code: 1q-autopilot-9102
+   - URL: https://www.cloudskillsboost.google/games/7611
 
-5. Arcade Special: Diwali in the Cloud
-   - Game ID: 7565
-   - Access Code: 1q-diwali-10000
-   - URL: https://www.cloudskillsboost.google/games/7565
+5. Arcade Special: 'Tis the Season
+   - Game ID: 7614
+   - Access Code: 1q-holiday-4260
+   - URL: https://www.cloudskillsboost.google/games/7614
 
-6. Arcade Simulator: Cloud Infrastructure Engineer
-   - Game ID: 7566
-   - Access Code: 1q-infraeng-41850
-   - URL: https://www.cloudskillsboost.google/games/7566
+6. Arcade Simulator: Cloud Network Engineer
+   - Game ID: 7613
+   - Access Code: 1q-network-0192
+   - URL: https://www.cloudskillsboost.google/games/7613
 
 ---
 

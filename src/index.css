@@ -60,6 +60,79 @@ html.halloween .fc-btn,
 html.halloween .wabtn{background:linear-gradient(45deg,#ff6f00,#8e24aa);
   box-shadow:0 8px 20px rgba(142,36,170,.4)}
 
+/* ===== Tema Winter / Holiday (Desember 2026) ===== */
+/* Palet disamakan dengan halaman Arcade resmi Google Desember 2026: latar biru malam musim
+   dingin (#071C35, #174689, #081529), aksen emas hangat (#ffa726), teks redup biru es (#bdd0ea),
+   serta sentuhan garis candy-cane pada hero banner. Aktif selama HOLIDAY di src/config.ts. */
+html.holiday{
+  --gold:#ffa726;--gold-rgb:255,167,38;
+  --muted:#bdd0ea;
+  --card:rgba(255,255,255,.06);--line:rgba(179,229,252,.18);
+  --panel:#0b203d;
+}
+html.holiday body{
+  background-color:#071c35;
+  background-image:
+    radial-gradient(900px 520px at 80% -6%,rgba(79,195,247,.2),transparent 62%),
+    radial-gradient(760px 480px at 8% 12%,rgba(23,70,137,.38),transparent 66%),
+    linear-gradient(180deg,#071c35 0%,#102d56 40%,#0d2240 74%,#081529 100%);
+}
+html.holiday .topbar::before{background:rgba(7,28,53,.88)}
+html.holiday .ahero{
+  border-color:rgba(179,229,252,.35);
+  box-shadow:0 8px 26px rgba(7,28,53,.65),0 0 18px rgba(79,195,247,.16);
+  background:#071c35;
+}
+html.holiday .ahero::after{
+  content:'';
+  position:absolute;
+  left:0;right:0;bottom:0;height:3px;
+  background:repeating-linear-gradient(45deg,#e53935 0 8px,#ffffff 8px 16px,#2e7d32 16px 24px);
+  pointer-events:none;
+  z-index:11;
+}
+/* Tombol aksi, bubble Masukan, pil nav aktif, chip filter aktif, kartu Total Poin, dan tombol
+   Gabung Grup WhatsApp diubah ke nuansa glacial ice / freezed dengan kilau es di sisi atas.
+   Hijau kecil untuk status "selesai" (centang, bar milestone) dibiarkan sebagai sinyal status. */
+html.holiday .joinbtn,
+html.holiday .fab,
+html.holiday .fc-btn,
+html.holiday .wabtn{
+  background:linear-gradient(180deg,#38bdf8,#0284c7);
+  border:1px solid rgba(224,247,250,.55);
+  color:#fff;
+  text-shadow:0 1px 2px rgba(7,28,53,.35);
+  box-shadow:0 8px 20px rgba(56,189,248,.32),inset 0 1.5px 0 rgba(255,255,255,.6);
+}
+html.holiday .joinbtn:hover,
+html.holiday .fab:hover,
+html.holiday .fc-btn:hover,
+html.holiday .wabtn:hover{
+  box-shadow:0 0 22px rgba(125,211,252,.6),inset 0 1.5px 0 rgba(255,255,255,.78);
+  filter:brightness(1.06);
+}
+html.holiday .fabpanel{background:#0b203d}
+html.holiday .fp-h svg{color:#7dd3fc}
+html.holiday .topnav .navpill,
+html.holiday .catfilter button.on,
+html.holiday .gfilter button.on{
+  background:linear-gradient(180deg,#38bdf8,#0284c7);
+  box-shadow:0 4px 14px rgba(56,189,248,.3),inset 0 1px 0 rgba(255,255,255,.55);
+}
+html.holiday .prizehead,
+html.holiday .total{
+  background:linear-gradient(180deg,#38bdf8,#0369a1);
+  box-shadow:0 14px 34px rgba(2,132,199,.42),inset 0 2px 0 rgba(255,255,255,.65);
+  color:#fff;
+  border-color:rgba(224,247,250,.72);
+}
+html.holiday .prizehead .tier,
+html.holiday .total .tier{background:rgba(7,28,53,.28);color:#fff}
+html.holiday .prizehead .lab,
+html.holiday .total .lab{color:rgba(255,255,255,.9)}
+html.holiday .infocard.hero{background:linear-gradient(160deg,rgba(79,195,247,.14),var(--card))}
+html.holiday ::-webkit-scrollbar-thumb:active{background:linear-gradient(180deg,#38bdf8,#0284c7);background-clip:padding-box}
+
 /* scrollbar bertema arcade */
 *{scrollbar-width:thin;scrollbar-color:rgba(120,140,200,.55) transparent}
 ::-webkit-scrollbar{width:12px;height:12px}
@@ -317,6 +390,108 @@ body{
     animation: none;
   }
   .diwali-canvas, .floating-lantern-wrap { display: none; }
+}
+
+/* ===== Dekorasi Winter / Holiday (Desember 2026) ===== */
+.pixel-tree-svg {
+  width: 44px;
+  height: 56px;
+  shape-rendering: crispEdges;
+  animation: treeBob 2.6s infinite alternate ease-in-out;
+  filter: drop-shadow(0 0 10px rgba(76, 175, 80, 0.65));
+  will-change: transform;
+}
+.tree-light-1 { animation: blinkLight 1s infinite alternate; }
+.tree-light-2 { animation: blinkLight 1s infinite alternate-reverse; }
+@keyframes blinkLight {
+  0% { opacity: 0.35; }
+  100% { opacity: 1; }
+}
+@keyframes treeBob {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-4px); }
+}
+.ah-tree {
+  position: absolute;
+  bottom: 10px;
+  z-index: 10;
+  pointer-events: none;
+}
+.ah-tree-left { left: 14px; }
+.ah-tree-right { right: 14px; }
+@media (max-width: 640px) {
+  .pixel-tree-svg { width: 30px; height: 38px; }
+  .ah-tree { bottom: 6px; }
+  .ah-tree-left { left: 6px; }
+  .ah-tree-right { right: 6px; }
+}
+.holiday-glow {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(65% 42% at 50% -5%, rgba(129, 212, 250, 0.14), transparent 70%),
+    radial-gradient(40% 30% at 85% 95%, rgba(255, 213, 79, 0.06), transparent 70%);
+}
+.holiday-fx {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 20;
+}
+.holiday-snow-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 21;
+}
+.hang-xmas-decor {
+  position: fixed;
+  top: 66px;
+  z-index: 19;
+  pointer-events: none;
+  opacity: 0.92;
+}
+.hang-xmas-left { left: 14px; transform-origin: top left; }
+.hang-xmas-right { right: 14px; transform-origin: top right; }
+.xmas-garland-trio { display: flex; align-items: flex-start; gap: 6px; }
+.hanging-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transform-origin: top center;
+}
+.hang-string {
+  width: 2px;
+  background: linear-gradient(180deg, #FFD54F, #FFFFFF);
+  box-shadow: 0 0 4px rgba(255, 213, 79, 0.8);
+}
+.sway-slow { animation: xmasSway 3.4s ease-in-out infinite alternate; }
+.sway-medium { animation: xmasSway 2.8s ease-in-out infinite alternate-reverse; }
+.sway-bell { animation: bellJingle 2.4s ease-in-out infinite alternate; }
+@keyframes xmasSway {
+  0% { transform: rotate(-6deg); }
+  100% { transform: rotate(6deg); }
+}
+@keyframes bellJingle {
+  0% { transform: rotate(-9deg); }
+  50% { transform: rotate(8deg); }
+  100% { transform: rotate(-5deg); }
+}
+.xmas-svg-ornament {
+  shape-rendering: crispEdges;
+  filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.55));
+}
+@media (max-width: 1240px) {
+  .hang-xmas-decor { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pixel-tree-svg, .tree-light-1, .tree-light-2, .sway-slow, .sway-medium, .sway-bell {
+    animation: none;
+  }
+  .holiday-snow-canvas { display: none; }
 }
 
 /* top nav bar + centered content */
