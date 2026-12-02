@@ -1271,23 +1271,37 @@ input{font-family:inherit}
 .lbs-clear:hover{color:#fff}
 .lbsummary{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
 
-/* Kahoot-style podium (top 3) */
-/* 32px, bukan 18px, dan angkanya BUKAN dikira-kira: .pod-1 dinaikkan 14px lewat transform,
-   dan transform tidak mengubah layout. Jadi jarak yang benar-benar terlihat di atas kartu juara
-   adalah margin dikurangi 14. Dengan 18px dulu, sisanya cuma 4px dan kartu juara nyaris
-   menempel di baris ringkasan, sementara kartu 2 dan 3 tetap lapang. 32 - 14 = 18px, sama
-   dengan jarak yang memang dimaksud sejak awal.
-   Kalau translateY di .pod-1 diubah, sesuaikan angka ini juga. */
-.podium{display:flex;align-items:flex-end;gap:12px;margin-top:32px}
+/* Kahoot-style podium (top 3). Dasar ketiga kartu sejajar di bawah (tanpa translateY di .pod-1);
+   tinggi juara 1 naik secara alami dari plinth yang lebih tinggi + Pixel Crown. */
+.podium{display:flex;align-items:flex-end;gap:12px;margin-top:24px}
 .pod{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;text-align:center;
-  border:1px solid var(--line);border-radius:18px 18px 0 0;padding:16px 10px 0;position:relative}
+  border:1px solid var(--line);border-radius:18px 18px 0 0;padding:18px 10px 0;position:relative;
+  backdrop-filter:blur(8px);
+  box-shadow:0 10px 26px rgba(0,0,0,.28),inset 0 1px 0 rgba(255,255,255,.16);
+  transition:box-shadow .2s ease,border-color .2s ease,filter .2s ease}
+.pod:hover{filter:brightness(1.05)}
 .pod-1{order:2}.pod-2{order:1}.pod-3{order:3}
-.pod-1{background:linear-gradient(180deg,rgba(var(--gold-rgb),.20),rgba(var(--gold-rgb),.03));border-color:rgba(var(--gold-rgb),.55)}
-.pod-2{background:linear-gradient(180deg,rgba(160,107,255,.18),rgba(160,107,255,.03));border-color:rgba(160,107,255,.5)}
-.pod-3{background:linear-gradient(180deg,rgba(52,201,95,.18),rgba(52,201,95,.03));border-color:rgba(52,201,95,.5)}
-.pod-1{transform:translateY(-14px)}
+.pod-1{
+  background:radial-gradient(120% 65% at 50% 0%,rgba(255,213,79,.28),transparent 68%),linear-gradient(180deg,rgba(255,193,7,.22),rgba(255,167,38,.04));
+  border-color:rgba(255,213,79,.65);
+  box-shadow:0 14px 36px rgba(255,167,38,.18),inset 0 1px 0 rgba(255,235,150,.32)
+}
+.pod-1:hover{box-shadow:0 18px 42px rgba(255,167,38,.28),inset 0 1px 0 rgba(255,235,150,.45)}
+.pod-2{
+  background:radial-gradient(120% 65% at 50% 0%,rgba(226,232,240,.22),transparent 68%),linear-gradient(180deg,rgba(148,163,184,.2),rgba(148,163,184,.04));
+  border-color:rgba(203,213,225,.5)
+}
+.pod-3{
+  background:radial-gradient(120% 65% at 50% 0%,rgba(224,159,103,.22),transparent 68%),linear-gradient(180deg,rgba(208,139,82,.2),rgba(208,139,82,.04));
+  border-color:rgba(224,159,103,.5)
+}
 .pod.me{box-shadow:0 0 0 2px var(--gold) inset}
+.pod-crown{width:28px;height:20px;margin-bottom:6px;shape-rendering:crispEdges;
+  filter:drop-shadow(0 2px 8px rgba(255,213,79,.55))}
 .pod-face{position:relative;display:inline-grid;place-items:center}
+.pod-1 .pod-av{box-shadow:0 0 0 3px #ffd54f,0 0 18px rgba(255,167,38,.45)}
+.pod-2 .pod-av{box-shadow:0 0 0 2.5px #cbd5e1,0 0 14px rgba(203,213,225,.28)}
+.pod-3 .pod-av{box-shadow:0 0 0 2.5px #d99b66,0 0 14px rgba(208,139,82,.28)}
 /* Medali jadi lencana di pojok foto. Sebelum ada foto, medali yang berdiri sendiri di
    posisi ini; sekarang foto yang jadi jangkar identitas dan medali yang menempel padanya. */
 .pod-medal{position:absolute;right:-6px;bottom:-4px;width:26px;height:26px;
@@ -1297,25 +1311,40 @@ input{font-family:inherit}
 .pod-1 .pod-name{font-size:17px}
 .pod-guild{margin:6px 0 0}
 .pod-score{font-family:'PS2P';font-size:22px;color:var(--gold);margin-top:10px;line-height:1}
-.pod-1 .pod-score{font-size:28px}
+.pod-1 .pod-score{font-size:28px;color:#ffd54f;text-shadow:0 2px 12px rgba(255,193,7,.32)}
+.pod-2 .pod-score{color:#e2e8f0;text-shadow:0 2px 10px rgba(203,213,225,.25)}
+.pod-3 .pod-score{color:#f3b883;text-shadow:0 2px 10px rgba(208,139,82,.25)}
 .pod-score span{display:block;font-family:'Segoe UI',system-ui,sans-serif;font-size:10px;font-weight:600;color:var(--muted);letter-spacing:.06em;margin-top:5px}
 .pod-stats{display:flex;gap:10px;justify-content:center;font-size:12px;color:var(--muted);margin-top:8px}
 .pod-stats .pstat{display:inline-flex;align-items:center;gap:4px}
 .pod-stats .mini{width:13px;height:13px;opacity:.85}
 .pod-acts{display:flex;gap:6px;margin-top:10px}
 .pod-break{display:none}
-.pod-plinth{width:100%;margin-top:12px;display:flex;align-items:center;justify-content:center;gap:2px;
+.pod-plinth{position:relative;overflow:hidden;width:100%;margin-top:14px;display:flex;align-items:center;justify-content:center;gap:2px;
   font-family:'PS2P';font-size:24px;color:#10132a;
-  border-radius:12px 12px 0 0;box-shadow:inset 0 3px 0 rgba(255,255,255,.35)}
-.pod-1 .pod-plinth{height:76px;font-size:30px;background:linear-gradient(180deg,#fcd452,#f0a92a)}
-.pod-2 .pod-plinth{height:54px;background:linear-gradient(180deg,#bb9cff,#8a5cf0)}
-.pod-3 .pod-plinth{height:40px;background:linear-gradient(180deg,#5fe08f,#2fb45f)}
+  border-radius:12px 12px 0 0;box-shadow:inset 0 3px 0 rgba(255,255,255,.45)}
+.pod-plinth::after{content:'';position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(125deg,rgba(255,255,255,.32) 0%,rgba(255,255,255,0) 48%)}
+.pod-1 .pod-plinth{height:96px;font-size:30px;color:#2a1800;
+  background:linear-gradient(180deg,#ffe082 0%,#ffb300 55%,#e68900 100%);
+  box-shadow:inset 0 3px 0 rgba(255,255,255,.55),0 -4px 16px rgba(255,193,7,.24)}
+.pod-2 .pod-plinth{height:56px;color:#0f172a;
+  background:linear-gradient(180deg,#f1f5f9 0%,#94a3b8 65%,#64748b 100%);
+  box-shadow:inset 0 3px 0 rgba(255,255,255,.65)}
+.pod-3 .pod-plinth{height:42px;color:#241002;
+  background:linear-gradient(180deg,#f3b883 0%,#cd7f32 62%,#9a5519 100%);
+  box-shadow:inset 0 3px 0 rgba(255,255,255,.48)}
+html.holiday .pod::before{
+  content:'';position:absolute;top:-6px;left:10px;right:10px;height:20px;z-index:2;pointer-events:none;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 34' preserveAspectRatio='none'><path d='M2,13 Q35,1 75,4 Q120,7 165,3 Q215,0 255,5 Q285,7 298,13 C296,21 286,22 278,17 C268,28 254,30 244,19 C232,14 222,21 210,18 C196,31 178,29 168,17 C155,13 142,20 130,17 C116,32 96,30 86,18 C72,14 60,23 48,19 C34,27 18,25 10,18 C4,16 2,15 2,13 Z' fill='%23B3E5FC' opacity='0.75'/><path d='M2,11 Q35,0 75,3 Q120,6 165,2 Q215,-1 255,4 Q285,6 298,11 C296,18 286,19 278,14 C268,25 254,27 244,16 C232,11 222,18 210,15 C196,28 178,26 168,14 C155,10 142,17 130,14 C116,29 96,27 86,15 C72,11 60,20 48,16 C34,24 18,22 10,15 C4,13 2,13 2,11 Z' fill='%23FFFFFF'/></svg>");
+  background-size:100% 100%;background-repeat:no-repeat;
+  filter:drop-shadow(0 3px 6px rgba(179,229,252,.35))
+}
+@media(prefers-reduced-motion:reduce){.pod{transition:none}}
 @media(max-width:560px){
-  /* Kembali ke 18px: di lebar ini .pod-1 tidak lagi digeser (transform:none di bawah), jadi
-     kompensasi 14px tadi tidak berlaku dan malah menyisakan ruang kosong berlebih. */
   .podium{flex-direction:column;align-items:stretch;gap:10px;margin-top:18px}
   .pod{order:0 !important;border-radius:16px;flex-direction:row;flex-wrap:wrap;align-items:center;text-align:left;padding:12px 14px;gap:8px 10px}
-  .pod-1{transform:none}
+  .pod-crown,html.holiday .pod::before{display:none}
   .pod-medal,.pod-1 .pod-medal{width:22px;height:22px;flex:none}
   .pod-face{flex:none}
   /* Baris 1 = medali, nama, poin. Nama boleh dua baris: memaksanya satu baris membuat

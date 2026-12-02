@@ -73,6 +73,30 @@ const IconSearch = () => (
   </svg>
 )
 
+const PixelCrown = () => (
+  <svg
+    className="pod-crown"
+    viewBox="0 0 16 11"
+    xmlns="http://www.w3.org/2000/svg"
+    aria-hidden="true"
+  >
+    <rect x="1" y="1" width="2" height="2" fill="#FFD54F" />
+    <rect x="7" y="0" width="2" height="2" fill="#FFF59D" />
+    <rect x="13" y="1" width="2" height="2" fill="#FFD54F" />
+    <rect x="1" y="3" width="2" height="5" fill="#FFB300" />
+    <rect x="3" y="5" width="2" height="3" fill="#FFA000" />
+    <rect x="5" y="3" width="2" height="5" fill="#FFCA28" />
+    <rect x="7" y="2" width="2" height="6" fill="#FFD54F" />
+    <rect x="9" y="3" width="2" height="5" fill="#FFCA28" />
+    <rect x="11" y="5" width="2" height="3" fill="#FFA000" />
+    <rect x="13" y="3" width="2" height="5" fill="#FFB300" />
+    <rect x="1" y="8" width="14" height="2" fill="#E68900" />
+    <rect x="7" y="5" width="2" height="2" fill="#38BDF8" />
+    <rect x="2" y="8" width="2" height="1" fill="#FFE082" />
+    <rect x="12" y="8" width="2" height="1" fill="#FFE082" />
+  </svg>
+)
+
 interface PodiumCardProps {
   p: LeaderboardMember
   place: number
@@ -89,6 +113,7 @@ const PodiumCard = memo(function PodiumCard({ p, place, rank, isMe, refreshing, 
 
   return (
     <div className={`pod pod-${place}${isMe ? ' me' : ''}`}>
+      {place === 1 && <PixelCrown />}
       <div className="pod-face">
         <Avatar src={p.avatar} name={p.name} size={64} className="pod-av" />
         <Medal i={rank} className="pod-medal" />
