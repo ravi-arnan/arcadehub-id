@@ -34,7 +34,7 @@ export default function Layout() {
   }, [])
 
   return (
-    <div className="page">
+    <div className={'page' + (stuck ? ' page-stuck' : '')}>
       <SpaceFX />
       <div className="topbar-sentinel" ref={sentinelRef} aria-hidden="true" />
 

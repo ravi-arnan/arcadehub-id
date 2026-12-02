@@ -449,10 +449,15 @@ body{
 }
 .hang-xmas-decor {
   position: fixed;
-  top: 66px;
-  z-index: 19;
+  top: 60px;
+  z-index: 39;
   pointer-events: none;
   opacity: 0.92;
+  transition: opacity 0.3s ease, transform 0.35s ease;
+}
+.page.page-stuck .hang-xmas-decor {
+  opacity: 0;
+  transform: translateY(-24px);
 }
 .hang-xmas-left { left: 14px; transform-origin: top left; }
 .hang-xmas-right { right: 14px; transform-origin: top right; }
@@ -491,6 +496,7 @@ body{
   .pixel-tree-svg, .tree-light-1, .tree-light-2, .sway-slow, .sway-medium, .sway-bell {
     animation: none;
   }
+  .hang-xmas-decor { transition: none; }
   .holiday-snow-canvas { display: none; }
 }
 

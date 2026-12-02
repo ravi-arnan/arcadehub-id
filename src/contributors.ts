@@ -39,8 +39,8 @@ export const CONTRIBUTORS: Contributor[] = [
     name: 'Edi Pamungkas',
     github: 'edhipamungkas',
     web: '',
-    bio: 'Mahasiswa FMIPA Universitas Negeri Makassar & Peserta Google Cloud Arcade 2026.',
-    tags: ['Programming', 'Teacher'],
+    bio: 'Mahasiswa FMIPA Universitas Negeri Makassar & Peserta Google Cloud Arcade 2026 yang ikut berkontribusi di komunitas Arcade Hub.',
+    tags: ['Programming', 'Community'],
   },
   {
     name: 'Tama Dio',
