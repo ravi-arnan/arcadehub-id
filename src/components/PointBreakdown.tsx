@@ -16,6 +16,8 @@ export default function PointBreakdown({ score, bonusDone, buildathonPts = 0 }: 
   const games = score?.games || 0
   const skills = score?.skills || 0
   const msIdx = score?.tierIdx ?? -1
+  const hasFacil = score?.facilGames != null && score?.facilSkills != null
+  const facilSuffix = hasFacil ? ` (periode fasilitator: ${score?.facilGames} game, ${score?.facilSkills} badge)` : ''
 
   const rows = [
     {
@@ -34,7 +36,7 @@ export default function PointBreakdown({ score, bonusDone, buildathonPts = 0 }: 
     {
       k: 'ms',
       label: 'Bonus Milestone',
-      sub: msIdx >= 0 ? MS[msIdx].n + ' tercapai' : 'belum ada milestone tercapai',
+      sub: (msIdx >= 0 ? MS[msIdx].n + ' tercapai' : 'belum ada milestone tercapai') + facilSuffix,
       pts: b.mbonus,
     },
   ]

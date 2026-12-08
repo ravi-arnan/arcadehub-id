@@ -204,6 +204,18 @@ function MyPoints() {
           menghitung <b>Arcade Game</b> dan <b>badge keahlian resmi</b>; badge dari course biasa
           (completion badge) tidak termasuk. Kalau menurutmu ada badge keahlian resmi yang terlewat,
           kabari lewat tombol Masukan supaya katalognya kami perbarui.
+          {score.unknownList && score.unknownList.length > 0 && (
+            <ul className="unknownlist">
+              {score.unknownList.slice(0, 5).map((title, i) => (
+                <li key={i}>{title}</li>
+              ))}
+              {score.unknownList.length > 5 && (
+                <li className="unknownmore">
+                  dan {score.unknownList.length - 5} lainnya (lihat tab Tanpa poin di Badge Saya di bawah)
+                </li>
+              )}
+            </ul>
+          )}
         </div>
       ) : null}
 

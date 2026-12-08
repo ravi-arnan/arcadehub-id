@@ -1702,6 +1702,9 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-o
    merah: profil peserta tidak bermasalah, cuma programnya yang tidak menghitung badge itu. */
 .unknownnote{margin-top:12px;background:rgba(91,155,255,.1);border:1px solid rgba(91,155,255,.32);
   border-radius:12px;padding:12px 14px;font-size:12.5px;line-height:1.6;color:#cfe0ff}
+.unknownlist{margin:8px 0 0;padding-left:18px;color:#e5efff}
+.unknownlist li{margin:2px 0}
+.unknownmore{color:var(--muted);list-style:none;margin-left:-18px}
 
 /* Banner fast-track di Katalog: challenge lab boleh dikerjakan duluan. */
 .fasttrack{display:flex;gap:12px;align-items:flex-start;margin-bottom:14px;
