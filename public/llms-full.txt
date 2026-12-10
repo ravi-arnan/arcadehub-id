@@ -110,11 +110,11 @@ Peserta yang berhasil mengumpulkan poin Arcade dapat menukarkan poin mereka saat
 
 3. Tier Champion (Minimal 95 Poin Arcade)
    - Kuota: 3.000 slot penukaran.
-   - Paket merchandise eksklusif level mahir dengan perlengkapan kerja premium Google Cloud.
+   - Contoh Merchandise: The Arcade Vacuum Tumbler (tumbler stainless steel 680 ml tahan dingin 24 jam), The Arcade TechPack (ransel 21L weather-resistant dengan laptop vault 15.6"), The Arcade Weather-Shield Jacket, The Arcade PopUp Pro, The Arcade LumiSnap Magnetic Fill Light.
 
 4. Tier Legend (Minimal 120 Poin Arcade)
-   - Kuota: 1.000 slot penukaran (tier tertinggi).
-   - Paket merchandise terlengkap dan paling prestisius bagi peserta dengan dedikasi maksimal.
+   - Kuota: 2.500 slot penukaran (tier tertinggi).
+   - Contoh Merchandise: The Arcade Smart GaN Charger (eksklusif Legend, charger GaN 45W USB-C dengan layar TFT pemantau watt dan suhu real-time), The Arcade Vacuum Tumbler, The Arcade TechPack, The Arcade Weather-Shield Jacket, The Arcade PopUp Pro, The Arcade LumiSnap Magnetic Fill Light.
 
 ### Mekanisme Penukaran Waterfall:
 Alokasi hadiah menggunakan sistem siapa cepat dia dapat (first-come, first-served). Jika kuota slot pada tier yang dibidik peserta habis saat penukaran dibuka, sisa poin peserta tetap dapat dialihkan secara waterfall untuk mengklaim paket merchandise pada tier di bawahnya yang masih tersedia.

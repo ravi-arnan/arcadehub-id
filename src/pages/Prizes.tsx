@@ -65,8 +65,9 @@ const SWAG_TIERS: SwagTier[] = [
     spots: 2500,
     stars: 4,
     badgeSvg: '/img/arcade/arcade-legend.svg',
-    image: '/img/swags/legend.webp?v=nov17b',
+    image: '/img/swags/legend.webp?v=dec11',
     items: [
+      { name: 'The Arcade Smart GaN Charger', desc: 'Charger GaN 45W USB-C dengan layar TFT status watt & suhu real-time' },
       { name: 'The Arcade Vacuum Tumbler', desc: 'Tumbler vacuum 680ml 304 stainless steel, tahan dingin 24 jam' },
       { name: 'The Arcade TechPack', desc: 'Ransel 21L weather-resistant dengan laptop vault 15.6"' },
       { name: 'The Arcade Weather-Shield Jacket', desc: 'Jaket storm-ready premium Google Cloud' },
@@ -180,6 +181,19 @@ const SPOTLIGHT_ITEMS: SpotlightItem[] = [
       'Bahan lembut dan breathable untuk kenyamanan sesi lab panjang maupun harian',
       'Desain rapi serbaguna dengan aksen list putih di kerah dan ujung lengan',
       'Potongan pas dan bersih untuk meetup teknologi, hackathon, atau kerja santai',
+    ],
+  },
+  {
+    name: 'The Arcade Smart GaN Charger',
+    tiers: 'Legend (Eksklusif)',
+    image: '/img/swags/item-gan-charger.webp?v=dec11',
+    forumUrl: 'https://discuss.google.dev/t/swag-drop-the-arcade-smart-gan-charger/421866',
+    features: [
+      'Output fast-charging USB-C 45W berteknologi GaN yang ringkas dan dingin untuk ponsel, tablet, hingga laptop tertentu',
+      'Layar TFT interaktif dengan tampilan switchable untuk pantau daya (watt) dan suhu real-time lewat satu sentuhan',
+      'Dukungan multi-protokol cerdas PD, PPS, dan AVS untuk penyesuaian daya real-time yang efisien',
+      'Kontrol suhu pintar dengan siklus pendinginan otomatis, optimasi kurva pengisian iPhone, serta proteksi overcharge, overvoltage, dan overcurrent',
+      'Paket berisi kepala charger (colokan EU) tanpa kabel pengisian daya',
     ],
   },
 ]

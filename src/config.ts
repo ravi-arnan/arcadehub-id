@@ -28,18 +28,18 @@ export interface AnnouncementConfig {
 // `links` opsional: URL ditulis lengkap di sini (bukan ambil dari CONFIG) karena
 // tiap pengumuman bisa menunjuk dokumen yang berbeda.
 export const ANNOUNCEMENT: AnnouncementConfig = {
-  id: '2026-12-02-december-arcade',
-  date: '2 Desember 2026',
-  title: 'Game Arcade Desember 2026 sudah rilis',
+  id: '2026-12-11-swag-gan-charger',
+  date: '11 Desember 2026',
+  title: 'Swag Drop Terbaru: The Arcade Smart GaN Charger',
   body: [
-    "Enam game Arcade Desember 2026 sudah tayang di Google Skills, termasuk Arcade Simulator: Cloud Network Engineer dan game spesial liburan 'Tis the Season.",
-    'Buka tab Katalog untuk access code tiap game. Klik kartu game untuk menyalin kode secara instan. Tiap game bernilai 1 poin dan mengisi syarat game milestone.',
-    'Tampilan juga diperbarui ke tema Winter / Holiday Desember mengikuti halaman Arcade resmi Google. Bulan ini adalah bulan terakhir Arcade Season 2026, pastikan poin dan verifikasi Build-a-thon selesai sebelum tenggat 25 Desember 2026.',
+    'Google Skills Arcade resmi merilis swag drop terbaru: The Arcade Smart GaN Charger. Charger GaN 45W USB-C ringkas dengan layar TFT interaktif pemantau daya (watt) dan suhu secara real-time ini hadir eksklusif untuk peserta tier Arcade Legend (120+ poin).',
+    'Daftar hadiah, rincian spesifikasi, dan foto preview untuk tier Legend sudah diperbarui di halaman Hadiah.',
+    'Bulan ini adalah bulan terakhir Arcade Season 2026. Pastikan game Desember, Skill Badge, dan form verifikasi Arcade Build-a-thon (+7 poin) selesai sebelum tenggat 25 Desember 2026.',
   ],
   links: [
+    { label: 'Lihat di halaman Hadiah', href: '/prizes' },
+    { label: 'Pengumuman resmi di Forum', href: 'https://discuss.google.dev/t/swag-drop-the-arcade-smart-gan-charger/421866' },
     { label: 'Cek poin saya', href: '/' },
-    { label: 'Buka katalog game', href: '/catalog' },
-    { label: 'Halaman Arcade resmi', href: 'https://go.skills.google/arcade' },
   ],
   signature: 'R',
 }
