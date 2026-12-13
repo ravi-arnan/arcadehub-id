@@ -29,6 +29,8 @@ const STEPS = [
 const RESOURCES = [
   ['Halaman Arcade resmi', CONFIG.arcadeUrl],
   ['Arcade Build-a-thon: Deploy Your AI Agent', CONFIG.buildathonUrl],
+  ['Arcade Build-a-thon Giveaway: pengumuman resmi', CONFIG.buildathonGiveawayUrl],
+  ['Arcade Build-a-thon: FAQ resmi', CONFIG.buildathonFaqUrl],
   ['Katalog badge (skill & game)', CONFIG.catalogUrl],
   ['Weekly Challenge Player: info & aturan', CONFIG.wcPlayerUrl],
   ['Weekly Challenge Player: leaderboard', CONFIG.wcLeaderboardUrl],

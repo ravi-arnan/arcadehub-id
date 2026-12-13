@@ -48,6 +48,10 @@ export const BuildathonHighlight = memo(function BuildathonHighlight({}: Buildat
               <br />
               <code className="bh-reward-code">#GoogleCloudArcade #GEAR #Arcadebuildathon</code>
             </p>
+            <p className="bh-reward-line">
+              <b className="bh-gold">Giveaway Naik 1 Tier:</b> poin awal <b>18-49</b> naik ke <b>Trooper (50)</b>, poin awal <b>55-74</b> naik ke <b>Ranger (75)</b>. Ambang 18/55 wajib tercapai <b>sebelum</b> poin Build-a-thon masuk.{' '}
+              <a href={CONFIG.buildathonGiveawayUrl} target="_blank" rel="noreferrer">Lihat aturan resmi</a>.
+            </p>
           </div>
 
           <p className="bh-deadline-text">

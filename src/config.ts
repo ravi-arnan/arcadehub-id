@@ -28,17 +28,17 @@ export interface AnnouncementConfig {
 // `links` opsional: URL ditulis lengkap di sini (bukan ambil dari CONFIG) karena
 // tiap pengumuman bisa menunjuk dokumen yang berbeda.
 export const ANNOUNCEMENT: AnnouncementConfig = {
-  id: '2026-12-11-swag-gan-charger',
-  date: '11 Desember 2026',
-  title: 'Swag Drop Terbaru: The Arcade Smart GaN Charger',
+  id: '2026-12-13-buildathon-giveaway',
+  date: '13 Desember 2026',
+  title: 'Arcade Build-a-thon Giveaway: Naik 1 Tier Otomatis',
   body: [
-    'Google Skills Arcade resmi merilis swag drop terbaru: The Arcade Smart GaN Charger. Charger GaN 45W USB-C ringkas dengan layar TFT interaktif pemantau daya (watt) dan suhu secara real-time ini hadir eksklusif untuk peserta tier Arcade Legend (120+ poin).',
-    'Daftar hadiah, rincian spesifikasi, dan foto preview untuk tier Legend sudah diperbarui di halaman Hadiah.',
-    'Bulan ini adalah bulan terakhir Arcade Season 2026. Pastikan game Desember, Skill Badge, dan form verifikasi Arcade Build-a-thon (+7 poin) selesai sebelum tenggat 25 Desember 2026.',
+    'Google mengumumkan Arcade Build-a-thon Giveaway untuk penutupan season 2026. Selesaikan dan verifikasi course Arcade Build-a-thon: Deploy Your AI Agent untuk mendapat kenaikan 1 tier otomatis: No Tier (18-49 poin) naik ke Trooper Tier (50 poin), dan Trooper Tier (55-74 poin) naik ke Ranger Tier (75 poin).',
+    'Syarat penting: ambang 18 atau 55 poin wajib sudah tercapai SEBELUM poin Build-a-thon ditambahkan. Jika baru tembus 18 atau 55 setelah poin Build-a-thon masuk, kamu tidak memenuhi syarat. Selesaikan game Desember atau Skill Badge terlebih dahulu jika poin masih kurang.',
+    'Peserta yang sudah menyelesaikan dan memverifikasi antara 23 November hingga 10 Desember otomatis ikut ter-upgrade tanpa perlu submit ulang. Peserta Ranger (75+), Champion (95+), dan Legend (120+) tidak mendapat tier jump, tetapi tetap meraih +7 poin normal.',
   ],
   links: [
-    { label: 'Lihat di halaman Hadiah', href: '/prizes' },
-    { label: 'Pengumuman resmi di Forum', href: 'https://discuss.google.dev/t/swag-drop-the-arcade-smart-gan-charger/421866' },
+    { label: 'Pengumuman resmi di Forum', href: 'https://discuss.google.dev/t/the-arcade-build-a-thon-giveaway/422341' },
+    { label: 'FAQ Build-a-thon', href: 'https://discuss.google.dev/t/the-arcade-build-a-thon-faqs/422340' },
     { label: 'Cek poin saya', href: '/' },
   ],
   signature: 'R',
@@ -52,6 +52,8 @@ export interface AppConfig {
   regClose: string
   arcadeUrl: string
   buildathonUrl: string
+  buildathonGiveawayUrl: string
+  buildathonFaqUrl: string
   wcPlayerUrl: string
   wcLeaderboardUrl: string
   catalogUrl: string
@@ -77,6 +79,8 @@ export const CONFIG: AppConfig = {
   regClose: '29 September 2026, 23.59 WIB',
   arcadeUrl: 'https://go.skills.google/arcade',
   buildathonUrl: 'https://www.skills.google/course_templates/1968?utm_source=arcade-hub',
+  buildathonGiveawayUrl: 'https://discuss.google.dev/t/the-arcade-build-a-thon-giveaway/422341',
+  buildathonFaqUrl: 'https://discuss.google.dev/t/the-arcade-build-a-thon-faqs/422340',
   // Weekly challenge peserta (Dicoding). Short link sengaja dipakai apa adanya:
   // tujuannya bisa berganti tanpa perlu ubah kode.
   wcPlayerUrl: 'https://dicoding.id/Arcade26-WCPlayer',
