@@ -54,6 +54,11 @@ export interface AppConfig {
   buildathonUrl: string
   buildathonGiveawayUrl: string
   buildathonFaqUrl: string
+  tiersForumUrl: string
+  prizeCounterForumUrl: string
+  waterfallForumUrl: string
+  subscribeForumUrl: string
+  arcadeForumUrl: string
   wcPlayerUrl: string
   wcLeaderboardUrl: string
   catalogUrl: string
@@ -81,12 +86,17 @@ export const CONFIG: AppConfig = {
   buildathonUrl: 'https://www.skills.google/course_templates/1968?utm_source=arcade-hub',
   buildathonGiveawayUrl: 'https://discuss.google.dev/t/the-arcade-build-a-thon-giveaway/422341',
   buildathonFaqUrl: 'https://discuss.google.dev/t/the-arcade-build-a-thon-faqs/422340',
+  tiersForumUrl: 'https://discuss.google.dev/t/google-skills-arcade-2026-tiers/371066',
+  prizeCounterForumUrl: 'https://discuss.google.dev/t/google-skills-arcade-2026-prize-counter-update/347189',
+  waterfallForumUrl: 'https://discuss.google.dev/t/riding-the-waterfall-in-the-cloud/402709',
+  subscribeForumUrl: 'https://discuss.google.dev/t/have-you-subscribed-to-the-skills-boost-arcade/244682',
+  arcadeForumUrl: 'https://discuss.google.dev/c/172',
   // Weekly challenge peserta (Dicoding). Short link sengaja dipakai apa adanya:
   // tujuannya bisa berganti tanpa perlu ubah kode.
   wcPlayerUrl: 'https://dicoding.id/Arcade26-WCPlayer',
   wcLeaderboardUrl: 'https://dicoding.id/Arcade26-PlayerLeaderboard',
-  catalogUrl: 'https://www.cloudskillsboost.google/catalog',
-  profileHelp: 'https://www.cloudskillsboost.google/my_account/profile#public-visibility',
+  catalogUrl: 'https://www.skills.google/catalog',
+  profileHelp: 'https://www.skills.google/my_account/profile#public-visibility',
   spamEmail: 'googlecloudedu-noreply@google.com',
   // Bonus Milestone 2026 (+10 poin, bikin AI Agent pertama). Diumumkan 31 Jul 2026.
   bonusForumUrl: 'https://discuss.google.dev/t/arcade-facilitator-2026-bonus-milestone/386412',

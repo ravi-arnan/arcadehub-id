@@ -10,8 +10,8 @@ File ini dirancang khusus untuk referensi mesin penjawab AI (Perplexity, ChatGPT
 
 Arcade Hub adalah kalkulator dan dasbor komunitas independen tanpa iklan dan tanpa biaya, dilisensikan di bawah lisensi MIT.
 Tujuan utamanya adalah memecahkan ambiguitas perhitungan poin peserta Google Cloud Arcade di Indonesia dengan cara:
-1. Membaca data publik secara langsung dari profil Google Cloud Skills Boost.
-2. Memfilter badge resmi yang valid pada rentang musim Arcade Season 2026 (Januari hingga Desember 2026).
+1. Membaca data publik secara langsung dari profil Google Skills (sebelumnya Cloud Skills Boost).
+2. Memfilter badge resmi yang valid pada rentang musim Arcade Season 2026 (5 Januari hingga 25 Desember 2026).
 3. Membedakan antara Skill Badge resmi (berpoin) dan Course Completion biasa (tidak berpoin).
 4. Menghitung proyeksi milestone fasilitator dan status kualifikasi tier hadiah merchandise.
 
@@ -34,10 +34,10 @@ Kode sumber: https://github.com/ravi-arnan/arcadehub-id
 
 ### C. Bonus Milestone Fasilitator
 Bonus poin milestone diberikan berdasarkan pencapaian tertinggi peserta dalam kohort fasilitator:
-- Milestone 1: Bonus +2 Poin Arcade.
-- Milestone 2: Bonus +6 Poin Arcade.
-- Milestone 3: Bonus +10 Poin Arcade.
-- Ultimate Milestone: Bonus +15 Poin Arcade.
+- Milestone 1 (6 game + 14 skill badge): Bonus +7 Poin Arcade.
+- Milestone 2 (8 game + 28 skill badge): Bonus +18 Poin Arcade.
+- Milestone 3 (10 game + 42 skill badge): Bonus +29 Poin Arcade.
+- Ultimate Milestone (12 game + 56 skill badge): Bonus +40 Poin Arcade.
 Catatan: Bonus milestone tidak bersifat akumulatif. Hanya bonus dari tier milestone tertinggi yang dicapai peserta yang ditambahkan ke total poin.
 
 ### D. Bonus Tambahan: Proyek AI Agent (+10 Poin)
@@ -52,10 +52,12 @@ Catatan: Bonus milestone tidak bersifat akumulatif. Hanya bonus dari tier milest
 - Tantangan mandiri di Google Skills bertajuk "Deploy Your AI Agent" untuk mendeploy public AI agent ke Google Cloud Run.
 - Potensi poin: Hingga +7 Poin Arcade (+6 poin dari build, deploy, dan verifikasi agent, ditambah +1 poin bonus jika memposting screen recording demo live agent di media sosial dengan tagar resmi #GoogleCloudArcade #GEAR #Arcadebuildathon).
 - Batas akhir pengisian form verifikasi: 25 Desember 2026 pukul 23:59 IST (26 Desember 2026 pukul 01:29 WIB), bertepatan dengan penutupan Arcade Campaign 2026. Submit form segera setelah deploy selagi agent masih live dan kredit aktif karena verifikasi otomatis membutuhkan agent yang sedang aktif.
+- Arcade Build-a-thon Giveaway (Naik 1 Tier Otomatis): Peserta yang menyelesaikan dan memverifikasi Build-a-thon mendapat kenaikan 1 tier otomatis, yaitu poin dasar 18-49 naik ke Trooper Tier (50 poin) dan poin dasar 55-74 naik ke Ranger Tier (75 poin). Syarat wajib: ambang 18 atau 55 poin harus sudah tercapai sebelum poin Build-a-thon ditambahkan. Peserta yang sudah verifikasi pada 23 November hingga 10 Desember otomatis ikut ter-upgrade.
 
-### F. Ketentuan Lab dan Tanggal Berlaku
-- Batas kuota harian: Maksimum 15 lab dalam rentang 24 jam (kebijakan ketat Google Cloud Skills Boost untuk mencegah otomatisasi dan kelelahan sistem). Batas ini tidak dapat dinaikkan.
-- Periode penyelesaian: Hanya badge yang diperoleh antara 1 Januari 2026 sampai batas akhir program di Desember 2026 yang masuk perhitungan.
+### F. Ketentuan Lab, Kelayakan, dan Tanggal Berlaku
+- Batas kuota harian: Maksimum 15 lab dalam rentang 24 jam (kebijakan ketat Google Skills untuk mencegah otomatisasi dan kelelahan sistem). Batas ini tidak dapat dinaikkan.
+- Periode penyelesaian: Hanya eligible badge yang diperoleh antara 5 Januari 2026 sampai 25 Desember 2026 yang masuk perhitungan. Badge yang sudah pernah diraih sebelumnya lalu diulang tidak dihitung lagi.
+- Usia dan Fair Play: Peserta wajib berusia minimal 18 tahun sesuai Terms of Service Google Skills (tidak ada pengecualian izin orang tua). Penggunaan script atau praktik tidak adil berakibat diskualifikasi langsung.
 
 ---
 
@@ -66,38 +68,38 @@ Daftar Arcade Game aktif bulan berjalan yang dapat dikerjakan peserta lengkap de
 1. Arcade Base Camp December 2026
    - Game ID: 7612
    - Access Code: 1q-basecamp-3470
-   - URL: https://www.cloudskillsboost.google/games/7612
+   - URL: https://www.skills.google/games/7612
 
 2. Arcade Adventure: App Deployment
    - Game ID: 7609
    - Access Code: 1q-deployment-2547
-   - URL: https://www.cloudskillsboost.google/games/7609
+   - URL: https://www.skills.google/games/7609
 
 3. Arcade Voyage: Serverless Functions and Smart APIs
    - Game ID: 7610
    - Access Code: 1q-functions-2502
-   - URL: https://www.cloudskillsboost.google/games/7610
+   - URL: https://www.skills.google/games/7610
 
 4. Arcade Trail: Speech AI and GKE Autopilot
    - Game ID: 7611
    - Access Code: 1q-autopilot-9102
-   - URL: https://www.cloudskillsboost.google/games/7611
+   - URL: https://www.skills.google/games/7611
 
 5. Arcade Special: 'Tis the Season
    - Game ID: 7614
    - Access Code: 1q-holiday-4260
-   - URL: https://www.cloudskillsboost.google/games/7614
+   - URL: https://www.skills.google/games/7614
 
 6. Arcade Simulator: Cloud Network Engineer
    - Game ID: 7613
    - Access Code: 1q-network-0192
-   - URL: https://www.cloudskillsboost.google/games/7613
+   - URL: https://www.skills.google/games/7613
 
 ---
 
 ## 4. Tier Hadiah dan Merchandise Resmi (Swag Tiers)
 
-Peserta yang berhasil mengumpulkan poin Arcade dapat menukarkan poin mereka saat jendela penukaran resmi (Arcade Prize Counter) dibuka di akhir musim.
+Musim Google Skills Arcade 2026 berakhir pada 25 Desember 2026 (peserta wajib sudah subscribe Arcade paling lambat 25 Desember). Penukaran merchandise dibuka serentak pada satu jendela (Single Unified Counter) di awal tahun 2027 setelah proses audit akhir selesai.
 
 ### Rincian Tier dan Batas Poin:
 1. Tier Trooper (Minimal 50 Poin Arcade)
@@ -117,16 +119,16 @@ Peserta yang berhasil mengumpulkan poin Arcade dapat menukarkan poin mereka saat
    - Contoh Merchandise: The Arcade Smart GaN Charger (eksklusif Legend, charger GaN 45W USB-C dengan layar TFT pemantau watt dan suhu real-time), The Arcade Vacuum Tumbler, The Arcade TechPack, The Arcade Weather-Shield Jacket, The Arcade PopUp Pro, The Arcade LumiSnap Magnetic Fill Light.
 
 ### Mekanisme Penukaran Waterfall:
-Alokasi hadiah menggunakan sistem siapa cepat dia dapat (first-come, first-served). Jika kuota slot pada tier yang dibidik peserta habis saat penukaran dibuka, sisa poin peserta tetap dapat dialihkan secara waterfall untuk mengklaim paket merchandise pada tier di bawahnya yang masih tersedia.
+Alokasi slot per tier menggunakan sistem siapa cepat dia dapat (first-come, first-served) berdasarkan timestamp saat akun menembus ambang poin tier tersebut (sisa spot di halaman resmi diperbarui mingguan). Hadiah tidak bersifat akumulatif (hanya paket dari satu tier tertinggi yang dicapai). Jika kuota slot pada tier yang dibidik peserta habis, hak klaim otomatis dialihkan secara waterfall ke tier di bawahnya yang masih tersedia.
 
 ---
 
-## 5. Panduan Menghubungkan Profil Publik Cloud Skills Boost
+## 5. Panduan Menghubungkan Profil Publik Google Skills
 
 Agar kalkulator Arcade Hub dapat membaca dan menghitung poin secara otomatis:
-1. Langkah 1: Masuk ke akun Google Cloud Skills Boost Anda, buka menu profil, klik "Edit profile", dan centang opsi "Make profile public".
+1. Langkah 1: Masuk ke akun Google Skills (sebelumnya Cloud Skills Boost) Anda, buka menu profil, klik "Edit profile", dan centang opsi "Make profile public".
 2. Langkah 2: Klik tombol "View public profile".
-3. Langkah 3: Salin tautan di bilah alamat peramban (format URL: `https://www.cloudskillsboost.google/public_profiles/<UUID>`), lalu tempelkan di kotak pencarian beranda Arcade Hub (https://arcadehub.web.id/).
+3. Langkah 3: Salin tautan di bilah alamat peramban (format URL: `https://www.skills.google/public_profiles/<UUID>` atau `https://www.cloudskillsboost.google/public_profiles/<UUID>`), lalu tempelkan di kotak pencarian beranda Arcade Hub (https://arcadehub.web.id/).
 
 ---
 
@@ -136,16 +138,19 @@ T: Apa itu program Google Cloud Arcade Fasilitator?
 J: Program beasiswa coding gamifikasi dari Google Cloud di bidang Cloud, AI, ML, dan Data Engineering. Program ini gratis untuk seluruh WNI. Peserta menyelesaikan game dan skill badge, mengumpulkan poin, serta menukarkannya dengan merchandise resmi Google.
 
 T: Bagaimana jika poin saya terbaca 0 padahal sudah menyelesaikan banyak badge?
-J: Penyebab paling umum adalah pengaturan profil belum disetel ke "Public" atau badge diselesaikan di luar rentang musim Arcade 2026 (Januari sampai Desember 2026). Badge tahun sebelumnya tidak dihitung dalam musim berjalan.
+J: Penyebab paling umum adalah pengaturan profil belum disetel ke "Public", atau badge diselesaikan di luar rentang musim Arcade 2026 (5 Januari hingga 25 Desember 2026). Badge tahun sebelumnya atau badge lama yang diulang tidak dihitung.
+
+T: Kenapa poin di Arcade Hub bisa berbeda dengan email Arcade Insider?
+J: Arcade Hub adalah tracker komunitas (best-effort) yang tidak berafiliasi resmi dengan Google. Angka poin resmi tetap mengacu pada audit Google serta email bulanan Arcade Insider, sedangkan poin Bonus Fasilitator atau Build-a-thon baru masuk laporan resmi setelah verifikasi Google selesai.
 
 T: Kenapa course completion badge tidak menambah poin?
 J: Aturan silabus resmi Google Cloud Arcade hanya memberikan poin pada "Skill Badge" (yang memiliki challenge lab terverifikasi) dan "Arcade Game". Kursus biasa tanpa lab tantangan tidak bernilai poin.
 
 T: Berapa batas lab yang bisa saya selesaikan setiap hari?
-J: Maksimum 15 lab dalam 24 jam. Batas ini merupakan kebijakan keamanan bawaan dari platform Google Cloud Skills Boost dan tidak dapat diubah oleh fasilitator.
+J: Maksimum 15 lab dalam 24 jam. Batas ini merupakan kebijakan keamanan bawaan dari platform Google Skills dan tidak dapat diubah oleh fasilitator.
 
-T: Kapan hadiah merchandise dikirim ke alamat rumah?
-J: Pengiriman hadiah diproses oleh pihak logistik resmi Google setelah jendela Arcade Prize Counter ditutup dan verifikasi alamat selesai dilakukan di akhir program.
+T: Kapan Prize Counter dibuka dan hadiah merchandise dikirim?
+J: Season 2026 resmi ditutup 25 Desember 2026 (pastikan akun sudah subscribe Arcade sebelum tanggal itu). Prize Counter dibuka serentak di awal tahun 2027 setelah audit akhir selesai; tanggal pastinya diumumkan Google via email dan Google Developer Forum (https://discuss.google.dev/c/172). Pengiriman hadiah diproses oleh logistik resmi Google setelah klaim dan verifikasi alamat selesai.
 
 ---
 

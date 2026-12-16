@@ -2,11 +2,11 @@
 
 > Web application open source untuk pelacakan poin dan pencapaian peserta Google Cloud Arcade Fasilitator (GCAF) 2026 di Indonesia.
 
-Arcade Hub (https://arcadehub.web.id) membantu peserta komunitas memantau progres lencana dari profil publik Google Cloud Skills Boost, menghitung poin Arcade secara otomatis, memantau milestone fasilitator, mengecek tier hadiah merchandise, dan melihat peringkat komunitas.
+Arcade Hub (https://arcadehub.web.id) membantu peserta komunitas memantau progres lencana dari profil publik Google Skills (sebelumnya Cloud Skills Boost), menghitung poin Arcade secara otomatis, memantau milestone fasilitator, mengecek tier hadiah merchandise, dan melihat peringkat komunitas.
 
 ## Fitur Utama dan Direktori Halaman
 
-- Beranda & Cek Poin (https://arcadehub.web.id/): Masukkan tautan profil publik Google Cloud Skills Boost untuk menghitung poin secara instan, melihat rincian badge keahlian (skill badge), arcade game, milestone, serta estimasi tier hadiah.
+- Beranda & Cek Poin (https://arcadehub.web.id/): Masukkan tautan profil publik Google Skills untuk menghitung poin secara instan, melihat rincian badge keahlian (skill badge), arcade game, milestone, serta estimasi tier hadiah.
 - Papan Peringkat (https://arcadehub.web.id/leaderboard): Papan peringkat nasional peserta dan filter guild komunitas dengan pencarian instan.
 - Katalog Badge & Game (https://arcadehub.web.id/catalog): Menyajikan daftar game aktif bulan berjalan lengkap dengan access code, game terdahulu, dan seluruh skill badge resmi Google Cloud yang valid untuk Arcade Season 2026.
 - Informasi Hadiah (https://arcadehub.web.id/prizes): Rincian kuota dan poin untuk tier Trooper, Ranger, Champion, dan Legend, beserta bocoran merchandise resmi dan sistem penukaran waterfall.
@@ -22,20 +22,22 @@ Arcade Hub (https://arcadehub.web.id) membantu peserta komunitas memantau progre
 - Skill Badge: Setiap 2 Skill Badge resmi bernilai 1 Poin Arcade (1 skill badge = 0.5 poin, dihitung per kelipatan 2).
 - Course Completion Badge: Tidak bernilai poin Arcade. Hanya skill badge resmi (yang memiliki challenge lab) yang menghasilkan poin.
 - Bonus Milestone: Dihitung dari milestone tertinggi yang dicapai peserta:
-  - Milestone 1: bonus +2 poin
-  - Milestone 2: bonus +6 poin
-  - Milestone 3: bonus +10 poin
-  - Ultimate Milestone: bonus +15 poin
+  - Milestone 1: bonus +7 poin
+  - Milestone 2: bonus +18 poin
+  - Milestone 3: bonus +29 poin
+  - Ultimate Milestone: bonus +40 poin
 - Bonus Milestone AI Agent: Tambahan +10 poin untuk proyek pembangunan AI Agent pertama (syarat: terdaftar di kohort, Milestone 1 terbuka, dan 4 badge GEAR selesai).
 - Arcade Build-a-thon: Deploy Your AI Agent: Tantangan mandiri di Google Skills untuk mendeploy public AI agent ke Cloud Run dengan potensi hingga +7 poin Arcade (+6 poin build, deploy & verifikasi + 1 poin bonus posting demo di media sosial). Batas pengisian form verifikasi: 25 Desember 2026 pukul 23:59 IST (26 Des 2026 pukul 01:29 WIB).
-- Batas Lab Harian: Maksimum 15 lab dalam rentang 24 jam (kebijakan Google Cloud Skills Boost).
-- Masa Berlaku Badge: Hanya badge yang diselesaikan pada rentang periode Arcade Season 2026 (Januari sampai Desember 2026).
+- Arcade Build-a-thon Giveaway: Menyelesaikan dan memverifikasi Build-a-thon memberi kenaikan 1 tier otomatis (poin awal 18-49 naik ke Trooper 50 poin; poin awal 55-74 naik ke Ranger 75 poin), dengan syarat ambang 18/55 tercapai sebelum poin Build-a-thon masuk.
+- Batas Lab Harian: Maksimum 15 lab dalam rentang 24 jam (kebijakan Google Skills).
+- Masa Berlaku Badge & Jadwal Prize Counter: Hanya badge yang diselesaikan pada rentang 5 Januari hingga 25 Desember 2026 (bukan pengulangan badge lama). Musim 2026 berakhir 25 Desember 2026 (peserta wajib sudah subscribe Arcade sebelum tanggal tersebut), dan Prize Counter dibuka awal 2027 setelah audit akhir selesai.
 
 ## Tautan Resmi Program
 
 - Halaman Arcade Resmi: https://go.skills.google/arcade
-- Katalog Cloud Skills Boost: https://www.cloudskillsboost.google/catalog
-- Pengaturan Profil Publik: https://www.cloudskillsboost.google/my_account/profile#public-visibility
+- Katalog Google Skills: https://www.skills.google/catalog
+- Pengaturan Profil Publik: https://www.skills.google/my_account/profile#public-visibility
+- Forum Resmi Arcade (Google Developer Program): https://discuss.google.dev/c/172
 
 ## Metadata Proyek
 

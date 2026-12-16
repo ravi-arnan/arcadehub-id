@@ -11,8 +11,8 @@ export const BuildathonHighlight = memo(function BuildathonHighlight({}: Buildat
   const navigate = useNavigate()
 
   return (
-    <div className="card bh-card">
-      <div className="bh-grid">
+    <div className="bh-pair">
+      <article className="card bh-card">
         <div className="bh-media">
           <img
             src="/img/arcade/buildathon-robo.webp"
@@ -31,31 +31,26 @@ export const BuildathonHighlight = memo(function BuildathonHighlight({}: Buildat
           </h2>
 
           <p className="bh-lead">
-            What kind of AI agent would you build if you could launch it today?
+            Bangun dan deploy public AI agent ke Cloud Run dalam hitungan menit.
           </p>
 
           <p className="bh-desc">
-            Give your own AI agent a real job: train it to act as an Evaluator, Navigator, or Researcher.
-            Take it live in minutes, and <b className="bh-gold">score up to 7 Arcade points:</b>
+            Latih AI agent milikmu sebagai Evaluator, Navigator, atau Researcher, lalu raih hingga <b className="bh-gold">7 Poin Arcade:</b>
           </p>
 
-          <div className="bh-rewards">
-            <p className="bh-reward-line">
-              <b className="bh-gold">6 Arcade Points</b> for building, deploying and verifying your agent.
-            </p>
-            <p className="bh-reward-line">
-              <b className="bh-gold">1 Bonus Arcade Point</b> for posting a screen recording of your live agent on social media with:
+          <ul className="bh-rewards">
+            <li className="bh-reward-line">
+              <b className="bh-gold">6 Poin Arcade</b> untuk build, deploy, dan verifikasi agent.
+            </li>
+            <li className="bh-reward-line">
+              <b className="bh-gold">1 Poin Bonus</b> untuk posting screen recording live agent di media sosial dengan hashtag:
               <br />
               <code className="bh-reward-code">#GoogleCloudArcade #GEAR #Arcadebuildathon</code>
-            </p>
-            <p className="bh-reward-line">
-              <b className="bh-gold">Giveaway Naik 1 Tier:</b> poin awal <b>18-49</b> naik ke <b>Trooper (50)</b>, poin awal <b>55-74</b> naik ke <b>Ranger (75)</b>. Ambang 18/55 wajib tercapai <b>sebelum</b> poin Build-a-thon masuk.{' '}
-              <a href={CONFIG.buildathonGiveawayUrl} target="_blank" rel="noreferrer">Lihat aturan resmi</a>.
-            </p>
-          </div>
+            </li>
+          </ul>
 
           <p className="bh-deadline-text">
-            Batas Submission Form: <b>25 Desember 2026, 23:59 IST (26 Des 2026, 01:29 WIB)</b>
+            Batas Submit: <b>25 Des 2026, 23:59 IST (26 Des, 01:29 WIB)</b>
           </p>
 
           <div className="bh-actions">
@@ -76,7 +71,66 @@ export const BuildathonHighlight = memo(function BuildathonHighlight({}: Buildat
             </button>
           </div>
         </div>
-      </div>
+      </article>
+
+      <article className="card bh-card">
+        <div className="bh-media">
+          <img
+            src="/img/arcade/buildathon-giveaway.webp"
+            alt="Arcade Build-a-thon Giveaway: Naik 1 Tier Otomatis"
+            className="bh-img"
+            width="600"
+            height="400"
+            loading="lazy"
+          />
+        </div>
+
+        <div className="bh-content">
+          <h2 className="bh-title">
+            Arcade Build-a-thon
+            <span className="bh-title-sub">Giveaway</span>
+          </h2>
+
+          <p className="bh-lead">
+            Naik 1 Tier Otomatis &amp; Swag Boost sebelum season 2026 tutup.
+          </p>
+
+          <p className="bh-desc">
+            Selesaikan dan verifikasi course <b className="bh-gold">Deploy Your AI Agent</b> untuk mendapat kenaikan 1 tier otomatis:
+          </p>
+
+          <ul className="bh-rewards">
+            <li className="bh-reward-line">
+              <b className="bh-gold">18-49 poin</b> naik otomatis ke <b>Trooper Tier (50 poin)</b>.
+            </li>
+            <li className="bh-reward-line">
+              <b className="bh-gold">55-74 poin</b> naik otomatis ke <b>Ranger Tier (75 poin)</b>.
+            </li>
+            <li className="bh-reward-line">
+              <b>Syarat wajib:</b> ambang 18 atau 55 poin harus sudah tercapai <b>sebelum</b> poin Build-a-thon ditambahkan. Peserta yang sudah verifikasi pada 23 Nov - 10 Des otomatis ikut ter-upgrade.
+            </li>
+          </ul>
+
+          <div className="bh-actions">
+            <a
+              href={CONFIG.buildathonGiveawayUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="bh-btn bh-btn-primary"
+            >
+              Lihat aturan resmi
+            </a>
+            <a
+              href={CONFIG.buildathonFaqUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="bh-btn bh-btn-secondary"
+            >
+              FAQ Build-a-thon <IconArrowRight width="12" height="12" />
+            </a>
+          </div>
+        </div>
+      </article>
     </div>
   )
 })

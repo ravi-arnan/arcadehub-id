@@ -21,9 +21,9 @@ function FaqItem({ q, a }: { q: string; a: string }) {
 }
 
 const STEPS = [
-  ['Set profil jadi Public', 'Buka Cloud Skills Boost, lalu ke menu profil, klik Edit profile, dan aktifkan "Make profile public".'],
+  ['Set profil jadi Public', 'Buka Google Skills (sebelumnya Cloud Skills Boost), lalu ke menu profil, klik Edit profile, dan aktifkan "Make profile public".'],
   ['Buka halaman profil publikmu', 'Di menu profil, klik "View public profile".'],
-  ['Salin URL-nya', 'Copy alamat di address bar (formatnya cloudskillsboost.google/public_profiles/…), lalu tempel di tab Poin Saya.'],
+  ['Salin URL-nya', 'Copy alamat di address bar (formatnya skills.google/public_profiles/… atau cloudskillsboost.google/public_profiles/…), lalu tempel di tab Poin Saya.'],
 ]
 
 const RESOURCES = [
@@ -31,6 +31,11 @@ const RESOURCES = [
   ['Arcade Build-a-thon: Deploy Your AI Agent', CONFIG.buildathonUrl],
   ['Arcade Build-a-thon Giveaway: pengumuman resmi', CONFIG.buildathonGiveawayUrl],
   ['Arcade Build-a-thon: FAQ resmi', CONFIG.buildathonFaqUrl],
+  ['Tier Hadiah & Kuota Slot 2026 (Forum Resmi)', CONFIG.tiersForumUrl],
+  ['Prize Counter Update 2026 (Forum Resmi)', CONFIG.prizeCounterForumUrl],
+  ['Penjelasan Sistem Waterfall (Forum Resmi)', CONFIG.waterfallForumUrl],
+  ['Cek Status Subscribe Arcade (Forum Resmi)', CONFIG.subscribeForumUrl],
+  ['Google Developer Forum: Kategori Arcade', CONFIG.arcadeForumUrl],
   ['Katalog badge (skill & game)', CONFIG.catalogUrl],
   ['Weekly Challenge Player: info & aturan', CONFIG.wcPlayerUrl],
   ['Weekly Challenge Player: leaderboard', CONFIG.wcLeaderboardUrl],
@@ -113,7 +118,7 @@ export default function Info() {
       </div>
 
       <div className="foot">
-        Info program mengikuti sumber resmi (rsvp.withgoogle.com/events/arcade-fasilitator-id). Poin di app ini dihitung otomatis dari profilmu (best-effort).
+        Info program mengikuti sumber resmi (go.skills.google/arcade &amp; rsvp.withgoogle.com/events/arcade-fasilitator-id). Poin di app ini dihitung otomatis dari profilmu (best-effort); angka resmi akhir tetap mengacu pada email Arcade Insider dan audit Google.
       </div>
     </div>
   )

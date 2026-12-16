@@ -267,7 +267,7 @@ export default function Prizes() {
       <div className="card">
         <h1 className="card-h arcade-tier-title">ARCADE PRIZE TIERS · MUSIM 2026</h1>
         <div className="card-note" style={{ marginTop: 0, marginBottom: 14 }}>
-          Merchandise resmi Google Cloud Arcade musim 2026. Penukaran dibuka serentak pada Prize Counter akhir tahun melalui sistem waterfall.
+          Merchandise resmi Google Cloud Arcade musim 2026. Musim berakhir 25 Desember 2026 dan penukaran dibuka serentak pada Prize Counter awal 2027 melalui sistem waterfall.
         </div>
         <div className="tier-grid">
           {SWAG_TIERS.map((tier, idx) => {
@@ -424,7 +424,7 @@ export default function Prizes() {
         <div className="pc-t">Mekanisme Penukaran Hadiah (Prize Counter 2026)</div>
         <ul className="pc-list">
           <li>
-            <strong>Single Unified Counter:</strong> Penukaran merchandise dibuka serentak pada satu periode di akhir program 2026.
+            <strong>Single Unified Counter:</strong> Musim 2026 berakhir 25 Desember 2026 (pastikan akunmu sudah subscribe Arcade sebelum tanggal tersebut). Penukaran merchandise dibuka serentak pada satu periode di awal 2027 setelah audit akhir selesai.
           </li>
           <li>
             <strong>Sistem Waterfall:</strong> Apabila kuota tier yang kamu capai telah habis terisi, hak klaim kamu otomatis turun ke tier di bawahnya tanpa hangus.

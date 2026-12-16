@@ -766,23 +766,22 @@ button.ri-head{display:flex;align-items:center;gap:10px;width:100%;padding:0;bac
 @media(max-width:760px){.rm-board{grid-template-columns:1fr}}
 
 /* catalog: highlight Arcade Build-a-thon: Deploy Your AI Agent */
-.bh-card{position:relative;overflow:hidden;padding:0;background:linear-gradient(180deg,rgba(var(--gold-rgb),.07),rgba(255,255,255,.03));border:1px solid rgba(var(--gold-rgb),.28);border-radius:18px;backdrop-filter:blur(10px);margin-bottom:16px}
-.bh-card::before{content:'';position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--gold)}
-.bh-grid{display:grid;grid-template-columns:minmax(260px,380px) 1fr;align-items:stretch}
-.bh-media{display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.2);overflow:hidden;position:relative;border-right:1px solid rgba(255,255,255,.07)}
-.bh-img{width:100%;height:100%;object-fit:cover;display:block;aspect-ratio:3/2}
-.bh-content{padding:24px 26px;display:flex;flex-direction:column;gap:10px}
-.bh-title{font-family:'PS2P';font-size:18px;line-height:1.45;color:var(--gold);margin:0;text-shadow:0 2px 8px rgba(0,0,0,.5)}
+.bh-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:16px;align-items:stretch}
+.bh-card{position:relative;overflow:hidden;padding:0;margin-bottom:0;display:flex;flex-direction:column;background:linear-gradient(180deg,rgba(var(--gold-rgb),.07),rgba(255,255,255,.03));border:1px solid rgba(var(--gold-rgb),.28);border-radius:18px;backdrop-filter:blur(10px)}
+.bh-media{display:flex;align-items:center;justify-content:center;padding:20px 20px 14px;background:rgba(0,0,0,.22);border-bottom:1px solid rgba(255,255,255,.07)}
+.bh-img{width:100%;max-width:340px;height:auto;object-fit:cover;display:block;aspect-ratio:3/2;border-radius:12px;border:1px solid rgba(255,255,255,.1);box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.bh-content{padding:20px 22px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.bh-title{font-family:'PS2P';font-size:16px;line-height:1.45;color:var(--gold);margin:0;text-shadow:0 2px 8px rgba(0,0,0,.5)}
 .bh-title-sub{display:block;color:#ffd54f}
-.bh-lead{font-size:14px;font-weight:600;color:#ffdf8a;margin:2px 0 0;line-height:1.45}
+.bh-lead{font-size:13.5px;font-weight:600;color:#ffdf8a;margin:2px 0 0;line-height:1.45}
 .bh-desc{font-size:13px;color:#cbd5e1;line-height:1.55;margin:0}
 .bh-gold{color:var(--gold);font-weight:700}
-.bh-rewards{display:flex;flex-direction:column;gap:6px;margin:2px 0 4px}
+.bh-rewards{display:flex;flex-direction:column;gap:6px;margin:2px 0 4px;padding-left:18px}
 .bh-reward-line{margin:0;font-size:13px;color:#cbd5e1;line-height:1.55}
 .bh-reward-line b{color:#ffd54f}
 .bh-reward-code{display:inline-block;margin-top:4px;font-size:11px;background:rgba(255,255,255,.08);border:1px solid var(--line);padding:3px 8px;border-radius:6px;color:#e2e8f0;font-family:monospace;word-break:normal}
-.bh-actions{display:flex;align-items:center;gap:10px;margin-top:6px;flex-wrap:wrap}
-.bh-deadline-text{margin:3px 0 2px;font-size:12.5px;color:#cbd5e1;line-height:1.5}
+.bh-actions{display:flex;align-items:center;gap:10px;margin-top:auto;padding-top:6px;flex-wrap:wrap}
+.bh-deadline-text{margin:2px 0;font-size:12px;color:#cbd5e1;line-height:1.5}
 .bh-deadline-text b{color:#ffd54f}
 .bh-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;font-family:'PS2P',monospace;font-size:10px;font-weight:700;height:34px;padding:0 15px;border-radius:8px;text-decoration:none;cursor:pointer;transition:.14s;box-sizing:border-box;line-height:1;white-space:nowrap}
 .bh-btn-primary{color:#1a1400;background:linear-gradient(180deg,#fcd452,#f0b429);border:1px solid rgba(255,255,255,.3);box-shadow:0 4px 14px rgba(var(--gold-rgb),.35)}
@@ -790,10 +789,10 @@ button.ri-head{display:flex;align-items:center;gap:10px;width:100%;padding:0;bac
 .bh-btn-secondary{color:#dbe6fb;background:rgba(255,255,255,.07);border:1px solid var(--line)}
 .bh-btn-secondary:hover{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.25)}
 @media(max-width:860px){
-  .bh-grid{grid-template-columns:1fr}
-  .bh-media{max-height:240px;border-right:none;border-bottom:1px solid rgba(255,255,255,.07)}
+  .bh-pair{grid-template-columns:1fr}
+  .bh-media{padding:16px 16px 12px}
   .bh-content{padding:18px}
-  .bh-title{font-size:15px}
+  .bh-title{font-size:14.5px}
   .bh-lead{font-size:13px}
   .bh-actions{flex-direction:column;align-items:stretch}
   .bh-btn{width:100%}
@@ -1478,15 +1477,15 @@ html.holiday .pod::before{
 .ic-dates span{display:block;font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
 .ic-dates b{font-size:13.5px}
 .wabtn{display:block;text-align:center;background:linear-gradient(180deg,#2be072,#1eb85c);color:#fff;font-weight:800;font-size:15px;padding:14px;border-radius:12px;text-decoration:none;box-shadow:0 8px 20px rgba(18,140,75,.35)}
-.steps{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:9px;font-size:13.5px;color:#dbe6fb;line-height:1.5}
+.steps{margin:12px 0 0;padding-left:20px;display:flex;flex-direction:column;gap:9px;font-size:13.5px;color:#dbe6fb;line-height:1.5}
 .steps b{color:#fff}
 .ic-link{display:inline-block;margin-top:12px;color:var(--gold);font-weight:700;font-size:13.5px;text-decoration:none}
 .ic-link:hover{text-decoration:underline}
-.reslist{display:flex;flex-direction:column;gap:8px}
+.reslist{display:flex;flex-direction:column;gap:8px;margin-top:12px}
 .resitem{display:flex;justify-content:space-between;align-items:center;background:rgba(0,0,0,.18);border:1px solid var(--line);border-radius:10px;padding:12px 14px;color:#eaf1ff;text-decoration:none;font-size:14px;font-weight:600}
 .resitem:hover{background:rgba(255,255,255,.08)}
 .resitem span{color:var(--gold)}
-.faq{display:flex;flex-direction:column;gap:8px}
+.faq{display:flex;flex-direction:column;gap:8px;margin-top:12px}
 .faq-item{background:rgba(0,0,0,.18);border:1px solid var(--line);border-radius:10px;padding:0 14px}
 .faq-q{display:flex;gap:7px;width:100%;text-align:left;cursor:pointer;font-weight:700;font-size:14px;padding:13px 0;background:none;border:0;color:inherit;font-family:inherit}
 .faq-q::before{content:'+';color:var(--gold);font-weight:800}
