@@ -5,6 +5,7 @@ import { titleFor } from '../routes'
 import SpaceFX from '../SpaceFX'
 import Nav from './Nav'
 import Footer from './Footer'
+import Deadline from './Deadline'
 import RouteSkeleton from './RouteSkeleton'
 
 // Tombol masukan (pakai Radix Popover) di-defer, tidak kritis untuk render awal.
@@ -49,6 +50,7 @@ export default function Layout() {
 
       <main className="main">
         <div className="app">
+          <Deadline />
           <AnimatePresence mode="wait" initial={false}>
             <m.div
               key={location.pathname}
