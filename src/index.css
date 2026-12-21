@@ -1922,6 +1922,38 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-o
   transition:border-color .15s,transform .15s;
 }
 .spotlight-item:hover{border-color:rgba(255,255,255,.24);transform:translateY(-2px)}
+.spotlight-item--wide{
+  grid-column:1 / -1;
+  flex-direction:row;
+  align-items:stretch;
+  gap:16px;
+  padding:14px;
+}
+.spotlight-item--wide .spotlight-thumb{
+  flex:0 0 220px;
+  min-height:150px;
+}
+.spotlight-item--wide .spotlight-img{
+  max-height:145px;
+}
+.spotlight-item--wide .spotlight-name{
+  font-size:15px;
+}
+.spotlight-item--wide .spotlight-specs{
+  font-size:12px;
+  line-height:1.5;
+}
+@media(max-width:640px){
+  .spotlight-item--wide{
+    flex-direction:column;
+    gap:10px;
+    padding:12px;
+  }
+  .spotlight-item--wide .spotlight-thumb{
+    flex:none;
+    min-height:120px;
+  }
+}
 .spotlight-thumb{
   background:rgba(0,0,0,.18);
   border-radius:8px;

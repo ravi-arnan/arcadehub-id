@@ -17,13 +17,14 @@ const SWAG_TIERS: SwagTier[] = [
     spots: 6000,
     stars: 1,
     badgeSvg: '/img/arcade/arcade-trooper.svg',
-    image: '/img/swags/trooper.webp?v=nov28',
+    image: '/img/swags/trooper.webp?v=dec22',
     items: [
       { name: 'The Arcade Polo T-Shirt', desc: 'Kaos polo hitam klasik berlogo Google Cloud dengan kerah berlist putih' },
       { name: 'The Arcade Travel Bottle', desc: 'Botol stainless steel 5.5 cm ramping, anti-bocor' },
       { name: 'The Arcade Magic Mug', desc: 'Cangkir keramik bunglon dengan desain arcade saat panas' },
+      { name: 'Arcade Sticker Pack', desc: 'Sticker sheet holografik Google Skills Arcade, Cloud, dan Gemini' },
     ],
-    hasMore: true,
+    hasMore: false,
   },
   {
     id: 'ranger',
@@ -32,14 +33,15 @@ const SWAG_TIERS: SwagTier[] = [
     spots: 4000,
     stars: 2,
     badgeSvg: '/img/arcade/arcade-ranger.svg',
-    image: '/img/swags/ranger.webp?v=nov28',
+    image: '/img/swags/ranger.webp?v=dec22',
     items: [
       { name: 'The Arcade Polo T-Shirt', desc: 'Kaos polo hitam klasik berlogo Google Cloud dengan kerah berlist putih' },
       { name: 'The Arcade Backpack', desc: 'Ransel tahan cipratan air dengan slot laptop' },
       { name: 'The Arcade Travel Bottle', desc: 'Botol minum stainless steel ringkas' },
       { name: 'The Arcade Magic Mug', desc: 'Cangkir keramik bunglon bersuhu panas ramah lingkungan' },
+      { name: 'Arcade Sticker Pack', desc: 'Sticker sheet holografik Google Skills Arcade, Cloud, dan Gemini' },
     ],
-    hasMore: true,
+    hasMore: false,
   },
   {
     id: 'champion',
@@ -48,15 +50,16 @@ const SWAG_TIERS: SwagTier[] = [
     spots: 3000,
     stars: 3,
     badgeSvg: '/img/arcade/arcade-champion.svg',
-    image: '/img/swags/champion.webp?v=nov17b',
+    image: '/img/swags/champion.webp?v=dec22',
     items: [
       { name: 'The Arcade Vacuum Tumbler', desc: 'Tumbler vacuum 680ml 304 stainless steel, tahan dingin 24 jam' },
       { name: 'The Arcade TechPack', desc: 'Ransel 21L weather-resistant dengan laptop vault 15.6"' },
       { name: 'The Arcade Weather-Shield Jacket', desc: 'Jaket storm-ready berlogo Google Cloud' },
       { name: 'The Arcade PopUp Pro', desc: 'Toolkit saku USB-C multifungsi dan phone stand' },
       { name: 'The Arcade LumiSnap Magnetic Fill Light', desc: 'Lampu fill light MagSafe dengan 3 temperatur warna' },
+      { name: 'Arcade Sticker Pack', desc: 'Sticker sheet holografik edisi Champion & Legend (Cloud, Skills, Gemini, GEAR)' },
     ],
-    hasMore: true,
+    hasMore: false,
   },
   {
     id: 'legend',
@@ -65,7 +68,7 @@ const SWAG_TIERS: SwagTier[] = [
     spots: 2500,
     stars: 4,
     badgeSvg: '/img/arcade/arcade-legend.svg',
-    image: '/img/swags/legend.webp?v=dec11',
+    image: '/img/swags/legend.webp?v=dec22',
     items: [
       { name: 'The Arcade Smart GaN Charger', desc: 'Charger GaN 45W USB-C dengan layar TFT status watt & suhu real-time' },
       { name: 'The Arcade Vacuum Tumbler', desc: 'Tumbler vacuum 680ml 304 stainless steel, tahan dingin 24 jam' },
@@ -73,12 +76,27 @@ const SWAG_TIERS: SwagTier[] = [
       { name: 'The Arcade Weather-Shield Jacket', desc: 'Jaket storm-ready premium Google Cloud' },
       { name: 'The Arcade PopUp Pro', desc: 'Toolkit saku serbaguna edisi terbatas' },
       { name: 'The Arcade LumiSnap Magnetic Fill Light', desc: 'Lampu fill light MagSafe dengan 3 temperatur warna' },
+      { name: 'Arcade Sticker Pack', desc: 'Sticker sheet holografik edisi Champion & Legend (Cloud, Skills, Gemini, GEAR)' },
+      { name: 'Arcade Pen Set', desc: 'Set 4 pulpen warna klasik Google Cloud 0.5mm tinta hitam quick-drying' },
     ],
-    hasMore: true,
+    hasMore: false,
   },
 ]
 
 const SPOTLIGHT_ITEMS: SpotlightItem[] = [
+  {
+    name: 'The Arcade Smart GaN Charger',
+    tiers: 'Legend (Eksklusif)',
+    image: '/img/swags/item-gan-charger.webp?v=dec11',
+    forumUrl: 'https://discuss.google.dev/t/swag-drop-the-arcade-smart-gan-charger/421866',
+    features: [
+      'Output fast-charging USB-C 45W berteknologi GaN yang ringkas dan dingin untuk ponsel, tablet, hingga laptop tertentu',
+      'Layar TFT interaktif dengan tampilan switchable untuk pantau daya (watt) dan suhu real-time lewat satu sentuhan',
+      'Dukungan multi-protokol cerdas PD, PPS, dan AVS untuk penyesuaian daya real-time yang efisien',
+      'Kontrol suhu pintar dengan siklus pendinginan otomatis, optimasi kurva pengisian iPhone, serta proteksi overcharge, overvoltage, dan overcurrent',
+      'Paket berisi kepala charger (colokan EU) tanpa kabel pengisian daya',
+    ],
+  },
   {
     name: 'The Arcade Magic Mug',
     tiers: 'Trooper & Ranger',
@@ -184,16 +202,36 @@ const SPOTLIGHT_ITEMS: SpotlightItem[] = [
     ],
   },
   {
-    name: 'The Arcade Smart GaN Charger',
-    tiers: 'Legend (Eksklusif)',
-    image: '/img/swags/item-gan-charger.webp?v=dec11',
-    forumUrl: 'https://discuss.google.dev/t/swag-drop-the-arcade-smart-gan-charger/421866',
+    name: 'Arcade Sticker Pack (Trooper & Ranger)',
+    tiers: 'Trooper & Ranger',
+    image: '/img/swags/item-stickers-tr.webp?v=dec22',
+    forumUrl: 'https://discuss.google.dev/c/172',
     features: [
-      'Output fast-charging USB-C 45W berteknologi GaN yang ringkas dan dingin untuk ponsel, tablet, hingga laptop tertentu',
-      'Layar TFT interaktif dengan tampilan switchable untuk pantau daya (watt) dan suhu real-time lewat satu sentuhan',
-      'Dukungan multi-protokol cerdas PD, PPS, dan AVS untuk penyesuaian daya real-time yang efisien',
-      'Kontrol suhu pintar dengan siklus pendinginan otomatis, optimasi kurva pengisian iPhone, serta proteksi overcharge, overvoltage, dan overcurrent',
-      'Paket berisi kepala charger (colokan EU) tanpa kabel pengisian daya',
+      'Lembar stiker holografik resmi untuk laptop, buku catatan, atau permukaan halus',
+      'Berisi stiker I love Google Skills Arcade, logo Google Cloud, Gemini, medali, dan controller pixel',
+      'Desain eksklusif untuk peserta Arcade Trooper dan Ranger Tier',
+    ],
+  },
+  {
+    name: 'Arcade Sticker Pack (Champion & Legend)',
+    tiers: 'Champion & Legend',
+    image: '/img/swags/item-stickers-cl.webp?v=dec22',
+    forumUrl: 'https://discuss.google.dev/c/172',
+    features: [
+      'Lembar stiker holografik edisi khusus tier atas',
+      'Berisi stiker Google Cloud, Google Skills, Gemini, GEAR, badge Arcade, dan ikon developer',
+      'Desain eksklusif untuk peserta Arcade Champion dan Legend Tier',
+    ],
+  },
+  {
+    name: 'Arcade Pen Set',
+    tiers: 'Legend (Eksklusif)',
+    image: '/img/swags/item-pen-set.webp?v=dec22',
+    forumUrl: 'https://discuss.google.dev/c/172',
+    features: [
+      'Comeback favorit komunitas, dirilis ulang khusus untuk Arcade Legend Tier',
+      'Set 4 pulpen dalam warna klasik Google Cloud (biru, merah, kuning, dan hijau)',
+      'Grip nyaman dan kokoh dengan ujung 0.5mm serta tinta hitam quick-drying yang halus dan anti-smudge',
     ],
   },
 ]
@@ -368,10 +406,10 @@ export default function Prizes() {
           Rincian fitur dikutip langsung dari pengumuman tim Google Skills Arcade di forum resmi. Klik kartu untuk melihat foto lebih dekat.
         </div>
         <div className="spotlight-row">
-          {SPOTLIGHT_ITEMS.map((item) => (
+          {SPOTLIGHT_ITEMS.map((item, idx) => (
             <article
               key={item.name}
-              className="spotlight-item"
+              className={'spotlight-item' + (idx === 0 ? ' spotlight-item--wide' : '')}
               onClick={() => handleOpenSpotlight(item)}
               role="button"
               tabIndex={0}

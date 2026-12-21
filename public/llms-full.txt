@@ -104,19 +104,19 @@ Musim Google Skills Arcade 2026 berakhir pada 25 Desember 2026 (peserta wajib su
 ### Rincian Tier dan Batas Poin:
 1. Tier Trooper (Minimal 50 Poin Arcade)
    - Kuota: 6.000 slot penukaran.
-   - Contoh Merchandise: The Arcade Polo T-Shirt (kaos polo hitam klasik berlogo Google Cloud), The Arcade Travel Bottle (botol stainless steel ramping anti-bocor), The Arcade Magic Mug (cangkir keramik bunglon yang berubah warna saat diisi air panas).
+   - Contoh Merchandise: The Arcade Polo T-Shirt (kaos polo hitam klasik berlogo Google Cloud), The Arcade Travel Bottle (botol stainless steel ramping anti-bocor), The Arcade Magic Mug (cangkir keramik bunglon yang berubah warna saat diisi air panas), Arcade Sticker Pack (edisi Trooper & Ranger).
 
 2. Tier Ranger (Minimal 75 Poin Arcade)
    - Kuota: 4.000 slot penukaran.
-   - Contoh Merchandise: The Arcade Polo T-Shirt, The Arcade Backpack (ransel laptop anti-cipratan air), The Arcade Travel Bottle, The Arcade Magic Mug.
+   - Contoh Merchandise: The Arcade Polo T-Shirt, The Arcade Backpack (ransel laptop anti-cipratan air), The Arcade Travel Bottle, The Arcade Magic Mug, Arcade Sticker Pack (edisi Trooper & Ranger).
 
 3. Tier Champion (Minimal 95 Poin Arcade)
    - Kuota: 3.000 slot penukaran.
-   - Contoh Merchandise: The Arcade Vacuum Tumbler (tumbler stainless steel 680 ml tahan dingin 24 jam), The Arcade TechPack (ransel 21L weather-resistant dengan laptop vault 15.6"), The Arcade Weather-Shield Jacket, The Arcade PopUp Pro, The Arcade LumiSnap Magnetic Fill Light.
+   - Contoh Merchandise: The Arcade Vacuum Tumbler (tumbler stainless steel 680 ml tahan dingin 24 jam), The Arcade TechPack (ransel 21L weather-resistant dengan laptop vault 15.6"), The Arcade Weather-Shield Jacket, The Arcade PopUp Pro, The Arcade LumiSnap Magnetic Fill Light, Arcade Sticker Pack (edisi Champion & Legend).
 
 4. Tier Legend (Minimal 120 Poin Arcade)
    - Kuota: 2.500 slot penukaran (tier tertinggi).
-   - Contoh Merchandise: The Arcade Smart GaN Charger (eksklusif Legend, charger GaN 45W USB-C dengan layar TFT pemantau watt dan suhu real-time), The Arcade Vacuum Tumbler, The Arcade TechPack, The Arcade Weather-Shield Jacket, The Arcade PopUp Pro, The Arcade LumiSnap Magnetic Fill Light.
+   - Contoh Merchandise: The Arcade Smart GaN Charger (eksklusif Legend, charger GaN 45W USB-C dengan layar TFT pemantau watt dan suhu real-time), The Arcade Vacuum Tumbler, The Arcade TechPack, The Arcade Weather-Shield Jacket, The Arcade PopUp Pro, The Arcade LumiSnap Magnetic Fill Light, Arcade Sticker Pack (edisi Champion & Legend), Arcade Pen Set (eksklusif Legend, set 4 pulpen warna klasik Google Cloud 0.5mm tinta hitam quick-drying).
 
 ### Mekanisme Penukaran Waterfall:
 Alokasi slot per tier menggunakan sistem siapa cepat dia dapat (first-come, first-served) berdasarkan timestamp saat akun menembus ambang poin tier tersebut (sisa spot di halaman resmi diperbarui mingguan). Hadiah tidak bersifat akumulatif (hanya paket dari satu tier tertinggi yang dicapai). Jika kuota slot pada tier yang dibidik peserta habis, hak klaim otomatis dialihkan secara waterfall ke tier di bawahnya yang masih tersedia.

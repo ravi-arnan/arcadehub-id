@@ -28,17 +28,17 @@ export interface AnnouncementConfig {
 // `links` opsional: URL ditulis lengkap di sini (bukan ambil dari CONFIG) karena
 // tiap pengumuman bisa menunjuk dokumen yang berbeda.
 export const ANNOUNCEMENT: AnnouncementConfig = {
-  id: '2026-12-13-buildathon-giveaway',
-  date: '13 Desember 2026',
-  title: 'Arcade Build-a-thon Giveaway: Naik 1 Tier Otomatis',
+  id: '2026-12-21-swag-stickers-pen-set',
+  date: '21 Desember 2026',
+  title: 'Swag Drop Terbaru: Arcade Sticker Packs & Arcade Pen Set',
   body: [
-    'Google mengumumkan Arcade Build-a-thon Giveaway untuk penutupan season 2026. Selesaikan dan verifikasi course Arcade Build-a-thon: Deploy Your AI Agent untuk mendapat kenaikan 1 tier otomatis: No Tier (18-49 poin) naik ke Trooper Tier (50 poin), dan Trooper Tier (55-74 poin) naik ke Ranger Tier (75 poin).',
-    'Syarat penting: ambang 18 atau 55 poin wajib sudah tercapai SEBELUM poin Build-a-thon ditambahkan. Jika baru tembus 18 atau 55 setelah poin Build-a-thon masuk, kamu tidak memenuhi syarat. Selesaikan game Desember atau Skill Badge terlebih dahulu jika poin masih kurang.',
-    'Peserta yang sudah menyelesaikan dan memverifikasi antara 23 November hingga 10 Desember otomatis ikut ter-upgrade tanpa perlu submit ulang. Peserta Ranger (75+), Champion (95+), dan Legend (120+) tidak mendapat tier jump, tetapi tetap meraih +7 poin normal.',
+    'Google Skills Arcade kembali merilis swag drop terbaru di penghujung season 2026: Arcade Sticker Packs dalam dua desain holografik berbeda (Trooper & Ranger, serta Champion & Legend).',
+    'Selain itu, Arcade Pen Set resmi comeback khusus untuk Arcade Legend Tier (120+ poin): satu set berisi 4 pulpen warna klasik Google Cloud (biru, merah, kuning, hijau) dengan ujung 0.5mm dan tinta hitam quick-drying anti-smudge.',
+    'Daftar hadiah dan preview gambar sudah diperbarui di halaman Hadiah. Jangan lupa kejar sisa poin sebelum penutupan season 25 Desember 2026.',
   ],
   links: [
-    { label: 'Pengumuman resmi di Forum', href: 'https://discuss.google.dev/t/the-arcade-build-a-thon-giveaway/422341' },
-    { label: 'FAQ Build-a-thon', href: 'https://discuss.google.dev/t/the-arcade-build-a-thon-faqs/422340' },
+    { label: 'Lihat di halaman Hadiah', href: '/prizes' },
+    { label: 'Forum Arcade resmi', href: 'https://discuss.google.dev/c/172' },
     { label: 'Cek poin saya', href: '/' },
   ],
   signature: 'R',
