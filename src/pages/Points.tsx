@@ -384,8 +384,10 @@ function MilestoneGap({ fg, fs }: MilestoneGapProps) {
         <IconTarget width="16" height="16" />
       </span>
       <div>
-        <b>{proj.target?.n || ''}</b> tinggal {parts.join(' dan ')} lagi.
-        <div className="mg-sub">Sisa {proj.daysLeft} hari sampai penutupan.</div>
+        <b>{proj.target?.n || ''}</b> kurang {parts.join(' dan ')}.
+        <div className="mg-sub">
+          {proj.daysLeft > 0 ? `Sisa ${proj.daysLeft} hari sampai penutupan.` : 'Periode fasilitator telah berakhir.'}
+        </div>
       </div>
     </div>
   )

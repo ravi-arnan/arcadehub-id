@@ -51,7 +51,7 @@ Catatan: Bonus milestone tidak bersifat akumulatif. Hanya bonus dari tier milest
 ### E. Bonus Tambahan: Arcade Build-a-thon (+7 Poin)
 - Tantangan mandiri di Google Skills bertajuk "Deploy Your AI Agent" untuk mendeploy public AI agent ke Google Cloud Run.
 - Potensi poin: Hingga +7 Poin Arcade (+6 poin dari build, deploy, dan verifikasi agent, ditambah +1 poin bonus jika memposting screen recording demo live agent di media sosial dengan tagar resmi #GoogleCloudArcade #GEAR #Arcadebuildathon).
-- Batas akhir pengisian form verifikasi: 25 Desember 2026 pukul 23:59 IST (26 Desember 2026 pukul 01:29 WIB), bertepatan dengan penutupan Arcade Campaign 2026. Submit form segera setelah deploy selagi agent masih live dan kredit aktif karena verifikasi otomatis membutuhkan agent yang sedang aktif.
+- Pengisian form verifikasi telah ditutup pada 25 Desember 2026 pukul 23:59 IST (26 Desember 2026 pukul 01:29 WIB), bertepatan dengan penutupan Arcade Campaign 2026. Peserta yang sudah mengirim form tinggal menunggu hasil verifikasi dan email final points tally dari Google.
 - Arcade Build-a-thon Giveaway (Naik 1 Tier Otomatis): Peserta yang menyelesaikan dan memverifikasi Build-a-thon mendapat kenaikan 1 tier otomatis, yaitu poin dasar 18-49 naik ke Trooper Tier (50 poin) dan poin dasar 55-74 naik ke Ranger Tier (75 poin). Syarat wajib: ambang 18 atau 55 poin harus sudah tercapai sebelum poin Build-a-thon ditambahkan. Peserta yang sudah verifikasi pada 23 November hingga 10 Desember otomatis ikut ter-upgrade.
 
 ### F. Ketentuan Lab, Kelayakan, dan Tanggal Berlaku
@@ -61,45 +61,23 @@ Catatan: Bonus milestone tidak bersifat akumulatif. Hanya bonus dari tier milest
 
 ---
 
-## 3. Katalog Game Aktif (Bulan Berjalan)
+## 3. Status Katalog Game Season 2026
 
-Daftar Arcade Game aktif bulan berjalan yang dapat dikerjakan peserta lengkap dengan kode akses dan URL resmi:
+Seluruh game dan challenge Google Skills Arcade Season 2026 telah resmi berakhir pada 25 Desember 2026 dan dipindahkan ke bagian "Game over!" di halaman resmi Google Skills Arcade (`go.skills.google/arcade`). Tidak ada game bulanan aktif sampai musim berikutnya dibuka.
 
+Batch terakhir (Desember 2026) yang sudah diarsipkan ke Game Terdahulu:
 1. Arcade Base Camp December 2026
-   - Game ID: 7612
-   - Access Code: 1q-basecamp-3470
-   - URL: https://www.skills.google/games/7612
-
-2. Arcade Adventure: App Deployment
-   - Game ID: 7609
-   - Access Code: 1q-deployment-2547
-   - URL: https://www.skills.google/games/7609
-
-3. Arcade Voyage: Serverless Functions and Smart APIs
-   - Game ID: 7610
-   - Access Code: 1q-functions-2502
-   - URL: https://www.skills.google/games/7610
-
-4. Arcade Trail: Speech AI and GKE Autopilot
-   - Game ID: 7611
-   - Access Code: 1q-autopilot-9102
-   - URL: https://www.skills.google/games/7611
-
-5. Arcade Special: 'Tis the Season
-   - Game ID: 7614
-   - Access Code: 1q-holiday-4260
-   - URL: https://www.skills.google/games/7614
-
+2. Arcade Adventure: App Deployment (Arcade Adventure: December 2026)
+3. Arcade Voyage: Serverless Functions and Smart APIs (Arcade Voyage: December 2026)
+4. Arcade Trail: Speech AI and GKE Autopilot (Arcade Trail: December 2026)
+5. 'Tis the Season (Arcade Special)
 6. Arcade Simulator: Cloud Network Engineer
-   - Game ID: 7613
-   - Access Code: 1q-network-0192
-   - URL: https://www.skills.google/games/7613
 
 ---
 
 ## 4. Tier Hadiah dan Merchandise Resmi (Swag Tiers)
 
-Musim Google Skills Arcade 2026 berakhir pada 25 Desember 2026 (peserta wajib sudah subscribe Arcade paling lambat 25 Desember). Penukaran merchandise dibuka serentak pada satu jendela (Single Unified Counter) di awal tahun 2027 setelah proses audit akhir selesai.
+Musim Google Skills Arcade 2026 telah resmi berakhir pada 25 Desember 2026. Google akan mengirimkan email final points tally dalam beberapa minggu ke depan, disusul undangan penukaran merchandise pada satu jendela (Single Unified Counter) di awal tahun 2027 setelah proses audit akhir selesai.
 
 ### Rincian Tier dan Batas Poin:
 1. Tier Trooper (Minimal 50 Poin Arcade)
@@ -150,7 +128,7 @@ T: Berapa batas lab yang bisa saya selesaikan setiap hari?
 J: Maksimum 15 lab dalam 24 jam. Batas ini merupakan kebijakan keamanan bawaan dari platform Google Skills dan tidak dapat diubah oleh fasilitator.
 
 T: Kapan Prize Counter dibuka dan hadiah merchandise dikirim?
-J: Season 2026 resmi ditutup 25 Desember 2026 (pastikan akun sudah subscribe Arcade sebelum tanggal itu). Prize Counter dibuka serentak di awal tahun 2027 setelah audit akhir selesai; tanggal pastinya diumumkan Google via email dan Google Developer Forum (https://discuss.google.dev/c/172). Pengiriman hadiah diproses oleh logistik resmi Google setelah klaim dan verifikasi alamat selesai.
+J: Season 2026 telah resmi berakhir pada 25 Desember 2026. Menurut pengumuman resmi di go.skills.google/arcade, Google akan mengirim email final points tally dalam beberapa minggu ke depan, disusul undangan Arcade Prize Counter 2026 yang dibuka serentak di awal tahun 2027 setelah audit akhir selesai; tanggal pastinya diumumkan Google via email dan Google Developer Forum (https://discuss.google.dev/c/172). Pengiriman hadiah diproses oleh logistik resmi Google setelah klaim dan verifikasi alamat selesai.
 
 ---
 

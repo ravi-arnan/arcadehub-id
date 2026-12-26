@@ -205,7 +205,7 @@ const SPOTLIGHT_ITEMS: SpotlightItem[] = [
     name: 'Arcade Sticker Pack (Trooper & Ranger)',
     tiers: 'Trooper & Ranger',
     image: '/img/swags/item-stickers-tr.webp?v=dec22',
-    forumUrl: 'https://discuss.google.dev/c/172',
+    forumUrl: 'https://discuss.google.dev/t/swag-drop-arcade-sticker-packs/425114',
     features: [
       'Lembar stiker holografik resmi untuk laptop, buku catatan, atau permukaan halus',
       'Berisi stiker I love Google Skills Arcade, logo Google Cloud, Gemini, medali, dan controller pixel',
@@ -216,7 +216,7 @@ const SPOTLIGHT_ITEMS: SpotlightItem[] = [
     name: 'Arcade Sticker Pack (Champion & Legend)',
     tiers: 'Champion & Legend',
     image: '/img/swags/item-stickers-cl.webp?v=dec22',
-    forumUrl: 'https://discuss.google.dev/c/172',
+    forumUrl: 'https://discuss.google.dev/t/swag-drop-arcade-sticker-packs/425114',
     features: [
       'Lembar stiker holografik edisi khusus tier atas',
       'Berisi stiker Google Cloud, Google Skills, Gemini, GEAR, badge Arcade, dan ikon developer',
@@ -279,13 +279,13 @@ export default function Prizes() {
           </div>
           {nextTier ? (
             <div className="nextnote">
-              Butuh <b>{toNext}</b> poin lagi untuk mencapai <b>{nextTier.n}</b>.
+              Season 2026 telah berakhir. Jarak ke <b>{nextTier.n}</b>: <b>{toNext}</b> poin. Poin akhir resmi mengikuti email final points tally dari Google.
             </div>
           ) : myTierIdx >= 0 ? (
-            <div className="nextnote">Kamu sudah di tier tertinggi. Kunci poinmu secepatnya!</div>
+            <div className="nextnote">Kamu sudah mencapai tier tertinggi di season 2026. Pantau inbox untuk email final points tally dan undangan Prize Counter.</div>
           ) : (
             <div className="nextnote">
-              Kumpulkan <b>{TIERS[0].min}</b> poin untuk masuk tier pertama (<b>{TIERS[0].n}</b>).
+              Season 2026 telah berakhir. Ambang tier pertama adalah <b>{TIERS[0].min}</b> poin (<b>{TIERS[0].n}</b>); angka resmi akhir mengikuti email final points tally dari Google.
             </div>
           )}
         </>
@@ -305,7 +305,7 @@ export default function Prizes() {
       <div className="card">
         <h1 className="card-h arcade-tier-title">ARCADE PRIZE TIERS · MUSIM 2026</h1>
         <div className="card-note" style={{ marginTop: 0, marginBottom: 14 }}>
-          Merchandise resmi Google Cloud Arcade musim 2026. Musim berakhir 25 Desember 2026 dan penukaran dibuka serentak pada Prize Counter awal 2027 melalui sistem waterfall.
+          Merchandise resmi Google Cloud Arcade musim 2026. Musim telah berakhir pada 25 Desember 2026; penukaran dibuka serentak pada Prize Counter awal 2027 melalui sistem waterfall setelah audit akhir selesai.
         </div>
         <div className="tier-grid">
           {SWAG_TIERS.map((tier, idx) => {
@@ -468,7 +468,7 @@ export default function Prizes() {
             <strong>Sistem Waterfall:</strong> Apabila kuota tier yang kamu capai telah habis terisi, hak klaim kamu otomatis turun ke tier di bawahnya tanpa hangus.
           </li>
           <li>
-            <strong>First-Come, First-Served:</strong> Kuota slot terbatas untuk masing-masing tier. Kunci poin kamu lebih awal untuk prioritas tercepat.
+            <strong>First-Come, First-Served:</strong> Kuota slot terbatas untuk masing-masing tier berdasarkan timestamp saat poin peserta melewati ambang tier.
           </li>
           <li>
             <strong>Tidak Akumulatif:</strong> Kamu mendapatkan merchandise dari tier tertinggi yang kamu kunci (bukan gabungan semua tier).

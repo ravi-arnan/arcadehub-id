@@ -106,10 +106,10 @@ export default function BuildathonCard({ score, bonusDone = false, onPtsChange }
       return `Poin dasar ${baseBeforeBuildathon} (rentang 55-74): memenuhi syarat Giveaway naik ke Ranger Tier (75 poin) setelah Build-a-thon terverifikasi.`
     }
     if (baseBeforeBuildathon < 18) {
-      return `Poin dasar ${baseBeforeBuildathon}: kejar ${18 - baseBeforeBuildathon} poin lagi dari game/Skill Badge SEBELUM verifikasi Build-a-thon agar memenuhi syarat Giveaway ke Trooper Tier.`
+      return `Poin dasar ${baseBeforeBuildathon}: di bawah ambang 18 poin untuk Giveaway Trooper Tier.`
     }
     if (baseBeforeBuildathon >= 50 && baseBeforeBuildathon <= 54) {
-      return `Poin dasar ${baseBeforeBuildathon}: kejar ${55 - baseBeforeBuildathon} poin lagi dari game/Skill Badge SEBELUM verifikasi Build-a-thon agar memenuhi syarat Giveaway ke Ranger Tier.`
+      return `Poin dasar ${baseBeforeBuildathon}: di bawah ambang 55 poin untuk Giveaway Ranger Tier.`
     }
     return `Poin dasar ${baseBeforeBuildathon} (sudah Ranger/Champion/Legend): Giveaway tidak memberi tier jump, tetapi tetap mendapat poin normal Build-a-thon.`
   })()
@@ -123,7 +123,7 @@ export default function BuildathonCard({ score, bonusDone = false, onPtsChange }
       <div className="card-note" style={{ marginTop: 0 }}>
         Bangun dan deploy public AI agent (Evaluator, Navigator, atau Researcher) ke Cloud Run lewat Google Skills untuk meraih hingga <b>{maxPts} poin Arcade</b>. Terbuka untuk peserta baru maupun alumni Bonus Milestone.
         <div style={{ marginTop: 4 }}>
-          Batas Submission Form: <b>25 Desember 2026, 23:59 IST (26 Des 2026, 01:29 WIB)</b>
+          Submission Form telah <b>ditutup pada 25 Desember 2026, 23:59 IST (26 Des 2026, 01:29 WIB)</b>. Jika sudah mengirim form, tunggu hasil verifikasi dan email final points tally dari Google.
         </div>
         <div style={{ marginTop: 6, padding: '8px 10px', borderRadius: 6, background: 'var(--bg-soft, rgba(255,255,255,0.04))', border: '1px solid var(--border, rgba(255,255,255,0.1))' }}>
           <b>Giveaway Naik 1 Tier Otomatis:</b> punya <b>18-49 poin</b> naik ke <b>Trooper (50)</b>, punya <b>55-74 poin</b> naik ke <b>Ranger (75)</b>. Ambang 18 atau 55 wajib tercapai <b>sebelum</b> poin Build-a-thon masuk (yang sudah verifikasi 23 Nov - 10 Des otomatis ikut).

@@ -38,7 +38,9 @@ export default function Deadline() {
             <span>Arcade Season 2026</span>
           </div>
           <div className="dlcard-title">Program telah berakhir</div>
-          <div className="dlcard-meta">{CLOSE_IST} IST ({CLOSE_WIB} WIB)</div>
+          <div className="dlcard-meta">
+            {CLOSE_IST} IST ({CLOSE_WIB} WIB). Menunggu email final points tally dan undangan Prize Counter 2026 awal 2027.
+          </div>
         </div>
       </section>
     )

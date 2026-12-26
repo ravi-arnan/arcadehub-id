@@ -28,18 +28,19 @@ export interface AnnouncementConfig {
 // `links` opsional: URL ditulis lengkap di sini (bukan ambil dari CONFIG) karena
 // tiap pengumuman bisa menunjuk dokumen yang berbeda.
 export const ANNOUNCEMENT: AnnouncementConfig = {
-  id: '2026-12-21-swag-stickers-pen-set',
-  date: '21 Desember 2026',
-  title: 'Swag Drop Terbaru: Arcade Sticker Packs & Arcade Pen Set',
+  id: '2026-12-26-season-2026-ended',
+  date: '26 Desember 2026',
+  title: 'Google Skills Arcade 2026 Resmi Berakhir',
   body: [
-    'Google Skills Arcade kembali merilis swag drop terbaru di penghujung season 2026: Arcade Sticker Packs dalam dua desain holografik berbeda (Trooper & Ranger, serta Champion & Legend).',
-    'Selain itu, Arcade Pen Set resmi comeback khusus untuk Arcade Legend Tier (120+ poin): satu set berisi 4 pulpen warna klasik Google Cloud (biru, merah, kuning, hijau) dengan ujung 0.5mm dan tinta hitam quick-drying anti-smudge.',
-    'Daftar hadiah dan preview gambar sudah diperbarui di halaman Hadiah. Jangan lupa kejar sisa poin sebelum penutupan season 25 Desember 2026.',
+    'Google telah resmi menutup seluruh game dan challenge Google Skills Arcade Season 2026 per 25 Desember 2026. Keenam game Desember 2026 kini sudah dipindahkan ke arsip Game Terdahulu di halaman Katalog.',
+    'Tahap berikutnya adalah Arcade Prize Counter 2026. Menurut pengumuman resmi di go.skills.google/arcade, email final points tally akan dikirim dalam beberapa minggu ke depan, disusul undangan Prize Counter di awal 2027.',
+    'Pantau inbox (termasuk folder Spam/Promosi) dari email resmi Google dan tetap cek progres terakhirmu di halaman Poin Saya atau Hadiah.',
   ],
   links: [
-    { label: 'Lihat di halaman Hadiah', href: '/prizes' },
+    { label: 'Halaman Arcade resmi', href: 'https://go.skills.google/arcade' },
+    { label: 'Lihat arsip Katalog', href: '/catalog' },
+    { label: 'Cek Tier Hadiah', href: '/prizes' },
     { label: 'Forum Arcade resmi', href: 'https://discuss.google.dev/c/172' },
-    { label: 'Cek poin saya', href: '/' },
   ],
   signature: 'R',
 }

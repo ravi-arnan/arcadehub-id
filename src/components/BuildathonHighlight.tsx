@@ -50,7 +50,7 @@ export const BuildathonHighlight = memo(function BuildathonHighlight({}: Buildat
           </ul>
 
           <p className="bh-deadline-text">
-            Batas Submit: <b>25 Des 2026, 23:59 IST (26 Des, 01:29 WIB)</b>
+            Status: <b>Ditutup (25 Des 2026, 23:59 IST / 26 Des, 01:29 WIB)</b>
           </p>
 
           <div className="bh-actions">
@@ -60,7 +60,7 @@ export const BuildathonHighlight = memo(function BuildathonHighlight({}: Buildat
               rel="noreferrer"
               className="bh-btn bh-btn-primary"
             >
-              Get started!
+              Lihat detail challenge
             </a>
             <button
               type="button"
@@ -92,7 +92,7 @@ export const BuildathonHighlight = memo(function BuildathonHighlight({}: Buildat
           </h2>
 
           <p className="bh-lead">
-            Naik 1 Tier Otomatis &amp; Swag Boost sebelum season 2026 tutup.
+            Naik 1 Tier Otomatis untuk peserta yang lolos verifikasi sebelum penutupan season 2026.
           </p>
 
           <p className="bh-desc">
