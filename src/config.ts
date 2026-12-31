@@ -7,6 +7,10 @@ export const DIWALI: boolean = false
 // Tema Winter / Holiday (Desember 2026): nonaktif setelah Desember 2026 selesai.
 export const HOLIDAY: boolean = false
 
+// Tema New Year 2027 (Januari 2027): palet midnight indigo + emas sampanye,
+// kembang api & konfeti lembut, ornamen gantung piksel, dan starburst di hero banner.
+export const NEW_YEAR: boolean = true
+
 export interface AnnouncementLink {
   label: string
   href: string

@@ -133,6 +133,79 @@ html.holiday .total .lab{color:rgba(255,255,255,.9)}
 html.holiday .infocard.hero{background:linear-gradient(160deg,rgba(79,195,247,.14),var(--card))}
 html.holiday ::-webkit-scrollbar-thumb:active{background:linear-gradient(180deg,#38bdf8,#0284c7);background-clip:padding-box}
 
+/* ===== Tema New Year 2027 (Januari 2027) ===== */
+/* Konsep mengikuti tema Winter/Holiday: latar midnight indigo dengan kilau emas sampanye
+   dan ungu galaksi, pita konfeti pada hero banner, tombol & nav aktif bernuansa emas. */
+html.newyear{
+  --gold:#ffd54f;--gold-rgb:255,213,79;
+  --muted:#cbcfe8;
+  --card:rgba(255,255,255,.06);--line:rgba(255,213,79,.22);
+  --panel:#131633;
+}
+html.newyear body{
+  background-color:#0b0d20;
+  background-image:
+    radial-gradient(920px 540px at 80% -6%,rgba(255,213,79,.16),transparent 62%),
+    radial-gradient(760px 480px at 10% 10%,rgba(124,58,237,.28),transparent 66%),
+    linear-gradient(180deg,#0b0d20 0%,#15193d 42%,#1c163b 75%,#090a18 100%);
+}
+html.newyear .topbar::before{background:rgba(11,13,32,.9)}
+html.newyear .ahero{
+  border-color:rgba(255,213,79,.4);
+  box-shadow:0 8px 26px rgba(9,10,24,.7),0 0 20px rgba(255,213,79,.18);
+  background:#0b0d20;
+}
+html.newyear .ahero::after{
+  content:'';
+  position:absolute;
+  left:0;right:0;bottom:0;height:3px;
+  background:repeating-linear-gradient(45deg,#ffd54f 0 8px,#fff8e1 8px 14px,#8b5cf6 14px 22px,#38bdf8 22px 28px);
+  pointer-events:none;
+  z-index:11;
+}
+html.newyear .joinbtn,
+html.newyear .fab,
+html.newyear .fc-btn,
+html.newyear .wabtn{
+  background:linear-gradient(180deg,#ffd54f,#f59e0b);
+  border:1px solid rgba(255,248,225,.65);
+  color:#1e1300;
+  text-shadow:0 1px 0 rgba(255,255,255,.35);
+  box-shadow:0 8px 20px rgba(245,158,11,.3),inset 0 1.5px 0 rgba(255,255,255,.7);
+}
+html.newyear .joinbtn:hover,
+html.newyear .fab:hover,
+html.newyear .fc-btn:hover,
+html.newyear .wabtn:hover{
+  box-shadow:0 0 22px rgba(255,213,79,.55),inset 0 1.5px 0 rgba(255,255,255,.85);
+  filter:brightness(1.06);
+}
+html.newyear .fabpanel{background:#131633}
+html.newyear .fp-h svg{color:#ffd54f}
+html.newyear .topnav .navpill,
+html.newyear .catfilter button.on,
+html.newyear .gfilter button.on{
+  background:linear-gradient(180deg,#ffd54f,#f59e0b);
+  color:#1e1300;
+  box-shadow:0 4px 14px rgba(245,158,11,.32),inset 0 1px 0 rgba(255,255,255,.65);
+}
+html.newyear .topnav .navitem.on,
+html.newyear .topnav .navitem.on:hover{color:#1e1300}
+html.newyear .prizehead,
+html.newyear .total{
+  background:linear-gradient(135deg,#f59e0b 0%,#ffd54f 52%,#f59e0b 100%);
+  box-shadow:0 14px 34px rgba(245,158,11,.36),inset 0 2px 0 rgba(255,255,255,.72);
+  color:#1e1300;
+  border-color:rgba(255,248,225,.78);
+}
+html.newyear .prizehead .tier,
+html.newyear .total .tier{background:rgba(11,13,32,.2);color:#1e1300}
+html.newyear .prizehead .lab,
+html.newyear .total .lab{color:rgba(30,19,0,.85)}
+html.newyear .infocard.hero{background:linear-gradient(160deg,rgba(255,213,79,.14),var(--card))}
+html.newyear ::-webkit-scrollbar-thumb:active{background:linear-gradient(180deg,#ffd54f,#d97706);background-clip:padding-box}
+html.newyear .pod-1{box-shadow:0 0 24px rgba(255,213,79,.18)}
+
 /* scrollbar bertema arcade */
 *{scrollbar-width:thin;scrollbar-color:rgba(120,140,200,.55) transparent}
 ::-webkit-scrollbar{width:12px;height:12px}
@@ -431,6 +504,22 @@ body{
   background:
     radial-gradient(65% 42% at 50% -5%, rgba(129, 212, 250, 0.14), transparent 70%),
     radial-gradient(40% 30% at 85% 95%, rgba(255, 213, 79, 0.06), transparent 70%);
+}
+.ny-glow {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(62% 40% at 50% -6%, rgba(255, 213, 79, 0.16), transparent 70%),
+    radial-gradient(44% 34% at 15% 25%, rgba(167, 139, 250, 0.12), transparent 70%),
+    radial-gradient(42% 30% at 85% 92%, rgba(56, 189, 248, 0.08), transparent 70%);
+}
+.ny-starburst-svg { width: 42px; height: 42px; }
+.ny-string {
+  background: linear-gradient(180deg, #ffd54f, #a78bfa);
+  box-shadow: 0 0 5px rgba(255, 213, 79, 0.85);
+}
+@media (max-width: 640px) {
+  .ny-starburst-svg { width: 28px; height: 28px; }
 }
 .holiday-fx {
   position: fixed;

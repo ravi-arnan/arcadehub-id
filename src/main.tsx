@@ -8,13 +8,14 @@ import { BrowserRouter } from 'react-router-dom'
 import App from './App'
 import ErrorBoundary from './ErrorBoundary'
 import { ProfileProvider } from './profile'
-import { HALLOWEEN, HOLIDAY } from './config'
+import { HALLOWEEN, HOLIDAY, NEW_YEAR } from './config'
 import './index.css'
 
-// Tema musiman mengganti palet lewat class di <html> (lihat blok html.halloween / html.holiday di index.css).
+// Tema musiman mengganti palet lewat class di <html> (lihat blok html.halloween / html.holiday / html.newyear di index.css).
 // Dipasang sebelum render supaya tidak ada kedipan warna lama.
 document.documentElement.classList.toggle('halloween', HALLOWEEN)
 document.documentElement.classList.toggle('holiday', HOLIDAY)
+document.documentElement.classList.toggle('newyear', NEW_YEAR)
 
 const rootEl = document.getElementById('root')
 if (rootEl) {

@@ -1,10 +1,11 @@
 // Banner resmi Google Cloud Arcade global (go.skills.google/arcade)
 // Menggunakan banner resmi responsif Desember 2026: header-desktop.webp di desktop dan header-mobile.webp di mobile.
-// Dilengkapi dekorasi Pixel Tree selama tema HOLIDAY = true (atau Pixel Diya saat DIWALI = true).
+// Dilengkapi dekorasi Pixel Tree selama tema HOLIDAY = true, PixelFireworkEmblem saat NEW_YEAR = true, atau Pixel Diya saat DIWALI = true.
 import { memo } from 'react'
-import { DIWALI, HOLIDAY } from '../config'
+import { DIWALI, HOLIDAY, NEW_YEAR } from '../config'
 import { PixelDiya } from '../diwali'
 import { PixelTree } from '../holiday'
+import { PixelFireworkEmblem } from '../newyear'
 
 export default memo(function ArcadeHero() {
   return (
@@ -26,6 +27,16 @@ export default memo(function ArcadeHero() {
           decoding="async"
         />
       </picture>
+      {NEW_YEAR && (
+        <>
+          <div className="ah-tree ah-tree-left" aria-hidden="true">
+            <PixelFireworkEmblem />
+          </div>
+          <div className="ah-tree ah-tree-right" aria-hidden="true">
+            <PixelFireworkEmblem />
+          </div>
+        </>
+      )}
       {HOLIDAY && (
         <>
           <div className="ah-tree ah-tree-left" aria-hidden="true">
