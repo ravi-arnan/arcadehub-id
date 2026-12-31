@@ -16,6 +16,14 @@ leaderboard dihitung **otomatis** dari badge-mu. Gratis & open source.
 > Tool komunitas, tidak berafiliasi resmi dengan Google. Perhitungan poin
 > bersifat best-effort dari badge yang ada di profil publik.
 
+## Preview
+
+![Halaman Utama Arcade Hub](docs/screenshots/home.webp)
+
+| Leaderboard | Katalog Badge | Tier Hadiah |
+| :---: | :---: | :---: |
+| ![Leaderboard Komunitas](docs/screenshots/leaderboard.webp) | ![Katalog Badge](docs/screenshots/catalog.webp) | ![Tier Hadiah 2026](docs/screenshots/prizes.webp) |
+
 ## Fitur
 
 - **Poin Saya**, hitung poin otomatis dari profil (base Arcade + bonus milestone),
