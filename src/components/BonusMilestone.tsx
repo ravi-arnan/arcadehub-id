@@ -73,8 +73,10 @@ export default function BonusMilestone({ score, onClaimChange }: BonusMilestoneP
         <span className="bm-pts">+{BONUS_TASK} poin</span>
       </div>
       <div className="card-note" style={{ marginTop: 0 }}>
-        Bangun AI Agent pertamamu di Google Cloud, dapat <b>{BONUS_TASK} poin bonus</b> di luar poin game dan badge.
-        Bisa diselesaikan dalam sehari.
+        Proyek tambahan untuk membangun AI Agent pertama di Google Cloud dengan hadiah <b>{BONUS_TASK} poin bonus</b> di luar poin game dan badge.
+        <div style={{ marginTop: 4 }}>
+          Status: <b>periode fasilitator dan form verifikasi Bonus Milestone telah berakhir.</b> Jika sudah mengirim form, tunggu hasil verifikasi dan email final points tally dari Google.
+        </div>
       </div>
 
       <div className="bm-req">

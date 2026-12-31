@@ -2,6 +2,7 @@ import { useState, useRef, useEffect, useLayoutEffect, useMemo, type ComponentTy
 import { IconGamepad, IconTent, IconTarget, IconHelp, IconAward, IconCheck } from './icons'
 import { GAME_CATALOG, gamePoints, type CatalogGame } from './catalog'
 import { HALLOWEEN } from './config'
+import { ARCADE_END } from './points'
 
 const fmtPts = (n: number): string => (Number.isInteger(n) ? String(n) : n.toFixed(1))
 
@@ -88,7 +89,9 @@ export function ActivityCalendar({ badges }: { badges: InsightBadge[] }) {
       countMap.set(k, (countMap.get(k) || 0) + 1)
     }
 
-    const now = new Date()
+    // Kunci akhir jendela heatmap ke ARCADE_END agar aktivitas Season 2026 tidak bergeser
+    // keluar dari kalender saat tanggal melewati tahun 2026.
+    const now = new Date(Math.min(Date.now(), ARCADE_END.getTime()))
     const currentDayOfWeek = now.getDay()
     const endDate = new Date(now)
     endDate.setDate(now.getDate() + (6 - currentDayOfWeek))
@@ -309,7 +312,7 @@ export function ActivityCalendar({ badges }: { badges: InsightBadge[] }) {
 
       <div className="gh-footer">
         <div className="gh-footer-left">
-          <span>{totalEarned > 0 ? `${totalEarned} badge dalam setahun terakhir` : 'Belum ada aktivitas badge'}</span>
+          <span>{totalEarned > 0 ? `${totalEarned} badge di Season 2026` : 'Belum ada aktivitas badge'}</span>
           {longestStreak > 1 && (
             <>
               <span className="gh-dot">•</span>

@@ -1,10 +1,11 @@
 name: Cek katalog Arcade
 
-# Arcade rilis game baru tiap awal bulan. Workflow ini dijalankan seperlunya pada
-# tanggal 1 dan 2 tiap bulan atau manual via workflow_dispatch.
+# Arcade Season 2026 resmi berakhir pada 25 Des 2026. Jadwal otomatis dinonaktifkan
+# agar tidak berjalan sia-sia di awal 2027; jalankan manual via workflow_dispatch atau
+# aktifkan kembali schedule ini saat Season 2027 dimulai.
 on:
-  schedule:
-    - cron: '0 1 1,2 * *' # 08.00 WIB tanggal 1 dan 2 tiap bulan
+  # schedule:
+  #   - cron: '0 1 1,2 * *' # 08.00 WIB tanggal 1 dan 2 tiap bulan
   workflow_dispatch:
 
 jobs:

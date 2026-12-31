@@ -137,7 +137,7 @@ export default function MyBadges({ badges }: MyBadgesProps) {
         </div>
       ))}
       <div className="blnote">
-        Badge Arcade Season 2026 (Jan-Des). Yang menambah poin hanya Arcade Game dan badge keahlian
+        Badge Arcade Season 2026 (5 Jan - 25 Des 2026). Yang menambah poin hanya Arcade Game dan badge keahlian
         resmi; badge lain tetap ditampilkan tapi diredupkan. Klasifikasi best-effort dari nama badge,
         dan link membuka halaman badge di Skills Boost bila dikenali.
       </div>

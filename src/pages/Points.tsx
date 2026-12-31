@@ -371,7 +371,11 @@ function MilestoneGap({ fg, fs }: MilestoneGapProps) {
         <span className="mg-ic" aria-hidden>
           <IconTarget width="16" height="16" />
         </span>
-        <div>Semua milestone tercapai. Badge berikutnya tetap menambah poin dasar.</div>
+        <div>
+          {proj.daysLeft > 0
+            ? 'Semua milestone tercapai. Badge berikutnya tetap menambah poin dasar.'
+            : 'Semua milestone tercapai. Season 2026 telah berakhir; poin akhir resmi mengikuti audit Google.'}
+        </div>
       </div>
     )
   }

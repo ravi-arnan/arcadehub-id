@@ -31,11 +31,11 @@ export const BuildathonHighlight = memo(function BuildathonHighlight({}: Buildat
           </h2>
 
           <p className="bh-lead">
-            Bangun dan deploy public AI agent ke Cloud Run dalam hitungan menit.
+            Tantangan membangun dan mendeploy public AI agent ke Cloud Run dalam hitungan menit.
           </p>
 
           <p className="bh-desc">
-            Latih AI agent milikmu sebagai Evaluator, Navigator, atau Researcher, lalu raih hingga <b className="bh-gold">7 Poin Arcade:</b>
+            Peserta melatih AI agent sebagai Evaluator, Navigator, atau Researcher untuk meraih hingga <b className="bh-gold">7 Poin Arcade:</b>
           </p>
 
           <ul className="bh-rewards">
@@ -92,11 +92,11 @@ export const BuildathonHighlight = memo(function BuildathonHighlight({}: Buildat
           </h2>
 
           <p className="bh-lead">
-            Naik 1 Tier Otomatis untuk peserta yang lolos verifikasi sebelum penutupan season 2026.
+            Ringkasan aturan kenaikan 1 tier otomatis untuk peserta yang lolos verifikasi sebelum penutupan Season 2026.
           </p>
 
           <p className="bh-desc">
-            Selesaikan dan verifikasi course <b className="bh-gold">Deploy Your AI Agent</b> untuk mendapat kenaikan 1 tier otomatis:
+            Peserta yang menyelesaikan dan memverifikasi course <b className="bh-gold">Deploy Your AI Agent</b> mendapat kenaikan 1 tier otomatis:
           </p>
 
           <ul className="bh-rewards">

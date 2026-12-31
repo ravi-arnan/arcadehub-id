@@ -121,7 +121,7 @@ export default function BuildathonCard({ score, bonusDone = false, onPtsChange }
         <span className="bm-pts">+{maxPts} poin maks</span>
       </div>
       <div className="card-note" style={{ marginTop: 0 }}>
-        Bangun dan deploy public AI agent (Evaluator, Navigator, atau Researcher) ke Cloud Run lewat Google Skills untuk meraih hingga <b>{maxPts} poin Arcade</b>. Terbuka untuk peserta baru maupun alumni Bonus Milestone.
+        Tantangan membangun dan mendeploy public AI agent (Evaluator, Navigator, atau Researcher) ke Cloud Run lewat Google Skills untuk meraih hingga <b>{maxPts} poin Arcade</b>. Tersedia untuk peserta baru maupun alumni Bonus Milestone selama Season 2026.
         <div style={{ marginTop: 4 }}>
           Submission Form telah <b>ditutup pada 25 Desember 2026, 23:59 IST (26 Des 2026, 01:29 WIB)</b>. Jika sudah mengirim form, tunggu hasil verifikasi dan email final points tally dari Google.
         </div>

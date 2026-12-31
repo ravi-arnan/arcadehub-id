@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/ravi-arnan/arcadehub-id/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ravi-arnan/arcadehub-id/actions/workflows/ci.yml)
 [![Live Site](https://img.shields.io/badge/Live-arcadehub.web.id-10b981?style=flat-square&logo=googlechrome&logoColor=white)](https://arcadehub.web.id)
-[![Tests](https://img.shields.io/badge/Tests-180%20passing-brightgreen?style=flat-square&logo=node.js&logoColor=white)](npm%20test)
+[![Tests](https://img.shields.io/badge/Tests-206%20passing-brightgreen?style=flat-square&logo=node.js&logoColor=white)](npm%20test)
 [![Lighthouse A11y](https://img.shields.io/badge/Lighthouse%20A11y-100-success?style=flat-square&logo=lighthouse&logoColor=white)](https://arcadehub.web.id)
 [![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/ravi-arnan/badge.svg)](https://hub.xerj.org/contributors/ravi-arnan)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
@@ -42,7 +42,7 @@ npm install
 npm run dev         # dev server
 npm run typecheck   # validasi tipe TypeScript (0 errors)
 npm run build       # build produksi (Vite + prerender)
-npm test            # 180 unit test (poin, parser profil, katalog, dialek SQL/libSQL, proyeksi)
+npm test            # 206 unit test (poin, parser profil, katalog, dialek SQL/libSQL, proyeksi)
 npm run check:arcade # bandingkan katalog dengan halaman Arcade resmi
 ```
 
@@ -69,9 +69,9 @@ public/img/       aset gambar (hero, badge game, hadiah)
 scripts/          skrip build & migrasi (prerender, backup-neon, migrate-to-turso, verify-migration)
 ```
 
-Rute: `/points` (home) `/leaderboard` `/guilds` `/catalog` `/prizes` `/info` `/contribute`,
+Rute: `/` (Poin Saya) `/leaderboard` `/guilds` `/catalog` `/prizes` `/info` `/contribute`,
 plus `/roadmap` (tidak di nav, ditautkan dari footer).
-`/` diarahkan ke `/points` (atau `/leaderboard` bila ada `?guild=`).
+`/points` diarahkan permanen ke `/` dan `/swags` ke `/prizes`.
 
 Cara poin dihitung, dua window (season vs periode fasilitator), dan hardening
 (SSRF, rate limit, security headers) dijelaskan di komentar `lib/points.js`,

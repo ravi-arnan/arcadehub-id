@@ -4,9 +4,8 @@ export const HALLOWEEN: boolean = false
 // Tema Diwali (November 2026): nonaktif setelah November selesai.
 export const DIWALI: boolean = false
 
-// Tema Winter / Holiday (Desember 2026): menghidupkan efek salju, Pixel Tree,
-// ornamen gantung 8-bit, serta palet musim dingin mengikuti halaman Arcade resmi Google.
-export const HOLIDAY: boolean = true
+// Tema Winter / Holiday (Desember 2026): nonaktif setelah Desember 2026 selesai.
+export const HOLIDAY: boolean = false
 
 export interface AnnouncementLink {
   label: string
